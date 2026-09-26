@@ -301,8 +301,8 @@ def merge_message_and_QA(meta_message_list, meta_question_list, message_list, qu
         'time': m['time'],
         'place': m['place'],
         'rel': m['rel'],
-        'attr': m['attr'][0],
-        'value': m['value'][1]
+        'attr': m['attr'],
+        'value': m['value']
     } for mid, m in enumerate(message_list)]
 
     qid_prefix = len(meta_question_list)
