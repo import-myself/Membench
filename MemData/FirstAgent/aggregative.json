@@ -2393,7 +2393,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many family members and coworkers are 34 years old or younger?",
-                "answer": "4 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         19,
@@ -2430,7 +2430,7 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "4 people",
+                    "B": "7 people",
                     "C": "3 people",
                     "D": "6 people"
                 },
@@ -34171,7 +34171,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 29 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         17,
@@ -34209,7 +34209,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "7 people",
-                    "C": "4 people",
+                    "C": "6 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -42732,7 +42732,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 27 years old or younger?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         17,
@@ -42771,7 +42771,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "12 people",
-                    "D": "2 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -50025,7 +50025,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 33 years old?",
-                "answer": "4 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         4,
@@ -50062,8 +50062,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "5 people",
-                    "C": "4 people",
+                    "B": "4 people",
+                    "C": "5 people",
                     "D": "7 people"
                 },
                 "ground_truth": "C",
@@ -65977,7 +65977,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 31 years old or younger?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         18,
@@ -66015,7 +66015,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "5 people",
-                    "C": "1 people",
+                    "C": "4 people",
                     "D": "0 people"
                 },
                 "ground_truth": "C",
@@ -67203,7 +67203,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 26 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         12,
@@ -67241,8 +67241,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "4 people",
-                    "D": "6 people"
+                    "C": "6 people",
+                    "D": "7 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -69648,7 +69648,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 23 years old or younger?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         8,
@@ -69685,7 +69685,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "2 people",
+                    "B": "6 people",
                     "C": "1 person",
                     "D": "5 people"
                 },
@@ -80675,7 +80675,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 22 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         14,
@@ -80713,8 +80713,8 @@
                 "choices": {
                     "A": "5 people",
                     "B": "3 people",
-                    "C": "6 people",
-                    "D": "4 people"
+                    "C": "7 people",
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -85558,7 +85558,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 29 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         2,
@@ -85596,7 +85596,7 @@
                 "choices": {
                     "A": "4 people",
                     "B": "5 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "2 people"
                 },
                 "ground_truth": "C",
@@ -94084,7 +94084,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 24 years old or younger?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         19,
@@ -94120,7 +94120,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "6 people",
                     "B": "3 people",
                     "C": "1 person",
                     "D": "4 people"
@@ -103843,7 +103843,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 36 years old?",
-                "answer": "3 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         16,
@@ -103881,8 +103881,8 @@
                 "choices": {
                     "A": "4 people",
                     "B": "2 people",
-                    "C": "5 people",
-                    "D": "3 people"
+                    "C": "6 people",
+                    "D": "5 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -111150,7 +111150,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 27 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         2,
@@ -111187,7 +111187,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "4 people",
                     "D": "5 people"
                 },
@@ -113630,7 +113630,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are aged 26 or younger?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         17,
@@ -113666,10 +113666,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "5 people",
                     "B": "3 people",
                     "C": "1 person",
-                    "D": "5 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:46' Tuesday"
@@ -136756,7 +136756,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         19,
@@ -136794,7 +136794,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "10 people",
-                    "C": "1 people",
+                    "C": "4 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -139226,7 +139226,7 @@
                     "A": "4 people",
                     "B": "5 people",
                     "C": "6 people",
-                    "D": "5 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -147685,7 +147685,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "2 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         10,
@@ -147724,7 +147724,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "1 person",
-                    "D": "2 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -151370,7 +151370,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 27 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         4,
@@ -151406,10 +151406,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
+                    "A": "6 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "6 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -158705,7 +158705,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 34 years old or younger?",
-                "answer": "0 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         13,
@@ -158744,7 +158744,7 @@
                     "A": "1 person",
                     "B": "0 people",
                     "C": "2 people",
-                    "D": "0 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -166033,7 +166033,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 31 years old or younger?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         8,
@@ -166069,7 +166069,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "6 people",
                     "B": "3 people",
                     "C": "5 people",
                     "D": "1 person"
@@ -168492,7 +168492,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people known to me are 24 years old or younger?",
-                "answer": "1 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         0,
@@ -168531,7 +168531,7 @@
                     "A": "0 people",
                     "B": "2 people",
                     "C": "3 people",
-                    "D": "1 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -169711,7 +169711,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 22 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         4,
@@ -169748,7 +169748,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "4 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "3 people"
                 },
@@ -181880,7 +181880,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 24 years old or younger?",
-                "answer": "5 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         12,
@@ -181916,7 +181916,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 people",
+                    "A": "7 people",
                     "B": "4 people",
                     "C": "6 people",
                     "D": "5 people"
@@ -183092,7 +183092,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 30 years old or younger?",
-                "answer": "3 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         10,
@@ -183129,7 +183129,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "7 people",
                     "C": "4 people",
                     "D": "5 people"
                 },
@@ -190413,7 +190413,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in the family and at work are 24 years old or younger?",
-                "answer": "5 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         18,
@@ -190451,7 +190451,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "7 people",
-                    "C": "5 people",
+                    "C": "6 people",
                     "D": "4 people"
                 },
                 "ground_truth": "C",
@@ -191660,7 +191660,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         9,
@@ -191696,7 +191696,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "6 people",
                     "B": "2 people",
                     "C": "5 people",
                     "D": "4 people"
@@ -216054,7 +216054,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 35 years old or younger?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         4,
@@ -216093,7 +216093,7 @@
                     "A": "1 people",
                     "B": "2 people",
                     "C": "3 people",
-                    "D": "0 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:40' Tuesday"
@@ -228279,7 +228279,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family and work circle are aged 35 or younger?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         19,
@@ -228317,7 +228317,7 @@
                 "choices": {
                     "A": "1 person",
                     "B": "2 people",
-                    "C": "0 people",
+                    "C": "4 people",
                     "D": "3 people"
                 },
                 "ground_truth": "C",
@@ -234388,7 +234388,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 23 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         18,
@@ -234424,7 +234424,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "6 people",
                     "B": "2 people",
                     "C": "5 people",
                     "D": "4 people"
@@ -235600,7 +235600,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 25 years old or younger?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         10,
@@ -235636,7 +235636,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "6 people",
                     "B": "3 people",
                     "C": "5 people",
                     "D": "1 person"
@@ -249058,7 +249058,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 30 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         9,
@@ -249095,7 +249095,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "8 people"
                 },
@@ -252708,7 +252708,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 39 years old or younger?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         6,
@@ -252747,7 +252747,7 @@
                     "A": "0 people",
                     "B": "2 people",
                     "C": "3 people",
-                    "D": "1 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -253934,7 +253934,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 23 years old or younger?",
-                "answer": "5 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         5,
@@ -253971,7 +253971,7 @@
                 ],
                 "choices": {
                     "A": "4 people",
-                    "B": "5 people",
+                    "B": "7 people",
                     "C": "6 people",
                     "D": "3 people"
                 },
@@ -256393,7 +256393,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 32 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         7,
@@ -256430,7 +256430,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "4 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "12 people"
                 },
@@ -260008,7 +260008,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         16,
@@ -260046,7 +260046,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "4 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -266103,7 +266103,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 24 years old or younger?",
-                "answer": "6 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         18,
@@ -266140,8 +266140,8 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "7 people",
-                    "C": "6 people",
+                    "B": "6 people",
+                    "C": "7 people",
                     "D": "8 people"
                 },
                 "ground_truth": "C",
@@ -274657,7 +274657,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 39 years old or younger?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         17,
@@ -274694,7 +274694,7 @@
                 ],
                 "choices": {
                     "A": "1 person",
-                    "B": "0 people",
+                    "B": "4 people",
                     "C": "2 people",
                     "D": "0 people"
                 },
@@ -279547,7 +279547,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 34 years old or younger?",
-                "answer": "1 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         19,
@@ -279583,7 +279583,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 people",
+                    "A": "3 people",
                     "B": "0 people",
                     "C": "12 people",
                     "D": "1 person"
@@ -281999,7 +281999,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 32 years old or younger?",
-                "answer": "0 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         7,
@@ -282037,7 +282037,7 @@
                 "choices": {
                     "A": "1 person",
                     "B": "2 people",
-                    "C": "0 people",
+                    "C": "5 people",
                     "D": "3 people"
                 },
                 "ground_truth": "C",
@@ -283218,7 +283218,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 21 or younger?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         5,
@@ -283254,7 +283254,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "0 people",
+                    "A": "4 people",
                     "B": "1 people",
                     "C": "10 people",
                     "D": "5 people"
@@ -292900,7 +292900,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 24 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         15,
@@ -292939,7 +292939,7 @@
                     "A": "2 people",
                     "B": "4 people",
                     "C": "5 people",
-                    "D": "3 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -328216,7 +328216,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 23 years old or younger?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         20,
@@ -328254,8 +328254,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "4 people",
-                    "C": "5 people",
-                    "D": "2 people"
+                    "C": "6 people",
+                    "D": "5 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:38' Tuesday"
@@ -334339,7 +334339,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 33 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         15,
@@ -334378,7 +334378,7 @@
                     "A": "2 people",
                     "B": "5 people",
                     "C": "4 people",
-                    "D": "3 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -342900,7 +342900,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are currently 28 years old?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         13,
@@ -342936,9 +342936,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "5 people",
                     "B": "3 people",
-                    "C": "5 people",
+                    "C": "4 people",
                     "D": "1 person"
                 },
                 "ground_truth": "A",
@@ -345324,7 +345324,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 31 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         13,
@@ -345362,7 +345362,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "4 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -363602,7 +363602,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 25 years old or younger?",
-                "answer": "0 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         18,
@@ -363639,8 +363639,8 @@
                 ],
                 "choices": {
                     "A": "1 person",
-                    "B": "5 people",
-                    "C": "0 people",
+                    "B": "4 people",
+                    "C": "5 people",
                     "D": "10 people"
                 },
                 "ground_truth": "C",
@@ -367294,7 +367294,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 24 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         11,
@@ -367331,7 +367331,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "4 people",
                     "D": "5 people"
                 },
@@ -390441,7 +390441,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 34 years old or younger?",
-                "answer": "0 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         1,
@@ -390478,7 +390478,7 @@
                 ],
                 "choices": {
                     "A": "1 person",
-                    "B": "0 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "10 people"
                 },
@@ -408782,7 +408782,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 24 years old or younger?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         18,
@@ -408819,7 +408819,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "1 people",
+                    "B": "4 people",
                     "C": "0 people",
                     "D": "3 people"
                 },
@@ -419732,7 +419732,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 24 years old or younger?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         3,
@@ -419768,7 +419768,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "6 people",
                     "B": "3 people",
                     "C": "2 people",
                     "D": "4 people"
@@ -435579,7 +435579,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are there who are 23 years old?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         12,
@@ -435617,8 +435617,8 @@
                 "choices": {
                     "A": "5 people",
                     "B": "2 people",
-                    "C": "3 people",
-                    "D": "4 people"
+                    "C": "4 people",
+                    "D": "3 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -446522,7 +446522,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 32 years old or younger?",
-                "answer": "4 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         18,
@@ -446559,7 +446559,7 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "4 people",
+                    "B": "7 people",
                     "C": "3 people",
                     "D": "6 people"
                 },
@@ -453829,7 +453829,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 33 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         20,
@@ -453866,7 +453866,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "4 people"
                 },
@@ -458726,7 +458726,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are currently 26 years old?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         6,
@@ -458762,8 +458762,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
-                    "B": "2 people",
+                    "A": "2 people",
+                    "B": "3 people",
                     "C": "1 person",
                     "D": "4 people"
                 },
@@ -466047,7 +466047,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the number of people who are 23 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         17,
@@ -466083,10 +466083,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
+                    "A": "6 people",
                     "B": "5 people",
                     "C": "3 people",
-                    "D": "6 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -470923,7 +470923,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are currently 37 years old?",
-                "answer": "0 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         8,
@@ -470962,7 +470962,7 @@
                     "A": "1",
                     "B": "37",
                     "C": "3",
-                    "D": "0 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -475806,7 +475806,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 27 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         14,
@@ -475843,9 +475843,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "6 people",
-                    "C": "4 people",
-                    "D": "5 people"
+                    "B": "5 people",
+                    "C": "6 people",
+                    "D": "7 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -478216,7 +478216,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 30 years old or younger?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         7,
@@ -478252,9 +478252,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "5 people",
                     "B": "3 people",
-                    "C": "5 people",
+                    "C": "4 people",
                     "D": "1 person"
                 },
                 "ground_truth": "A",
@@ -481859,7 +481859,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 23 years old or younger?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         11,
@@ -481897,8 +481897,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "4 people",
-                    "D": "6 people"
+                    "C": "6 people",
+                    "D": "7 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -486679,7 +486679,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 35 years old?",
-                "answer": "5 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         1,
@@ -486715,10 +486715,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 people",
+                    "A": "6 people",
                     "B": "4 people",
                     "C": "7 people",
-                    "D": "6 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -487905,7 +487905,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         13,
@@ -487941,7 +487941,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "6 people",
                     "B": "2 people",
                     "C": "5 people",
                     "D": "4 people"
@@ -498911,7 +498911,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 39 years old or younger?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         4,
@@ -498949,8 +498949,8 @@
                 "choices": {
                     "A": "1 people",
                     "B": "2 people",
-                    "C": "-1 people",
-                    "D": "0 people"
+                    "C": "3 people",
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -500137,7 +500137,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 23 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         17,
@@ -500176,7 +500176,7 @@
                     "A": "2 people",
                     "B": "4 people",
                     "C": "5 people",
-                    "D": "3 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -505034,7 +505034,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are aged 30 or younger?",
-                "answer": "5 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         13,
@@ -505072,7 +505072,7 @@
                 "choices": {
                     "A": "6 people",
                     "B": "4 people",
-                    "C": "5 people",
+                    "C": "7 people",
                     "D": "3 people"
                 },
                 "ground_truth": "C",
@@ -548939,7 +548939,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 29 years old?",
-                "answer": "4 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         2,
@@ -548977,8 +548977,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "4 people",
-                    "D": "7 people"
+                    "C": "7 people",
+                    "D": "6 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -558705,7 +558705,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         16,
@@ -558742,7 +558742,7 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "4 people",
                     "D": "2 people"
                 },
@@ -564793,7 +564793,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 30 years old or younger?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         3,
@@ -564830,8 +564830,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "2 people",
-                    "C": "5 people",
+                    "B": "5 people",
+                    "C": "4 people",
                     "D": "1 people"
                 },
                 "ground_truth": "B",
@@ -568485,7 +568485,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 22 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         7,
@@ -568524,7 +568524,7 @@
                     "A": "5 people",
                     "B": "2 people",
                     "C": "4 people",
-                    "D": "3 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:47' Tuesday"
@@ -572142,7 +572142,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 35 years old?",
-                "answer": "4 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         7,
@@ -572178,9 +572178,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
+                    "A": "5 people",
                     "B": "3 people",
-                    "C": "5 people",
+                    "C": "4 people",
                     "D": "2 people"
                 },
                 "ground_truth": "A",
@@ -574566,7 +574566,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 28 years old or younger?",
-                "answer": "6 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         16,
@@ -574603,9 +574603,9 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "7 people",
+                    "B": "6 people",
                     "C": "8 people",
-                    "D": "6 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -585572,7 +585572,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "1 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         4,
@@ -585608,7 +585608,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 people",
+                    "A": "6 people",
                     "B": "2 people",
                     "C": "0 people",
                     "D": "3 people"
@@ -590399,7 +590399,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 25 years old or younger?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         17,
@@ -590435,8 +590435,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 people",
-                    "B": "4 people",
+                    "A": "4 people",
+                    "B": "3 people",
                     "C": "10 people",
                     "D": "2 people"
                 },
@@ -601454,7 +601454,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 30 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         8,
@@ -601493,7 +601493,7 @@
                     "A": "4 people",
                     "B": "2 people",
                     "C": "5 people",
-                    "D": "3 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:46' Tuesday"

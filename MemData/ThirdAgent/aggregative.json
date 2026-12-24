@@ -151,7 +151,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 28 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -164,7 +164,7 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "7 people",
                     "D": "2 people"
                 },
@@ -1355,7 +1355,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 26 or below?",
-                "answer": "6 people",
+                "answer": "7 people",
                 "target_step_id": [
                     0,
                     1,
@@ -1367,9 +1367,9 @@
                     7
                 ],
                 "choices": {
-                    "A": "6 people",
+                    "A": "7 people",
                     "B": "5 people",
-                    "C": "7 people",
+                    "C": "6 people",
                     "D": "8 people"
                 },
                 "ground_truth": "A",
@@ -4967,7 +4967,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 30 or below?",
-                "answer": "2 people",
+                "answer": "4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -4982,7 +4982,7 @@
                     "A": "3 people",
                     "B": "1 person",
                     "C": "5 people",
-                    "D": "2 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-12 02:00' Friday"
@@ -7475,7 +7475,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 39 years old?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     0,
                     1,
@@ -7487,7 +7487,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "5 people",
                     "B": "3 people",
                     "C": "10 people",
                     "D": "4 people"
@@ -9639,7 +9639,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 36 years old?",
-                "answer": "3 people",
+                "answer": "5 people",
                 "target_step_id": [
                     0,
                     1,
@@ -9654,7 +9654,7 @@
                     "A": "2 people",
                     "B": "4 people",
                     "C": "6 people",
-                    "D": "3 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-11 21:48' Friday"
@@ -9811,7 +9811,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 22 or below?",
-                "answer": "6 people",
+                "answer": "7 people",
                 "target_step_id": [
                     0,
                     1,
@@ -9824,8 +9824,8 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "7 people",
-                    "C": "6 people",
+                    "B": "6 people",
+                    "C": "7 people",
                     "D": "8 people"
                 },
                 "ground_truth": "C",
@@ -11975,7 +11975,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 26 or below?",
-                "answer": "1 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -11989,7 +11989,7 @@
                 "choices": {
                     "A": "0 people",
                     "B": "2 people",
-                    "C": "1 people",
+                    "C": "6 people",
                     "D": "3 people"
                 },
                 "ground_truth": "C",
@@ -12147,7 +12147,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 25 or below?",
-                "answer": "2 people",
+                "answer": "4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -12161,7 +12161,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "10 people",
-                    "C": "2 people",
+                    "C": "4 people",
                     "D": "1 person"
                 },
                 "ground_truth": "C",
@@ -13179,7 +13179,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 22 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -13194,7 +13194,7 @@
                     "A": "2 people",
                     "B": "4 people",
                     "C": "5 people",
-                    "D": "3 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-10 00:19' Wednesday"
@@ -16447,7 +16447,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 34 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -16461,7 +16461,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "4 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -17479,7 +17479,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 32 or below?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -17493,7 +17493,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "2 people",
+                    "C": "6 people",
                     "D": "12 people"
                 },
                 "ground_truth": "C",
@@ -18167,7 +18167,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 25 or below?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -18179,7 +18179,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "1 people",
+                    "A": "4 people",
                     "B": "2 people",
                     "C": "10 people",
                     "D": "3 people"
@@ -18683,7 +18683,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 23 or below?",
-                "answer": "6 people",
+                "answer": "7 people",
                 "target_step_id": [
                     0,
                     1,
@@ -18696,9 +18696,9 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "6 people",
+                    "B": "7 people",
                     "C": "8 people",
-                    "D": "7 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-11 14:19' Friday"
@@ -19715,7 +19715,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 25 or below?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -19728,9 +19728,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "4 people",
-                    "C": "6 people",
-                    "D": "5 people"
+                    "B": "6 people",
+                    "C": "5 people",
+                    "D": "7 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-11 14:30' Friday"
@@ -19887,7 +19887,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 31 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -19900,7 +19900,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "4 people"
                 },
@@ -20403,7 +20403,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people do I know who are 37 years old?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -20416,7 +20416,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "4 people",
                     "D": "5 people"
                 },
@@ -21807,7 +21807,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 24 or below?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -21822,7 +21822,7 @@
                     "A": "0 people",
                     "B": "2 people",
                     "C": "3 people",
-                    "D": "1 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-10 21:16' Thursday"
@@ -24343,7 +24343,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family are aged 33 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -24357,7 +24357,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "4 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -24515,7 +24515,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 30 or below?",
-                "answer": "1 people",
+                "answer": "5 people",
                 "target_step_id": [
                     0,
                     1,
@@ -24529,7 +24529,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "3 people",
-                    "C": "1 people",
+                    "C": "5 people",
                     "D": "0 people"
                 },
                 "ground_truth": "C",
@@ -24687,7 +24687,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 33 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -24699,7 +24699,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "6 people",
                     "B": "2 people",
                     "C": "4 people",
                     "D": "5 people"
@@ -25547,7 +25547,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 23 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -25559,7 +25559,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "6 people",
                     "B": "2 people",
                     "C": "4 people",
                     "D": "5 people"
@@ -26063,7 +26063,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 28 or below?",
-                "answer": "1 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -26078,7 +26078,7 @@
                     "A": "0 people",
                     "B": "2 people",
                     "C": "3 people",
-                    "D": "1 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-11 14:20' Friday"
@@ -27367,7 +27367,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 33 or below?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -27380,7 +27380,7 @@
                 ],
                 "choices": {
                     "A": "1 people",
-                    "B": "2 people",
+                    "B": "6 people",
                     "C": "3 people",
                     "D": "20 people"
                 },
@@ -27883,7 +27883,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 32 or below?",
-                "answer": "2 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -27898,7 +27898,7 @@
                     "A": "3 people",
                     "B": "4 people",
                     "C": "1 person",
-                    "D": "2 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-10 17:43' Thursday"
@@ -29359,7 +29359,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 36?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     0,
                     1,
@@ -29371,7 +29371,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "3 people",
                     "B": "12 people",
                     "C": "22 people",
                     "D": "23 people"
@@ -29531,7 +29531,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 27 or below?",
-                "answer": "4 people",
+                "answer": "7 people",
                 "target_step_id": [
                     0,
                     1,
@@ -29543,7 +29543,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "4 people",
+                    "A": "7 people",
                     "B": "3 people",
                     "C": "5 people",
                     "D": "6 people"
@@ -29875,7 +29875,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 33 or below?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -29888,9 +29888,9 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "4 people",
+                    "B": "6 people",
                     "C": "3 people",
-                    "D": "6 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-11 06:35' Thursday"
@@ -32827,7 +32827,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 23 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -32842,7 +32842,7 @@
                     "A": "2 people",
                     "B": "4 people",
                     "C": "5 people",
-                    "D": "3 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-10 20:00' Thursday"
@@ -32999,7 +32999,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 36 or below?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     0,
                     1,
@@ -33011,10 +33011,10 @@
                     7
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "2 people",
                     "B": "5 people",
                     "C": "1 person",
-                    "D": "2 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-10 00:09' Wednesday"
@@ -33343,7 +33343,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 24 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -33357,7 +33357,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "4 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -33859,7 +33859,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 34 or below?",
-                "answer": "1 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -33874,7 +33874,7 @@
                     "A": "2 people",
                     "B": "3 people",
                     "C": "0 people",
-                    "D": "1 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-10 14:15' Thursday"
@@ -37815,7 +37815,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 30 or below?",
-                "answer": "5 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -37827,10 +37827,10 @@
                     7
                 ],
                 "choices": {
-                    "A": "5 people",
+                    "A": "6 people",
                     "B": "4 people",
                     "C": "7 people",
-                    "D": "6 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-12 02:50' Friday"
@@ -38503,7 +38503,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 37 years old?",
-                "answer": "1 people",
+                "answer": "3 people",
                 "target_step_id": [
                     0,
                     1,
@@ -38518,7 +38518,7 @@
                     "A": "2 people",
                     "B": "10 people",
                     "C": "0 people",
-                    "D": "1 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-10 03:34' Wednesday"
@@ -41599,7 +41599,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 26 or below?",
-                "answer": "5 people",
+                "answer": "7 people",
                 "target_step_id": [
                     0,
                     1,
@@ -41612,9 +41612,9 @@
                 ],
                 "choices": {
                     "A": "4 people",
-                    "B": "5 people",
+                    "B": "7 people",
                     "C": "6 people",
-                    "D": "7 people"
+                    "D": "8 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-11 14:15' Friday"
@@ -41943,7 +41943,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 25 or below?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -41958,7 +41958,7 @@
                     "A": "2 people",
                     "B": "0 people",
                     "C": "3 people",
-                    "D": "1 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-09 14:02' Wednesday"
@@ -42459,7 +42459,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 23 or below?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -42471,7 +42471,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "4 people",
+                    "A": "6 people",
                     "B": "5 people",
                     "C": "3 people",
                     "D": "4 people"
@@ -42631,7 +42631,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 34 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -42645,7 +42645,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "5 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "4 people"
                 },
                 "ground_truth": "C",
@@ -43147,7 +43147,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 23 or below?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -43160,7 +43160,7 @@
                 ],
                 "choices": {
                     "A": "4 people",
-                    "B": "3 people",
+                    "B": "6 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -43319,7 +43319,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 32 or below?",
-                "answer": "1 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -43332,7 +43332,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "1 people",
+                    "B": "6 people",
                     "C": "3 people",
                     "D": "0 people"
                 },
@@ -43835,7 +43835,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 28 or below?",
-                "answer": "5 people",
+                "answer": "7 people",
                 "target_step_id": [
                     0,
                     1,
@@ -43850,7 +43850,7 @@
                     "A": "6 people",
                     "B": "4 people",
                     "C": "3 people",
-                    "D": "5 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-09 21:58' Wednesday"
@@ -45139,7 +45139,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 24 years old or younger?",
-                "answer": "3 people",
+                "answer": "6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -45153,7 +45153,7 @@
                 "choices": {
                     "A": "4 people",
                     "B": "5 people",
-                    "C": "3 people",
+                    "C": "6 people",
                     "D": "2 people"
                 },
                 "ground_truth": "C",
@@ -45999,7 +45999,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 31 or below?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -46011,7 +46011,7 @@
                     7
                 ],
                 "choices": {
-                    "A": "0 people",
+                    "A": "4 people",
                     "B": "1 person",
                     "C": "5 people",
                     "D": "10 people"
@@ -46443,7 +46443,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 27 or below?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     0,
                     1,
@@ -46456,8 +46456,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "5 people",
-                    "C": "2 people",
+                    "B": "4 people",
+                    "C": "5 people",
                     "D": "12 people"
                 },
                 "ground_truth": "C",
@@ -136361,7 +136361,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 27 or below?Additionally, How many events are expecting a crowd of eight hundred people or more?",
-                "answer": "5 people; 4 events",
+                "answer": "7 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -136384,7 +136384,7 @@
                 ],
                 "choices": {
                     "A": "4 people; 3 events",
-                    "B": "5 people; 4 events",
+                    "B": "7 people; 4 events",
                     "C": "6 people; 5 events",
                     "D": "5 individuals; 6 events"
                 },
@@ -139529,7 +139529,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 34 or below?Additionally, How many events can accommodate about four hundred people?",
-                "answer": "1 people; 8 events",
+                "answer": "3 people; 8 events",
                 "target_step_id": [
                     0,
                     1,
@@ -139551,7 +139551,7 @@
                     25
                 ],
                 "choices": {
-                    "A": "1 people; 8 events",
+                    "A": "3 people; 8 events",
                     "B": "0 people; 7 events",
                     "C": "2 people; 5 events",
                     "D": "5 people; 9 events"
@@ -139891,7 +139891,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are located in Washington, DC?Additionally, How many people in my family are aged 30 or below?",
-                "answer": "6 events; 1 people",
+                "answer": "6 events; 4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -139916,7 +139916,7 @@
                     "A": "5 events; 2 people",
                     "B": "7 events; 0 people",
                     "C": "8 events; 3 people",
-                    "D": "6 events; 1 people"
+                    "D": "6 events; 4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-24 00:58' Wednesday"
@@ -143659,7 +143659,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 23 or younger?Additionally, How many events are expected to attract more than five hundred people?",
-                "answer": "4 people; 5 events",
+                "answer": "6 people; 5 events",
                 "target_step_id": [
                     0,
                     1,
@@ -143683,7 +143683,7 @@
                 "choices": {
                     "A": "3 people; 4 events",
                     "B": "5 people; 6 events",
-                    "C": "4 people; 5 events",
+                    "C": "6 people; 5 events",
                     "D": "6 people; 3 events"
                 },
                 "ground_truth": "C",
@@ -148095,7 +148095,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 31 or below?Additionally, How many events last for more than a week?",
-                "answer": "0 people; 4 events",
+                "answer": "4 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -148120,7 +148120,7 @@
                     "A": "1 person; 5 events",
                     "B": "5 people; 3 events",
                     "C": "3 people; 6 events",
-                    "D": "0 people; 4 events"
+                    "D": "4 people; 4 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-15 21:32' Tuesday"
@@ -149181,7 +149181,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a turnout of around eight hundred people?Additionally, How many people are aged 23 or below?",
-                "answer": "0 events; 4 people",
+                "answer": "0 events; 6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -149203,7 +149203,7 @@
                     27
                 ],
                 "choices": {
-                    "A": "0 events; 4 people",
+                    "A": "0 events; 6 people",
                     "B": "2 events; 3 people",
                     "C": "5 events; 5 people",
                     "D": "10 events; 6 people"
@@ -149543,7 +149543,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are happening in Miami, FL?Additionally, How many people are aged 31 or below?",
-                "answer": "7 events; 0 people",
+                "answer": "7 events; 4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -149568,7 +149568,7 @@
                     "A": "5 events; 1 person",
                     "B": "6 events; 2 people",
                     "C": "8 events; 3 people",
-                    "D": "7 events; 0 people"
+                    "D": "7 events; 4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-24 01:49' Wednesday"
@@ -152259,7 +152259,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 22 or below?Additionally, How many events last more than a week?",
-                "answer": "3 people; 5 events",
+                "answer": "6 people; 5 events",
                 "target_step_id": [
                     0,
                     1,
@@ -152281,7 +152281,7 @@
                     25
                 ],
                 "choices": {
-                    "A": "3 people; 5 events",
+                    "A": "6 people; 5 events",
                     "B": "2 people; 4 events",
                     "C": "5 people; 7 events",
                     "D": "4 people; 6 events"
@@ -157237,7 +157237,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are happening in Washington, DC?Additionally, How many people are aged 39 or below?",
-                "answer": "9 events; 0 people",
+                "answer": "9 events; 3 people",
                 "target_step_id": [
                     0,
                     1,
@@ -157262,7 +157262,7 @@
                     "A": "8 events; 1 person",
                     "B": "10 events; 5 people",
                     "C": "7 events; 10 people",
-                    "D": "9 events; 0 people"
+                    "D": "9 events; 3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-22 12:23' Monday"
@@ -158323,7 +158323,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 36 or below?Additionally, How many events last longer than four weeks?",
-                "answer": "0 people; 4 events",
+                "answer": "5 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -158347,7 +158347,7 @@
                 "choices": {
                     "A": "1 person; 3 events",
                     "B": "2 people; 5 events",
-                    "C": "0 people; 4 events",
+                    "C": "5 people; 4 events",
                     "D": "0 people; 6 events"
                 },
                 "ground_truth": "C",
@@ -168515,7 +168515,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 26 or below?Additionally, How many events are set to accommodate about two hundred people?",
-                "answer": "4 people; 3 events",
+                "answer": "6 people; 3 events",
                 "target_step_id": [
                     0,
                     1,
@@ -168539,7 +168539,7 @@
                 "choices": {
                     "A": "3 people; 4 events",
                     "B": "5 people; 2 events",
-                    "C": "4 people; 3 events",
+                    "C": "6 people; 3 events",
                     "D": "6 people; 5 events"
                 },
                 "ground_truth": "C",
@@ -170507,7 +170507,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are happening in Las Vegas, NV?Additionally, How many people are aged 30 or below?",
-                "answer": "7 events; 0 people",
+                "answer": "7 events; 2 people",
                 "target_step_id": [
                     0,
                     1,
@@ -170531,7 +170531,7 @@
                 "choices": {
                     "A": "6 events; 1 person",
                     "B": "8 events; 2 people",
-                    "C": "7 events; 0 people",
+                    "C": "7 events; 2 people",
                     "D": "5 events; 3 people"
                 },
                 "ground_truth": "C",
@@ -173313,7 +173313,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family are aged 31 or below?Additionally, How many events are expected to attract a crowd of over four hundred people?",
-                "answer": "2 people; 4 events",
+                "answer": "6 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -173338,7 +173338,7 @@
                     "A": "3 people; 3 events",
                     "B": "1 person; 5 events",
                     "C": "5 people; 6 events",
-                    "D": "2 people; 4 events"
+                    "D": "6 people; 4 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-24 06:51' Wednesday"
@@ -177405,7 +177405,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 24 or below?Additionally, How many events have an expected attendance of over five hundred people?",
-                "answer": "4 people; 6 events",
+                "answer": "7 people; 6 events",
                 "target_step_id": [
                     0,
                     1,
@@ -177429,7 +177429,7 @@
                 "choices": {
                     "A": "5 people; 5 events",
                     "B": "3 people; 7 events",
-                    "C": "4 people; 6 events",
+                    "C": "7 people; 6 events",
                     "D": "2 people; 600 events"
                 },
                 "ground_truth": "C",
@@ -179415,7 +179415,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family are aged 24 or below?Additionally, How many events can accommodate five hundred people?",
-                "answer": "4 people; 8 events",
+                "answer": "6 people; 8 events",
                 "target_step_id": [
                     0,
                     1,
@@ -179440,7 +179440,7 @@
                     "A": "5 people; 7 events",
                     "B": "3 people; 9 events",
                     "C": "6 people; 10 events",
-                    "D": "4 people; 8 events"
+                    "D": "6 people; 8 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-23 03:29' Tuesday"
@@ -180139,7 +180139,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 29 or below?Additionally, How many events have a scale of around eight hundred people?",
-                "answer": "3 people; 4 events",
+                "answer": "6 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -180164,7 +180164,7 @@
                     "A": "4 people; 3 events",
                     "B": "2 people; 5 events",
                     "C": "5 people; 6 events",
-                    "D": "3 people; 4 events"
+                    "D": "6 people; 4 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-22 09:45' Monday"
@@ -184049,7 +184049,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 26 or below?Additionally, How many events have a scale of four hundred people?",
-                "answer": "1 people; 5 events",
+                "answer": "4 people; 5 events",
                 "target_step_id": [
                     0,
                     1,
@@ -184071,7 +184071,7 @@
                     25
                 ],
                 "choices": {
-                    "A": "1 people; 5 events",
+                    "A": "4 people; 5 events",
                     "B": "2 people; 4 events",
                     "C": "1 person; 6 events",
                     "D": "0 people; 8 events"
@@ -186221,7 +186221,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family are aged 35 or below?Additionally, How many events have an expected turnout of six hundred people or more?",
-                "answer": "0 people; 4 events",
+                "answer": "4 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -186243,7 +186243,7 @@
                     25
                 ],
                 "choices": {
-                    "A": "0 people; 4 events",
+                    "A": "4 people; 4 events",
                     "B": "1 person; 5 events",
                     "C": "2 people; 3 events",
                     "D": "3 people; 6 events"
@@ -186493,7 +186493,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are located in Austin, TX?Additionally, How many people are aged 23 or below?",
-                "answer": "6 events; 3 people",
+                "answer": "6 events; 6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -186515,7 +186515,7 @@
                     17
                 ],
                 "choices": {
-                    "A": "6 events; 3 people",
+                    "A": "6 events; 6 people",
                     "B": "5 events; 4 people",
                     "C": "8 events; 2 people",
                     "D": "7 events; 5 people"
@@ -186765,7 +186765,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a scale of three hundred people?Additionally, How many people are aged 33 or below?",
-                "answer": "8 events; 0 people",
+                "answer": "8 events; 4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -186790,7 +186790,7 @@
                     "A": "7 events; 1 person",
                     "B": "9 events; 5 people",
                     "C": "10 events; 3 people",
-                    "D": "8 events; 0 people"
+                    "D": "8 events; 4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-17 06:25' Wednesday"
@@ -187779,7 +187779,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 33 or below?Additionally, How many events have teams or crowds of six hundred people or more?",
-                "answer": "4 people; 4 events",
+                "answer": "7 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -187804,7 +187804,7 @@
                     "A": "3 people; 3 events",
                     "B": "5 people; 5 events",
                     "C": "7 people; 6 events",
-                    "D": "4 people; 4 events"
+                    "D": "7 people; 4 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-27 00:30' Saturday"
@@ -200581,7 +200581,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last more than a week?Additionally, How many people are aged 39 or below?",
-                "answer": "5 events; 0 people",
+                "answer": "5 events; 4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -200603,7 +200603,7 @@
                     27
                 ],
                 "choices": {
-                    "A": "5 events; 0 people",
+                    "A": "5 events; 4 people",
                     "B": "4 events; 1 people",
                     "C": "6 events; 5 people",
                     "D": "7 events; 3 people"
@@ -205397,7 +205397,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family and workplace are aged 24 or below?Additionally, How many events last longer than a week?",
-                "answer": "3 people; 5 events",
+                "answer": "6 people; 5 events",
                 "target_step_id": [
                     0,
                     1,
@@ -205420,7 +205420,7 @@
                 ],
                 "choices": {
                     "A": "4 people; 4 events",
-                    "B": "3 people; 5 events",
+                    "B": "6 people; 5 events",
                     "C": "5 people; 6 events",
                     "D": "2 people; 3 events"
                 },
@@ -206755,7 +206755,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can accommodate three hundred people?Additionally, How many people are aged 28 or below?",
-                "answer": "7 events; 0 people",
+                "answer": "7 events; 5 people",
                 "target_step_id": [
                     0,
                     1,
@@ -206779,7 +206779,7 @@
                 "choices": {
                     "A": "6 events; 1 people",
                     "B": "8 events; 2 people",
-                    "C": "7 events; 0 people",
+                    "C": "7 events; 5 people",
                     "D": "5 events; 3 people"
                 },
                 "ground_truth": "C",
@@ -227869,7 +227869,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 30 or below?Additionally, How many events have a capacity of more than four hundred people?",
-                "answer": "0 people; 5 events",
+                "answer": "6 people; 5 events",
                 "target_step_id": [
                     0,
                     1,
@@ -227893,7 +227893,7 @@
                 "choices": {
                     "A": "1 person; 4 events",
                     "B": "5 people; 6 events",
-                    "C": "0 people; 5 events",
+                    "C": "6 people; 5 events",
                     "D": "10 people; 7 events"
                 },
                 "ground_truth": "C",
@@ -232885,7 +232885,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can accommodate more than five hundred people?Additionally, How many people are 30 years old or younger?",
-                "answer": "6 events; 3 people",
+                "answer": "6 events; 6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -232909,7 +232909,7 @@
                 "choices": {
                     "A": "5 events; 4 people",
                     "B": "7 events; 2 people",
-                    "C": "6 events; 3 people",
+                    "C": "6 events; 6 people",
                     "D": "8 events; 5 people"
                 },
                 "ground_truth": "C",
@@ -240075,7 +240075,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are happening in Washington, DC?Additionally, How many people are aged 26 or below?",
-                "answer": "9 events; 6 people",
+                "answer": "9 events; 7 people",
                 "target_step_id": [
                     0,
                     1,
@@ -240100,7 +240100,7 @@
                     "A": "8 events; 5 people",
                     "B": "10 events; 7 people",
                     "C": "7 events; 8 people",
-                    "D": "9 events; 6 people"
+                    "D": "9 events; 7 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-20 13:38' Saturday"
@@ -242085,7 +242085,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 24 or below?Additionally, How many events last for more than a week?",
-                "answer": "3 people; 4 events",
+                "answer": "6 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -242110,7 +242110,7 @@
                     "A": "2 people; 5 events",
                     "B": "5 people; 3 events",
                     "C": "4 people; 6 events",
-                    "D": "3 people; 4 events"
+                    "D": "6 people; 4 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-23 03:41' Tuesday"
@@ -248931,7 +248931,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 23 or below?Additionally, How many events can accommodate over five hundred people?",
-                "answer": "4 people; 3 events",
+                "answer": "6 people; 3 events",
                 "target_step_id": [
                     0,
                     1,
@@ -248953,7 +248953,7 @@
                     17
                 ],
                 "choices": {
-                    "A": "4 people; 3 events",
+                    "A": "6 people; 3 events",
                     "B": "3 people; 4 events",
                     "C": "5 people; 2 events",
                     "D": "6 people; 5 events"
@@ -249293,7 +249293,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a scale of six hundred people or more?Additionally, How many people are aged 24 or below?",
-                "answer": "5 events; 3 people",
+                "answer": "5 events; 6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -249318,7 +249318,7 @@
                     "A": "4 events; 4 people",
                     "B": "6 events; 2 people",
                     "C": "7 events; 5 people",
-                    "D": "5 events; 3 people"
+                    "D": "5 events; 6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-23 06:49' Tuesday"
@@ -251375,7 +251375,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a scale of four hundred people or more?Additionally, How many people are aged 31 or below?",
-                "answer": "5 events; 2 people",
+                "answer": "5 events; 6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -251398,7 +251398,7 @@
                 ],
                 "choices": {
                     "A": "4 events; 12 people",
-                    "B": "5 events; 2 people",
+                    "B": "5 events; 6 people",
                     "C": "6 events; 3 people",
                     "D": "7 events; 20 people"
                 },
@@ -252461,7 +252461,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family are aged 25 or below?Additionally, How many events can accommodate around eight hundred people?",
-                "answer": "2 people; 4 events",
+                "answer": "3 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -252486,7 +252486,7 @@
                     "A": "3 people; 3 events",
                     "B": "1 person; 5 events",
                     "C": "4 people; 6 events",
-                    "D": "2 people; 4 events"
+                    "D": "3 people; 4 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-22 08:35' Monday"
@@ -255919,7 +255919,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 29 or below?Additionally, How many events are located in Chicago?",
-                "answer": "3 people; 6 events",
+                "answer": "6 people; 6 events",
                 "target_step_id": [
                     0,
                     1,
@@ -255941,7 +255941,7 @@
                     25
                 ],
                 "choices": {
-                    "A": "3 people; 6 events",
+                    "A": "6 people; 6 events",
                     "B": "2 people; 5 events",
                     "C": "5 people; 7 events",
                     "D": "4 people; 9 events"
@@ -265553,7 +265553,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 26 or below?Additionally, How many events are expected to attract more than five hundred people?",
-                "answer": "4 people; 4 events",
+                "answer": "7 people; 4 events",
                 "target_step_id": [
                     0,
                     1,
@@ -265576,7 +265576,7 @@
                 ],
                 "choices": {
                     "A": "3 people; 3 events",
-                    "B": "4 people; 4 events",
+                    "B": "7 people; 4 events",
                     "C": "5 people; 5 events",
                     "D": "6 people; 6 events"
                 },
@@ -266187,7 +266187,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can accommodate more than four hundred people?Additionally, How many people in my family are aged 25 or below?",
-                "answer": "7 events; 1 people",
+                "answer": "7 events; 4 people",
                 "target_step_id": [
                     0,
                     1,
@@ -266212,7 +266212,7 @@
                     "A": "6 events; 2 people",
                     "B": "8 events; 3 people",
                     "C": "5 events; 0 people",
-                    "D": "7 events; 1 people"
+                    "D": "7 events; 4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-16 12:20' Tuesday"
@@ -271907,7 +271907,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are aged 24 or below?Additionally, How many events last longer than six days?",
-                "answer": "5 people; 5 events",
+                "answer": "7 people; 5 events",
                 "target_step_id": [
                     0,
                     1,
@@ -271929,7 +271929,7 @@
                     25
                 ],
                 "choices": {
-                    "A": "5 people; 5 events",
+                    "A": "7 people; 5 events",
                     "B": "4 people; 4 events",
                     "C": "7 people; 6 events",
                     "D": "6 people; 7 events"
@@ -276797,7 +276797,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can accommodate more than five hundred people?Additionally, How many people in my family are aged 26 or younger?",
-                "answer": "6 events; 5 people",
+                "answer": "6 events; 6 people",
                 "target_step_id": [
                     0,
                     1,
@@ -276820,7 +276820,7 @@
                 ],
                 "choices": {
                     "A": "5 events; 3 people",
-                    "B": "6 events; 5 people",
+                    "B": "6 events; 6 people",
                     "C": "7 events; 7 people",
                     "D": "4 events; 5 persons"
                 },
