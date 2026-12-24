@@ -1213,7 +1213,7 @@
                     "A": "2 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -4862,7 +4862,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "0 people",
-                    "C": "11 people",
+                    "C": "3 people",
                     "D": "1 people"
                 },
                 "ground_truth": "D",
@@ -7306,7 +7306,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "10 people",
+                    "B": "3 people",
                     "C": "1 people",
                     "D": "0 people"
                 },
@@ -8474,7 +8474,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 161 cm tall or shorter?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         19,
@@ -8511,8 +8511,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
-                    "C": "2 people",
+                    "B": "1 people",
+                    "C": "5 people",
                     "D": "4 people"
                 },
                 "ground_truth": "C",
@@ -10926,7 +10926,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the population of Phoenix, AZ?",
-                "answer": "0 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         16,
@@ -10963,9 +10963,9 @@
                 ],
                 "choices": {
                     "A": "1 people",
-                    "B": "2 people",
+                    "B": "4 people",
                     "C": "3 people",
-                    "D": "0 people"
+                    "D": "2 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:46' Tuesday"
@@ -12184,7 +12184,7 @@
                     "A": "3 people",
                     "B": "4 people",
                     "C": "2 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -14608,7 +14608,7 @@
                     "A": "2 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -15795,7 +15795,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are there from Atlanta, GA?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         11,
@@ -15831,9 +15831,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 people",
-                    "B": "2 people",
-                    "C": "1 person",
+                    "A": "2 people",
+                    "B": "4 people",
+                    "C": "1 people",
                     "D": "3 people"
                 },
                 "ground_truth": "A",
@@ -17000,7 +17000,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays during the summer months?",
-                "answer": "2 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         18,
@@ -17036,8 +17036,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "1 person",
+                    "A": "4 people",
+                    "B": "1 people",
                     "C": "3 people",
                     "D": "5 people"
                 },
@@ -21927,9 +21927,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "12 people",
+                    "B": "1 people",
                     "C": "2 people",
-                    "D": "20 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -30524,7 +30524,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "B",
@@ -31736,7 +31736,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -36647,7 +36647,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -40333,7 +40333,7 @@
                     "A": "1 people",
                     "B": "3 people",
                     "C": "2 people",
-                    "D": "25 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -42770,7 +42770,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "12 people",
+                    "C": "7 people",
                     "D": "6 people"
                 },
                 "ground_truth": "D",
@@ -46420,7 +46420,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "5 people",
-                    "C": "3 people",
+                    "C": "4 people",
                     "D": "3 people"
                 },
                 "ground_truth": "D",
@@ -47624,7 +47624,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "20 people",
+                    "B": "1 people",
                     "C": "5 people",
                     "D": "2 people"
                 },
@@ -48838,7 +48838,7 @@
                     "A": "2 people",
                     "B": "3 people",
                     "C": "4 people",
-                    "D": "10 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -50062,7 +50062,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "4 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "7 people"
                 },
@@ -51304,7 +51304,7 @@
                     "A": "3 people",
                     "B": "2 people",
                     "C": "4 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:46' Tuesday"
@@ -52536,7 +52536,7 @@
                 "choices": {
                     "A": "4 people",
                     "B": "2 people",
-                    "C": "3.5 people",
+                    "C": "5 people",
                     "D": "3 people"
                 },
                 "ground_truth": "D",
@@ -56207,7 +56207,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "B",
@@ -57381,7 +57381,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people come from cities in the southern United States?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         17,
@@ -57417,9 +57417,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
+                    "A": "5 people",
                     "B": "2 people",
-                    "C": "3 people",
+                    "C": "4 people",
                     "D": "6 people"
                 },
                 "ground_truth": "C",
@@ -58607,7 +58607,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are there from Texas?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         15,
@@ -58643,10 +58643,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "12 people",
-                    "B": "21 people",
-                    "C": "2 people",
-                    "D": "3 people"
+                    "A": "4 people",
+                    "B": "2 people",
+                    "C": "3 people",
+                    "D": "5 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -59847,7 +59847,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in someone's life have their birthday in the same month as them?",
-                "answer": "8 people",
+                "answer": "1 people",
                 "target_step_id": [
                     [
                         8,
@@ -59884,8 +59884,8 @@
                 ],
                 "choices": {
                     "A": "7 people",
-                    "B": "8 people",
-                    "C": "10 people",
+                    "B": "1 people",
+                    "C": "2 people",
                     "D": "5 people"
                 },
                 "ground_truth": "B",
@@ -64781,7 +64781,7 @@
                 ],
                 "choices": {
                     "A": "7 people",
-                    "B": "12 people",
+                    "B": "6 people",
                     "C": "5 people",
                     "D": "8 people"
                 },
@@ -68453,7 +68453,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -69686,7 +69686,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "6 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "B",
@@ -70853,7 +70853,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people come from a hometown in a state that begins with the letter \"N\"?",
-                "answer": "3 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         19,
@@ -70889,9 +70889,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "2 people",
                     "B": "5 people",
-                    "C": "2 people",
+                    "C": "3 people",
                     "D": "4 people"
                 },
                 "ground_truth": "A",
@@ -72079,7 +72079,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 155 cm tall or shorter?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         16,
@@ -72116,8 +72116,8 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "4 people",
-                    "C": "3 people",
+                    "B": "3 people",
+                    "C": "4 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -77011,7 +77011,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 160 cm tall or shorter?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         11,
@@ -77047,8 +77047,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "3 people",
+                    "A": "3 people",
+                    "B": "4 people",
                     "C": "1 people",
                     "D": "5 people"
                 },
@@ -84370,7 +84370,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "3 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "A",
@@ -86836,7 +86836,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "B",
@@ -88010,7 +88010,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people does one know who are 160 cm tall or shorter?",
-                "answer": "4 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         9,
@@ -88046,8 +88046,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 people",
-                    "B": "4 people",
+                    "A": "4 people",
+                    "B": "5 people",
                     "C": "3 people",
                     "D": "6 people"
                 },
@@ -89243,7 +89243,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in their family and work circle have birthdays in the same month?",
-                "answer": "5 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         16,
@@ -89281,7 +89281,7 @@
                 "choices": {
                     "A": "4 people",
                     "B": "6 people",
-                    "C": "5 people",
+                    "C": "2 people",
                     "D": "3 people"
                 },
                 "ground_truth": "C",
@@ -90413,7 +90413,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are taller than 160 cm?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         17,
@@ -90449,8 +90449,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
-                    "B": "3 people",
+                    "A": "3 people",
+                    "B": "4 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -91683,7 +91683,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "1 person",
+                    "B": "3 people",
                     "C": "0 people",
                     "D": "1 people"
                 },
@@ -92895,7 +92895,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "4 people"
                 },
@@ -94122,7 +94122,7 @@
                 "choices": {
                     "A": "6 people",
                     "B": "3 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "A",
@@ -96580,7 +96580,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "20 people",
+                    "B": "1 people",
                     "C": "5 people",
                     "D": "2 people"
                 },
@@ -97755,7 +97755,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people exceed a height of 160 cm?",
-                "answer": "2 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         6,
@@ -97792,9 +97792,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "5 people",
-                    "D": "2 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -100223,7 +100223,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "4 people"
                 },
@@ -101457,7 +101457,7 @@
                 "choices": {
                     "A": "4 people",
                     "B": "6 people",
-                    "C": "5.5 people",
+                    "C": "7 people",
                     "D": "5 people"
                 },
                 "ground_truth": "D",
@@ -102638,7 +102638,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many residents are there in Phoenix, AZ?",
-                "answer": "0 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         10,
@@ -102674,10 +102674,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
-                    "B": "0 people",
+                    "A": "1 people",
+                    "B": "3 people",
                     "C": "5 people",
-                    "D": "10 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -105086,7 +105086,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "3 people",
-                    "C": "12 people",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -106306,7 +106306,7 @@
                     "A": "3 people",
                     "B": "2 people",
                     "C": "5 people",
-                    "D": "2.5 people"
+                    "D": "1 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -108762,7 +108762,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "3 people",
                     "D": "4 people"
@@ -112426,7 +112426,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "12 people",
+                    "A": "1 people",
                     "B": "3 people",
                     "C": "5 people",
                     "D": "2 people"
@@ -113668,8 +113668,8 @@
                 "choices": {
                     "A": "5 people",
                     "B": "3 people",
-                    "C": "1 person",
-                    "D": "4 people"
+                    "C": "1 people",
+                    "D": "6 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:46' Tuesday"
@@ -119757,7 +119757,7 @@
                     "A": "5 people",
                     "B": "3 people",
                     "C": "4 people",
-                    "D": "4.5 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:46' Tuesday"
@@ -128304,7 +128304,7 @@
                     "A": "5 people",
                     "B": "4 people",
                     "C": "6 people",
-                    "D": "15 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -131901,7 +131901,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in San Antonio, TX?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         13,
@@ -131937,10 +131937,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "10 people",
+                    "A": "3 people",
+                    "B": "1 people",
                     "C": "5 people",
-                    "D": "1 people"
+                    "D": "2 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -133156,7 +133156,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "3 people",
                     "D": "4 people"
@@ -135590,7 +135590,7 @@
                     "A": "2 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "2.5 people"
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -136793,7 +136793,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "10 people",
+                    "B": "6 people",
                     "C": "4 people",
                     "D": "5 people"
                 },
@@ -139226,7 +139226,7 @@
                     "A": "4 people",
                     "B": "5 people",
                     "C": "6 people",
-                    "D": "3 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -141642,7 +141642,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -147723,7 +147723,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "D",
@@ -153829,7 +153829,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in someone's life have birthdays in the same month as Jackson?",
-                "answer": "6 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         1,
@@ -153867,7 +153867,7 @@
                 "choices": {
                     "A": "5 people",
                     "B": "7 people",
-                    "C": "6 people",
+                    "C": "2 people",
                     "D": "8 people"
                 },
                 "ground_truth": "C",
@@ -155056,7 +155056,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "3 people",
                     "C": "4 people",
                     "D": "2 people"
@@ -157486,7 +157486,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Denver, CO?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         14,
@@ -157522,10 +157522,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "3 people",
                     "B": "0 people",
                     "C": "5 people",
-                    "D": "1 people"
+                    "D": "2 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -158741,7 +158741,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "0 people",
                     "C": "2 people",
                     "D": "3 people"
@@ -162421,7 +162421,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "12 people",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -163631,9 +163631,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "30 people",
-                    "B": "25 people",
-                    "C": "20 people",
+                    "A": "4 people",
+                    "B": "2 people",
+                    "C": "5 people",
                     "D": "3 people"
                 },
                 "ground_truth": "D",
@@ -166072,7 +166072,7 @@
                     "A": "6 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -170997,7 +170997,7 @@
                     "A": "5 people",
                     "B": "4 people",
                     "C": "6 people",
-                    "D": "10 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:47' Tuesday"
@@ -175865,7 +175865,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "7 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -178297,7 +178297,7 @@
                     "A": "3 people",
                     "B": "2 people",
                     "C": "5 people",
-                    "D": "10 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -184318,7 +184318,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays in the same month as mine?",
-                "answer": "8 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         14,
@@ -184354,9 +184354,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "9 people",
+                    "A": "3 people",
                     "B": "5 people",
-                    "C": "8 people",
+                    "C": "2 people",
                     "D": "7 people"
                 },
                 "ground_truth": "C",
@@ -185523,7 +185523,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Charlotte, NC?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         18,
@@ -185559,9 +185559,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 people",
-                    "B": "2 people",
-                    "C": "10 people",
+                    "A": "2 people",
+                    "B": "3 people",
+                    "C": "1 people",
                     "D": "0 people"
                 },
                 "ground_truth": "A",
@@ -186787,7 +186787,7 @@
                 "choices": {
                     "A": "1 people",
                     "B": "3 people",
-                    "C": "12 people",
+                    "C": "4 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -189247,7 +189247,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "4 people",
-                    "D": "4 individuals"
+                    "D": "6 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -192879,7 +192879,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in the family and work circle have a PhD?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         16,
@@ -192917,8 +192917,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "6 people",
-                    "D": "4 people"
+                    "C": "7 people",
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -197806,8 +197806,8 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "12 people",
-                    "C": "20 people",
+                    "B": "1 people",
+                    "C": "4 people",
                     "D": "3 people"
                 },
                 "ground_truth": "A",
@@ -198988,7 +198988,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays in the second half of the year?",
-                "answer": "4 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         8,
@@ -199025,8 +199025,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "5 people",
-                    "C": "4 people",
+                    "B": "4 people",
+                    "C": "5 people",
                     "D": "6 people"
                 },
                 "ground_truth": "C",
@@ -200207,7 +200207,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people they know work in Chicago, IL?",
-                "answer": "0 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         10,
@@ -200243,8 +200243,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "0 people",
-                    "B": "1 person",
+                    "A": "3 people",
+                    "B": "1 people",
                     "C": "5 people",
                     "D": "2 people"
                 },
@@ -201433,7 +201433,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 155 cm tall or shorter?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         9,
@@ -201470,8 +201470,8 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "3 people",
-                    "C": "1 person",
+                    "B": "4 people",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "B",
@@ -210022,7 +210022,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Ohio?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         0,
@@ -210059,9 +210059,9 @@
                 ],
                 "choices": {
                     "A": "0 people",
-                    "B": "12 people",
-                    "C": "1 people",
-                    "D": "1 person"
+                    "B": "3 people",
+                    "C": "2 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -211220,7 +211220,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people that he knows have a Master's degree?",
-                "answer": "4 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         15,
@@ -211256,10 +211256,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "2 people",
                     "B": "5 people",
-                    "C": "4 people",
-                    "D": "4 students"
+                    "C": "3 people",
+                    "D": "4 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:40' Tuesday"
@@ -213651,7 +213651,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays during the summer months?",
-                "answer": "2 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         19,
@@ -213687,10 +213687,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
+                    "A": "4 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -214856,7 +214856,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people that person knows work in Orlando, FL?",
-                "answer": "0 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         3,
@@ -214892,10 +214892,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "5 people",
                     "C": "2 people",
-                    "D": "0 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -217266,7 +217266,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many family members and coworkers share a birthday month with me?",
-                "answer": "8 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         0,
@@ -217303,9 +217303,9 @@
                 ],
                 "choices": {
                     "A": "7 people",
-                    "B": "9 people",
-                    "C": "8 people",
-                    "D": "10 people"
+                    "B": "3 people",
+                    "C": "2 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -218550,9 +218550,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "12 people",
+                    "B": "1 people",
                     "C": "2 people",
-                    "D": "20 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:47' Tuesday"
@@ -224625,8 +224625,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "12 people",
-                    "D": "20 people"
+                    "C": "1 people",
+                    "D": "4 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -228315,7 +228315,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "4 people",
                     "D": "3 people"
@@ -230717,7 +230717,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many family members have a Bachelor's degree?",
-                "answer": "8 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         8,
@@ -230753,9 +230753,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "8 people",
+                    "A": "3 people",
                     "B": "7 people",
-                    "C": "10 people",
+                    "C": "4 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -231966,7 +231966,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "4 people"
                 },
@@ -233201,7 +233201,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "2 people",
-                    "D": "12 people"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -235639,7 +235639,7 @@
                     "A": "6 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -236833,7 +236833,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are taller than 160 cm?",
-                "answer": "3 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         12,
@@ -236871,8 +236871,8 @@
                 "choices": {
                     "A": "2 people",
                     "B": "4 people",
-                    "C": "5 people",
-                    "D": "3 people"
+                    "C": "6 people",
+                    "D": "5 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -238031,7 +238031,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many family members or coworkers have an Associate Degree?",
-                "answer": "6 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         14,
@@ -238067,8 +238067,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "6 people",
-                    "B": "5 people",
+                    "A": "5 people",
+                    "B": "6 people",
                     "C": "7 people",
                     "D": "8 people"
                 },
@@ -251475,7 +251475,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are employed in Atlanta, GA?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         7,
@@ -251511,10 +251511,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "3 people",
-                    "C": "20 people",
-                    "D": "12 people"
+                    "A": "3 people",
+                    "B": "4 people",
+                    "C": "2 people",
+                    "D": "5 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -256432,7 +256432,7 @@
                     "A": "3 people",
                     "B": "6 people",
                     "C": "5 people",
-                    "D": "12 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -257598,7 +257598,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are 161 cm tall or taller?",
-                "answer": "5 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         5,
@@ -257635,8 +257635,8 @@
                 ],
                 "choices": {
                     "A": "4 people",
-                    "B": "5 people",
-                    "C": "6 people",
+                    "B": "6 people",
+                    "C": "5 people",
                     "D": "7 people"
                 },
                 "ground_truth": "B",
@@ -261227,7 +261227,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many individuals are from Atlanta, GA?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         19,
@@ -261263,9 +261263,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "10 people",
-                    "C": "1 people",
+                    "A": "1 people",
+                    "B": "4 people",
+                    "C": "2 people",
                     "D": "3 people"
                 },
                 "ground_truth": "C",
@@ -262446,7 +262446,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people do they know who work in Los Angeles, CA?",
-                "answer": "0 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         0,
@@ -262482,9 +262482,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
-                    "B": "0 people",
-                    "C": "5 people",
+                    "A": "1 people",
+                    "B": "5 people",
+                    "C": "6 people",
                     "D": "3 people"
                 },
                 "ground_truth": "B",
@@ -263688,7 +263688,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "4 people",
                     "D": "2 people"
                 },
@@ -264915,7 +264915,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "3 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "A",
@@ -267375,7 +267375,7 @@
                     "A": "4 people",
                     "B": "6 people",
                     "C": "5 people",
-                    "D": "5 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -269803,7 +269803,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "3 people",
                     "C": "5 people",
                     "D": "2 people"
@@ -272233,7 +272233,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Los Angeles, CA?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         11,
@@ -272269,10 +272269,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "1 people",
-                    "C": "10 people",
-                    "D": "15 people"
+                    "A": "3 people",
+                    "B": "2 people",
+                    "C": "1 people",
+                    "D": "4 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:46' Tuesday"
@@ -274693,7 +274693,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "4 people",
                     "C": "2 people",
                     "D": "0 people"
@@ -279585,8 +279585,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "0 people",
-                    "C": "12 people",
-                    "D": "1 person"
+                    "C": "4 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -282035,7 +282035,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "5 people",
                     "D": "3 people"
@@ -283256,7 +283256,7 @@
                 "choices": {
                     "A": "4 people",
                     "B": "1 people",
-                    "C": "10 people",
+                    "C": "3 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -284476,7 +284476,7 @@
                     "A": "7 people",
                     "B": "6 people",
                     "C": "5 people",
-                    "D": "10 people"
+                    "D": "8 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -288087,7 +288087,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays between the months of June and October?",
-                "answer": "4 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         8,
@@ -288124,8 +288124,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "5 people",
-                    "C": "4 people",
+                    "B": "4 people",
+                    "C": "5 people",
                     "D": "6 people"
                 },
                 "ground_truth": "C",
@@ -291732,7 +291732,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "4 people"
                 },
@@ -294105,7 +294105,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people does one know that work in New York, NY?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         5,
@@ -294142,9 +294142,9 @@
                 ],
                 "choices": {
                     "A": "0 people",
-                    "B": "2 people",
+                    "B": "1 people",
                     "C": "3 people",
-                    "D": "1 people"
+                    "D": "2 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -296587,7 +296587,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -300224,8 +300224,8 @@
                 "choices": {
                     "A": "7 people",
                     "B": "8 people",
-                    "C": "9 people",
-                    "D": "10 people"
+                    "C": "6 people",
+                    "D": "5 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -301458,7 +301458,7 @@
                     "A": "4 people",
                     "B": "6 people",
                     "C": "5 people",
-                    "D": "5.5 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -305114,7 +305114,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "4 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -308744,7 +308744,7 @@
                     "A": "4 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "4 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -311157,7 +311157,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in my family have a PhD?",
-                "answer": "1 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         6,
@@ -311194,9 +311194,9 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "1 people",
-                    "C": "1 person",
-                    "D": "3 people"
+                    "B": "3 people",
+                    "C": "1 people",
+                    "D": "4 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -313641,7 +313641,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "2 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -314807,7 +314807,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Atlanta, GA?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         8,
@@ -314843,8 +314843,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "1 people",
+                    "A": "1 people",
+                    "B": "2 people",
                     "C": "0 people",
                     "D": "3 people"
                 },
@@ -316057,7 +316057,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -331947,7 +331947,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "2 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -335603,7 +335603,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -338033,8 +338033,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
-                    "C": "2.5 people",
+                    "B": "1 people",
+                    "C": "4 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -339258,7 +339258,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "3 people",
                     "D": "5 people"
@@ -340484,10 +340484,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "12 people",
-                    "B": "22 people",
+                    "A": "3 people",
+                    "B": "1 people",
                     "C": "2 people",
-                    "D": "32 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -341704,9 +341704,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
-                    "D": "20 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -342938,8 +342938,8 @@
                 "choices": {
                     "A": "5 people",
                     "B": "3 people",
-                    "C": "4 people",
-                    "D": "1 person"
+                    "C": "6 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -351440,7 +351440,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in the circle are from the southeastern United States?",
-                "answer": "7 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         6,
@@ -351477,9 +351477,9 @@
                 ],
                 "choices": {
                     "A": "6 people",
-                    "B": "7 people",
+                    "B": "5 people",
                     "C": "8 people",
-                    "D": "5 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -352659,7 +352659,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people measure over 160 cm in height?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         12,
@@ -352695,9 +352695,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "4 people",
                     "B": "2 people",
-                    "C": "4 people",
+                    "C": "3 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -353889,7 +353889,7 @@
                     "A": "5 people",
                     "B": "8 people",
                     "C": "6 people",
-                    "D": "9 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:39' Tuesday"
@@ -355122,7 +355122,7 @@
                     "A": "3 people",
                     "B": "4 people",
                     "C": "5 people",
-                    "D": "4 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -363638,10 +363638,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
-                    "B": "4 people",
+                    "A": "1 people",
+                    "B": "6 people",
                     "C": "5 people",
-                    "D": "10 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -366054,7 +366054,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are employed in San Francisco, CA?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         4,
@@ -366090,9 +366090,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "15 people",
-                    "B": "20 people",
-                    "C": "2 people",
+                    "A": "4 people",
+                    "B": "2 people",
+                    "C": "3 people",
                     "D": "5 people"
                 },
                 "ground_truth": "C",
@@ -372198,7 +372198,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Miami, FL?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         15,
@@ -372234,10 +372234,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
-                    "B": "2 people",
-                    "C": "1 people",
-                    "D": "3 persons"
+                    "A": "1 people",
+                    "B": "4 people",
+                    "C": "2 people",
+                    "D": "3 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -373449,7 +373449,7 @@
                     "A": "4 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "4 persons"
+                    "D": "6 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -374629,7 +374629,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in one's family and work circle have a Bachelor's degree?",
-                "answer": "7 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         9,
@@ -374667,8 +374667,8 @@
                 "choices": {
                     "A": "6 people",
                     "B": "8 people",
-                    "C": "9 people",
-                    "D": "7 people"
+                    "C": "4 people",
+                    "D": "3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -375885,9 +375885,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "20 people",
+                    "B": "4 people",
                     "C": "2 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -379514,8 +379514,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "12 people",
-                    "C": "1 person",
+                    "B": "4 people",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -383180,7 +383180,7 @@
                     "A": "5 people",
                     "B": "6 people",
                     "C": "7 people",
-                    "D": "12 people"
+                    "D": "8 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -390477,10 +390477,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "6 people",
                     "C": "5 people",
-                    "D": "10 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -392924,7 +392924,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "20 people",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "B",
@@ -400274,7 +400274,7 @@
                     "A": "4 people",
                     "B": "6 people",
                     "C": "5 people",
-                    "D": "5 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:46' Tuesday"
@@ -402659,7 +402659,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays during the summer months?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         17,
@@ -402695,10 +402695,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "4 people",
                     "B": "5 people",
-                    "C": "2 people",
-                    "D": "1 person"
+                    "C": "3 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -403937,7 +403937,7 @@
                 "choices": {
                     "A": "4 people",
                     "B": "3 people",
-                    "C": "14 people",
+                    "C": "6 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -405169,7 +405169,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -407599,10 +407599,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "30 people",
-                    "B": "300 people",
+                    "A": "4 people",
+                    "B": "2 people",
                     "C": "3 people",
-                    "D": "12 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -410052,7 +410052,7 @@
                 ],
                 "choices": {
                     "A": "8 people",
-                    "B": "9 people",
+                    "B": "5 people",
                     "C": "7 people",
                     "D": "6 people"
                 },
@@ -413686,7 +413686,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are employed in New York, NY?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         6,
@@ -413722,9 +413722,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "3 people",
-                    "C": "20 people",
+                    "A": "3 people",
+                    "B": "4 people",
+                    "C": "2 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -416104,10 +416104,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "3 people",
-                    "D": "20 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -423456,7 +423456,7 @@
                     "A": "3 people",
                     "B": "2 people",
                     "C": "4 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -430769,8 +430769,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "1 person",
-                    "D": "2 people"
+                    "C": "1 people",
+                    "D": "4 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -431943,7 +431943,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many family members have a degree beyond high school?",
-                "answer": "6 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         20,
@@ -431979,9 +431979,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "6 people",
+                    "A": "7 people",
                     "B": "5 people",
-                    "C": "7 people",
+                    "C": "6 people",
                     "D": "8 people"
                 },
                 "ground_truth": "A",
@@ -433155,7 +433155,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in New Orleans?",
-                "answer": "0 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         10,
@@ -433191,9 +433191,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
-                    "B": "2 people",
-                    "C": "0 people",
+                    "A": "1 people",
+                    "B": "4 people",
+                    "C": "2 people",
                     "D": "3 people"
                 },
                 "ground_truth": "C",
@@ -436849,7 +436849,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "2.5 people",
+                    "B": "4 people",
                     "C": "1 people",
                     "D": "2 people"
                 },
@@ -438024,7 +438024,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Boston, MA?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         18,
@@ -438060,9 +438060,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "1 people",
-                    "C": "1 person",
+                    "A": "3 people",
+                    "B": "2 people",
+                    "C": "1 people",
                     "D": "0 people"
                 },
                 "ground_truth": "B",
@@ -440448,7 +440448,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people does someone know who has a Master's degree?",
-                "answer": "4 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         0,
@@ -440485,9 +440485,9 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "3 people",
+                    "B": "4 people",
                     "C": "6 people",
-                    "D": "4 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:39' Tuesday"
@@ -447770,10 +447770,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "30 people",
+                    "A": "4 people",
                     "B": "3 people",
-                    "C": "10 people",
-                    "D": "13 people"
+                    "C": "2 people",
+                    "D": "5 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -450196,7 +450196,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -458764,7 +458764,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "3 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "B",
@@ -462398,7 +462398,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "3 people",
                     "D": "4 people"
@@ -463634,7 +463634,7 @@
                     "A": "7 people",
                     "B": "8 people",
                     "C": "6 people",
-                    "D": "9 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -464821,7 +464821,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many members of my family have a college degree or higher?",
-                "answer": "6 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         16,
@@ -464857,9 +464857,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 people",
+                    "A": "6 people",
                     "B": "7 people",
-                    "C": "6 people",
+                    "C": "5 people",
                     "D": "8 people"
                 },
                 "ground_truth": "C",
@@ -467296,9 +467296,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "2.5 people",
+                    "B": "4 people",
                     "C": "2 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:42' Tuesday"
@@ -468531,7 +468531,7 @@
                     "A": "3 people",
                     "B": "2 people",
                     "C": "5 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -470959,9 +470959,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1",
-                    "B": "37",
-                    "C": "3",
+                    "A": "1 people",
+                    "B": "6 people",
+                    "C": "3 people",
                     "D": "5 people"
                 },
                 "ground_truth": "D",
@@ -473382,7 +473382,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays during the summer?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         20,
@@ -473418,9 +473418,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "3 people",
-                    "C": "1 person",
+                    "A": "3 people",
+                    "B": "4 people",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -474612,7 +474612,7 @@
                     "A": "7 people",
                     "B": "6 people",
                     "C": "8 people",
-                    "D": "9 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:39' Tuesday"
@@ -475843,9 +475843,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "5 people",
+                    "B": "7 people",
                     "C": "6 people",
-                    "D": "7 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -478254,8 +478254,8 @@
                 "choices": {
                     "A": "5 people",
                     "B": "3 people",
-                    "C": "4 people",
-                    "D": "1 person"
+                    "C": "6 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -479421,7 +479421,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in their circle have birthdays during the summer?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         7,
@@ -479458,9 +479458,9 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3 people",
+                    "B": "4 people",
                     "C": "5 people",
-                    "D": "4 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -480633,7 +480633,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people come from cities in the eastern United States?",
-                "answer": "6 people",
+                "answer": "7 people",
                 "target_step_id": [
                     [
                         4,
@@ -480669,9 +480669,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "7 people",
+                    "A": "6 people",
                     "B": "5 people",
-                    "C": "6 people",
+                    "C": "7 people",
                     "D": "8 people"
                 },
                 "ground_truth": "C",
@@ -484306,7 +484306,7 @@
                 ],
                 "choices": {
                     "A": "8 people",
-                    "B": "9 people",
+                    "B": "5 people",
                     "C": "6 people",
                     "D": "7 people"
                 },
@@ -485474,7 +485474,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people have birthdays in the same month as me?",
-                "answer": "8 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         16,
@@ -485510,10 +485510,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "8 people",
+                    "A": "2 people",
                     "B": "7 people",
                     "C": "5 people",
-                    "D": "10 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -489103,7 +489103,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people work in San Francisco that I know?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         12,
@@ -489139,8 +489139,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
-                    "B": "0 people",
+                    "A": "1 people",
+                    "B": "4 people",
                     "C": "2 people",
                     "D": "3 people"
                 },
@@ -491562,7 +491562,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in this person's life have birthdays in the same month as them?",
-                "answer": "8 people",
+                "answer": "0 people",
                 "target_step_id": [
                     [
                         8,
@@ -491599,8 +491599,8 @@
                 ],
                 "choices": {
                     "A": "5 people",
-                    "B": "8 people",
-                    "C": "10 people",
+                    "B": "0 people",
+                    "C": "1 people",
                     "D": "6 people"
                 },
                 "ground_truth": "B",
@@ -495276,7 +495276,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "3 people",
                     "C": "4 people",
                     "D": "2 people"
@@ -497678,7 +497678,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays in the second half of the year?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         12,
@@ -497714,8 +497714,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
-                    "B": "6 people",
+                    "A": "6 people",
+                    "B": "7 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -498949,7 +498949,7 @@
                 "choices": {
                     "A": "1 people",
                     "B": "2 people",
-                    "C": "3 people",
+                    "C": "5 people",
                     "D": "4 people"
                 },
                 "ground_truth": "D",
@@ -501356,7 +501356,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people come from Denver, CO?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         10,
@@ -501392,10 +501392,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 people",
-                    "B": "1 person",
+                    "A": "3 people",
+                    "B": "1 people",
                     "C": "0 people",
-                    "D": "1 people"
+                    "D": "2 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -503847,7 +503847,7 @@
                     "A": "5 people",
                     "B": "4 people",
                     "C": "6 people",
-                    "D": "10 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -509953,8 +509953,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "12 people",
-                    "B": "20 people",
+                    "A": "3 people",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -512397,7 +512397,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 157 cm tall or shorter?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         12,
@@ -512433,10 +512433,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
-                    "B": "1 person",
+                    "A": "2 people",
+                    "B": "1 people",
                     "C": "4 people",
-                    "D": "2 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -514835,7 +514835,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthday during the summer months?",
-                "answer": "1 people",
+                "answer": "2 people",
                 "target_step_id": [
                     [
                         2,
@@ -514872,9 +514872,9 @@
                 ],
                 "choices": {
                     "A": "0 people",
-                    "B": "10 people",
+                    "B": "3 people",
                     "C": "5 people",
-                    "D": "1 people"
+                    "D": "2 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -516119,7 +516119,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -517308,7 +517308,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in their family and workplace have an Associate Degree?",
-                "answer": "8 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         9,
@@ -517345,8 +517345,8 @@
                 ],
                 "choices": {
                     "A": "7 people",
-                    "B": "9 people",
-                    "C": "8 people",
+                    "B": "4 people",
+                    "C": "5 people",
                     "D": "6 people"
                 },
                 "ground_truth": "C",
@@ -519760,7 +519760,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people do they know who work in New York, NY?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         6,
@@ -519796,10 +519796,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "2 people",
                     "C": "5 people",
-                    "D": "0 people"
+                    "D": "4 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -525876,7 +525876,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people does someone know that work in Chicago, IL?",
-                "answer": "0 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         9,
@@ -525912,8 +525912,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
-                    "B": "0 people",
+                    "A": "1 people",
+                    "B": "4 people",
                     "C": "2 people",
                     "D": "3 people"
                 },
@@ -527095,7 +527095,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in the family or workplace have a Master's degree?",
-                "answer": "7 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         3,
@@ -527131,10 +527131,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "6 people",
+                    "A": "7 people",
                     "B": "8 people",
                     "C": "5 people",
-                    "D": "7 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -536884,8 +536884,8 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "12 people",
-                    "C": "20 people",
+                    "B": "1 people",
+                    "C": "4 people",
                     "D": "2 people"
                 },
                 "ground_truth": "D",
@@ -538091,7 +538091,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "2 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -539243,7 +539243,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in the family have a Master's degree?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         16,
@@ -539279,10 +539279,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
+                    "A": "4 people",
                     "B": "2 people",
                     "C": "5 people",
-                    "D": "4 people"
+                    "D": "3 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:39' Tuesday"
@@ -540483,7 +540483,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people live in Chicago?",
-                "answer": "2 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         5,
@@ -540519,9 +540519,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 people",
-                    "B": "1 person",
-                    "C": "2 people",
+                    "A": "2 people",
+                    "B": "1 people",
+                    "C": "3 people",
                     "D": "4 people"
                 },
                 "ground_truth": "C",
@@ -545317,7 +545317,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are employed in New York, NY?",
-                "answer": "8 people",
+                "answer": "3 people",
                 "target_step_id": [
                     [
                         6,
@@ -545354,9 +545354,9 @@
                 ],
                 "choices": {
                     "A": "7 people",
-                    "B": "8 people",
-                    "C": "15 people",
-                    "D": "9 people"
+                    "B": "3 people",
+                    "C": "4 people",
+                    "D": "2 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -546547,7 +546547,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "2 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:39' Tuesday"
@@ -548978,7 +548978,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "7 people",
-                    "D": "6 people"
+                    "D": "8 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -550165,7 +550165,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 165 cm tall or shorter?",
-                "answer": "4 people",
+                "answer": "6 people",
                 "target_step_id": [
                     [
                         4,
@@ -550201,10 +550201,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
+                    "A": "6 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "6 people"
+                    "D": "7 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -551436,8 +551436,8 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "10 people",
-                    "D": "1 person"
+                    "C": "4 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -552663,7 +552663,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "4 people",
-                    "D": "4 people and 2 cm"
+                    "D": "6 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -556320,7 +556320,7 @@
                     "A": "4 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "4 people"
+                    "D": "6 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -559955,7 +559955,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "4 people"
                 },
                 "ground_truth": "B",
@@ -561186,10 +561186,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "12 people",
+                    "A": "7 people",
                     "B": "6 people",
                     "C": "4 people",
-                    "D": "10 people"
+                    "D": "5 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -564831,7 +564831,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "5 people",
-                    "C": "4 people",
+                    "C": "6 people",
                     "D": "1 people"
                 },
                 "ground_truth": "B",
@@ -569734,7 +569734,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "4 people",
                     "D": "2 people"
                 },
@@ -570967,7 +570967,7 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "1 person",
+                    "B": "0 people",
                     "C": "3 people",
                     "D": "1 people"
                 },
@@ -572180,7 +572180,7 @@
                 "choices": {
                     "A": "5 people",
                     "B": "3 people",
-                    "C": "4 people",
+                    "C": "6 people",
                     "D": "2 people"
                 },
                 "ground_truth": "A",
@@ -573361,7 +573361,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthday in the second half of the year?",
-                "answer": "2 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         2,
@@ -573398,9 +573398,9 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "5 people",
-                    "C": "2 people",
-                    "D": "1 person"
+                    "B": "6 people",
+                    "C": "5 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -575778,7 +575778,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people in the family and at the workplace have a Bachelor's degree?",
-                "answer": "7 people",
+                "answer": "5 people",
                 "target_step_id": [
                     [
                         9,
@@ -575814,9 +575814,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "7 people",
+                    "A": "5 people",
                     "B": "6 people",
-                    "C": "5 people",
+                    "C": "4 people",
                     "D": "8 people"
                 },
                 "ground_truth": "A",
@@ -577049,7 +577049,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "B",
@@ -578282,7 +578282,7 @@
                 "choices": {
                     "A": "3 people",
                     "B": "2 people",
-                    "C": "1 person",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "B",
@@ -579507,9 +579507,9 @@
                 ],
                 "choices": {
                     "A": "2 people",
-                    "B": "3",
-                    "C": "5",
-                    "D": "1"
+                    "B": "3 people",
+                    "C": "5 people",
+                    "D": "1 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:44' Tuesday"
@@ -583159,7 +583159,7 @@
                     "A": "3 people",
                     "B": "5 people",
                     "C": "4 people",
-                    "D": "4 individuals"
+                    "D": "6 people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 10:43' Tuesday"
@@ -586784,7 +586784,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people are 160 centimeters tall or shorter?",
-                "answer": "1 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         11,
@@ -586822,7 +586822,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "3 people",
-                    "C": "1 people",
+                    "C": "4 people",
                     "D": "0 people"
                 },
                 "ground_truth": "C",
@@ -590436,8 +590436,8 @@
                 ],
                 "choices": {
                     "A": "4 people",
-                    "B": "3 people",
-                    "C": "10 people",
+                    "B": "5 people",
+                    "C": "3 people",
                     "D": "2 people"
                 },
                 "ground_truth": "A",
@@ -592902,7 +592902,7 @@
                 ],
                 "choices": {
                     "A": "3 people",
-                    "B": "1 person",
+                    "B": "1 people",
                     "C": "2 people",
                     "D": "4 people"
                 },
@@ -597798,7 +597798,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 person",
+                    "A": "1 people",
                     "B": "3 people",
                     "C": "2 people",
                     "D": "5 people"
@@ -599034,7 +599034,7 @@
                     "A": "4 people",
                     "B": "3 people",
                     "C": "5 people",
-                    "D": "4 adults"
+                    "D": "6 people"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 10:45' Tuesday"
@@ -606386,7 +606386,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many people celebrate their birthdays during the summer months?",
-                "answer": "3 people",
+                "answer": "4 people",
                 "target_step_id": [
                     [
                         0,
@@ -606422,8 +606422,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 people",
-                    "B": "3 people",
+                    "A": "3 people",
+                    "B": "4 people",
                     "C": "2 people",
                     "D": "5 people"
                 },
@@ -608869,7 +608869,7 @@
                 "choices": {
                     "A": "2 people",
                     "B": "3 people",
-                    "C": "12 people",
+                    "C": "1 people",
                     "D": "5 people"
                 },
                 "ground_truth": "A",
@@ -610075,7 +610075,7 @@
                     "A": "3 people",
                     "B": "2 people",
                     "C": "5 people",
-                    "D": "1 person"
+                    "D": "1 people"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 10:41' Tuesday"
@@ -610892,7 +610892,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around three hundred attendees?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         5,
@@ -610936,10 +610936,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 events",
+                    "A": "3 events",
                     "B": "4 events",
                     "C": "5 events",
-                    "D": "3 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -616973,7 +616973,7 @@
                     "A": "7 events",
                     "B": "5 events",
                     "C": "9 events",
-                    "D": "14 events"
+                    "D": "8 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -617788,7 +617788,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are planned to accommodate around two hundred people?",
-                "answer": "5 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         6,
@@ -617832,9 +617832,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 events",
+                    "A": "5 events",
                     "B": "6 events",
-                    "C": "5 events",
+                    "C": "4 events",
                     "D": "3 events"
                 },
                 "ground_truth": "C",
@@ -620374,7 +620374,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are expected to have around six hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         6,
@@ -620418,9 +620418,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "6 events",
+                    "A": "5 events",
                     "B": "4 events",
-                    "C": "5 events",
+                    "C": "6 events",
                     "D": "7 events"
                 },
                 "ground_truth": "C",
@@ -621236,7 +621236,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than two weeks?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         3,
@@ -621280,8 +621280,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "6 events",
-                    "B": "5 events",
+                    "A": "7 events",
+                    "B": "6 events",
                     "C": "4 events",
                     "D": "3 events"
                 },
@@ -622960,7 +622960,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than five days?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         4,
@@ -623004,9 +623004,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "4 events",
                     "B": "3 events",
-                    "C": "4 events",
+                    "C": "5 events",
                     "D": "6 events"
                 },
                 "ground_truth": "C",
@@ -623822,7 +623822,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are there that have around two hundred attendees?",
-                "answer": "7 events",
+                "answer": "1 events",
                 "target_step_id": [
                     [
                         9,
@@ -623869,7 +623869,7 @@
                     "A": "8 events",
                     "B": "6 events",
                     "C": "5 events",
-                    "D": "7 events"
+                    "D": "1 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -624684,7 +624684,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last longer than a week?",
-                "answer": "6 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         7,
@@ -624729,8 +624729,8 @@
                 ],
                 "choices": {
                     "A": "5 events",
-                    "B": "7 events",
-                    "C": "6 events",
+                    "B": "6 events",
+                    "C": "7 events",
                     "D": "8 events"
                 },
                 "ground_truth": "C",
@@ -629856,7 +629856,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a capacity of five hundred people or more?",
-                "answer": "6 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         4,
@@ -629901,8 +629901,8 @@
                 ],
                 "choices": {
                     "A": "5 events",
-                    "B": "7 events",
-                    "C": "6 events",
+                    "B": "6 events",
+                    "C": "7 events",
                     "D": "8 events"
                 },
                 "ground_truth": "C",
@@ -630765,7 +630765,7 @@
                     "A": "8 events",
                     "B": "10 events",
                     "C": "9 events",
-                    "D": "12 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -634173,7 +634173,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events involve around seven hundred people?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         8,
@@ -634217,8 +634217,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
-                    "B": "2 events",
+                    "A": "2 events",
+                    "B": "3 events",
                     "C": "6 events",
                     "D": "4 events"
                 },
@@ -647096,7 +647096,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for six days or more?",
-                "answer": "5 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         10,
@@ -647140,7 +647140,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "7 events",
                     "B": "4 events",
                     "C": "6 events",
                     "D": "3 events"
@@ -652314,7 +652314,7 @@
                 "choices": {
                     "A": "4 events",
                     "B": "6 events",
-                    "C": "5 days",
+                    "C": "7 events",
                     "D": "5 events"
                 },
                 "ground_truth": "D",
@@ -653130,7 +653130,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events draw a crowd of six hundred people or more?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         1,
@@ -653175,9 +653175,9 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "650 events",
-                    "C": "5 events",
-                    "D": "4 events"
+                    "B": "6 events",
+                    "C": "4 events",
+                    "D": "5 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -660026,7 +660026,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have an attendance of six hundred people?",
-                "answer": "7 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         6,
@@ -660071,7 +660071,7 @@
                 ],
                 "choices": {
                     "A": "6 events",
-                    "B": "7 events",
+                    "B": "3 events",
                     "C": "5 events",
                     "D": "8 events"
                 },
@@ -660888,7 +660888,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last longer than a week?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         0,
@@ -660932,9 +660932,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "6 events",
                     "B": "4 events",
-                    "C": "6 events",
+                    "C": "7 events",
                     "D": "8 events"
                 },
                 "ground_truth": "A",
@@ -662656,10 +662656,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
+                    "A": "1 events",
                     "B": "3 events",
                     "C": "2 events",
-                    "D": "2 events"
+                    "D": "4 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -663474,7 +663474,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can hold around six hundred people?",
-                "answer": "4 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         6,
@@ -663521,7 +663521,7 @@
                     "A": "3 events",
                     "B": "5 events",
                     "C": "7 events",
-                    "D": "4 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -670414,7 +670414,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
+                    "A": "1 events",
                     "B": "3 events",
                     "C": "4 events",
                     "D": "2 events"
@@ -674680,7 +674680,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have about eight hundred people involved?",
-                "answer": "6 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         4,
@@ -674725,7 +674725,7 @@
                 ],
                 "choices": {
                     "A": "7 events",
-                    "B": "6 events",
+                    "B": "3 events",
                     "C": "5 events",
                     "D": "9 events"
                 },
@@ -679899,7 +679899,7 @@
                     "A": "9 events",
                     "B": "8 events",
                     "C": "10 events",
-                    "D": "11 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -681576,7 +681576,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can hold around five hundred people or more?",
-                "answer": "3 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         0,
@@ -681621,8 +681621,8 @@
                 ],
                 "choices": {
                     "A": "2 events",
-                    "B": "4 events",
-                    "C": "3 events",
+                    "B": "3 events",
+                    "C": "4 events",
                     "D": "5 events"
                 },
                 "ground_truth": "C",
@@ -691086,7 +691086,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can hold four hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         0,
@@ -691130,9 +691130,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "6 events",
                     "B": "4 events",
-                    "C": "6 events",
+                    "C": "7 events",
                     "D": "5 events"
                 },
                 "ground_truth": "A",
@@ -691994,7 +691994,7 @@
                 "choices": {
                     "A": "3 events",
                     "B": "8 events",
-                    "C": "12 events",
+                    "C": "6 events",
                     "D": "5 events"
                 },
                 "ground_truth": "D",
@@ -694541,7 +694541,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last longer than a week?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         2,
@@ -694585,8 +694585,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
-                    "B": "4 events",
+                    "A": "4 events",
+                    "B": "5 events",
                     "C": "3 events",
                     "D": "6 events"
                 },
@@ -696265,7 +696265,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than a week?",
-                "answer": "6 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         3,
@@ -696310,8 +696310,8 @@
                 ],
                 "choices": {
                     "A": "5 events",
-                    "B": "7 events",
-                    "C": "6 events",
+                    "B": "6 events",
+                    "C": "7 events",
                     "D": "8 events"
                 },
                 "ground_truth": "C",
@@ -697127,7 +697127,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than five days?",
-                "answer": "3 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         3,
@@ -697171,9 +697171,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
+                    "A": "4 events",
                     "B": "2 events",
-                    "C": "4 events",
+                    "C": "3 events",
                     "D": "5 events"
                 },
                 "ground_truth": "A",
@@ -699759,7 +699759,7 @@
                 "choices": {
                     "A": "9 events",
                     "B": "10 events",
-                    "C": "12 events",
+                    "C": "7 events",
                     "D": "8 events"
                 },
                 "ground_truth": "B",
@@ -704931,7 +704931,7 @@
                 "choices": {
                     "A": "8 events",
                     "B": "10 events",
-                    "C": "12 events",
+                    "C": "7 events",
                     "D": "9 events"
                 },
                 "ground_truth": "D",
@@ -709240,9 +709240,9 @@
                 ],
                 "choices": {
                     "A": "10 events",
-                    "B": "11 events",
+                    "B": "8 events",
                     "C": "9 events",
-                    "D": "15 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -710919,7 +710919,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for eight days or longer?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         6,
@@ -710963,10 +710963,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "6 events",
                     "B": "3 events",
                     "C": "2 events",
-                    "D": "4 events"
+                    "D": "5 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -714367,7 +714367,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have about five hundred attendees or more?",
-                "answer": "6 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         8,
@@ -714412,8 +714412,8 @@
                 ],
                 "choices": {
                     "A": "5 events",
-                    "B": "7 events",
-                    "C": "6 events",
+                    "B": "8 events",
+                    "C": "7 events",
                     "D": "4 events"
                 },
                 "ground_truth": "C",
@@ -715273,10 +715273,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "12 events",
+                    "A": "9 events",
                     "B": "8 events",
                     "C": "10 events",
-                    "D": "15 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -717815,7 +717815,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for three weeks or longer?",
-                "answer": "1 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         7,
@@ -717860,9 +717860,9 @@
                 ],
                 "choices": {
                     "A": "2 events",
-                    "B": "1 events",
+                    "B": "3 events",
                     "C": "5 events",
-                    "D": "3 events"
+                    "D": "4 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -719539,7 +719539,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can accommodate around seven hundred people?",
-                "answer": "6 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         8,
@@ -719583,7 +719583,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "6 events",
+                    "A": "4 events",
                     "B": "5 events",
                     "C": "8 events",
                     "D": "7 events"
@@ -721308,7 +721308,7 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "1 event",
+                    "B": "1 events",
                     "C": "5 events",
                     "D": "2 events"
                 },
@@ -723033,8 +723033,8 @@
                 "choices": {
                     "A": "9 events",
                     "B": "10 events",
-                    "C": "12 events",
-                    "D": "15 events"
+                    "C": "8 events",
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -732469,7 +732469,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than a week?",
-                "answer": "6 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         4,
@@ -732514,8 +732514,8 @@
                 ],
                 "choices": {
                     "A": "5 events",
-                    "B": "6 events",
-                    "C": "7 events",
+                    "B": "7 events",
+                    "C": "6 events",
                     "D": "8 events"
                 },
                 "ground_truth": "B",
@@ -735055,7 +735055,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have at least six hundred people?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         9,
@@ -735100,9 +735100,9 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "6 events",
+                    "B": "5 events",
                     "C": "7 events",
-                    "D": "5 events"
+                    "D": "6 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -737641,7 +737641,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last longer than a week?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         0,
@@ -737685,8 +737685,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
-                    "B": "4 events",
+                    "A": "4 events",
+                    "B": "5 events",
                     "C": "3 events",
                     "D": "6 events"
                 },
@@ -739411,8 +739411,8 @@
                 "choices": {
                     "A": "9 events",
                     "B": "10 events",
-                    "C": "12 events",
-                    "D": "15 events"
+                    "C": "8 events",
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -745444,7 +745444,7 @@
                 ],
                 "choices": {
                     "A": "7 events",
-                    "B": "12 events",
+                    "B": "8 events",
                     "C": "10 events",
                     "D": "9 events"
                 },
@@ -749756,7 +749756,7 @@
                     "A": "3 events",
                     "B": "4 events",
                     "C": "2 events",
-                    "D": "1 event"
+                    "D": "1 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -751477,7 +751477,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
+                    "A": "1 events",
                     "B": "3 events",
                     "C": "4 events",
                     "D": "2 events"
@@ -757467,7 +757467,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a capacity of one hundred people?",
-                "answer": "8 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         5,
@@ -757511,7 +757511,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "8 events",
+                    "A": "2 events",
                     "B": "7 events",
                     "C": "9 events",
                     "D": "10 events"
@@ -758373,7 +758373,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "12 events",
+                    "A": "10 events",
                     "B": "6 events",
                     "C": "9 events",
                     "D": "8 events"
@@ -759236,7 +759236,7 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "1 event",
+                    "B": "1 events",
                     "C": "2 events",
                     "D": "4 events"
                 },
@@ -760915,7 +760915,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events involve a team size of five hundred people?",
-                "answer": "2 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         1,
@@ -760960,9 +760960,9 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "1 event",
-                    "C": "2 events",
-                    "D": "4 events"
+                    "B": "1 events",
+                    "C": "4 events",
+                    "D": "5 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -763494,7 +763494,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events feature a team size of more than five hundred people?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         0,
@@ -763539,9 +763539,9 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "5 events",
+                    "B": "4 events",
                     "C": "6 events",
-                    "D": "4 events"
+                    "D": "5 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:49' Tuesday"
@@ -767804,7 +767804,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a crowd or team of six hundred people or more?",
-                "answer": "3 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         10,
@@ -767849,8 +767849,8 @@
                 ],
                 "choices": {
                     "A": "2 events",
-                    "B": "4 events",
-                    "C": "3 events",
+                    "B": "3 events",
+                    "C": "4 events",
                     "D": "5 events"
                 },
                 "ground_truth": "C",
@@ -769521,7 +769521,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last a week or less?",
-                "answer": "2 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         0,
@@ -769566,8 +769566,8 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "2 events",
-                    "C": "1 event",
+                    "B": "6 events",
+                    "C": "1 events",
                     "D": "4 events"
                 },
                 "ground_truth": "B",
@@ -774693,7 +774693,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last longer than five weeks?",
-                "answer": "2 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         10,
@@ -774737,9 +774737,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 events",
+                    "A": "3 events",
                     "B": "1 events",
-                    "C": "3 events",
+                    "C": "2 events",
                     "D": "4 events"
                 },
                 "ground_truth": "A",
@@ -777279,7 +777279,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can accommodate a crowd of two hundred people?",
-                "answer": "10 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         8,
@@ -777323,9 +777323,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "10 events",
+                    "A": "3 events",
                     "B": "9 events",
-                    "C": "12 events",
+                    "C": "4 events",
                     "D": "8 events"
                 },
                 "ground_truth": "A",
@@ -778141,7 +778141,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for a duration of five weeks?",
-                "answer": "3 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         8,
@@ -778185,9 +778185,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
+                    "A": "4 events",
                     "B": "2 events",
-                    "C": "4 events",
+                    "C": "3 events",
                     "D": "5 events"
                 },
                 "ground_truth": "A",
@@ -779865,7 +779865,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have about five hundred attendees?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         3,
@@ -779910,9 +779910,9 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "2 events",
+                    "B": "3 events",
                     "C": "5 events",
-                    "D": "3 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -787670,7 +787670,7 @@
                     "A": "8 events",
                     "B": "9 events",
                     "C": "10 events",
-                    "D": "12 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -793664,7 +793664,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than four weeks?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         6,
@@ -793708,9 +793708,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 events",
+                    "A": "5 events",
                     "B": "3 events",
-                    "C": "5 events",
+                    "C": "4 events",
                     "D": "6 events"
                 },
                 "ground_truth": "A",
@@ -798062,7 +798062,7 @@
                 "choices": {
                     "A": "2 events",
                     "B": "3 events",
-                    "C": "1 event",
+                    "C": "1 events",
                     "D": "4 events"
                 },
                 "ground_truth": "A",
@@ -798878,7 +798878,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for a week or shorter?",
-                "answer": "3 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         5,
@@ -798923,8 +798923,8 @@
                 ],
                 "choices": {
                     "A": "2 events",
-                    "B": "3 events",
-                    "C": "4 events",
+                    "B": "4 events",
+                    "C": "3 events",
                     "D": "5 events"
                 },
                 "ground_truth": "B",
@@ -800649,7 +800649,7 @@
                     "A": "9 events",
                     "B": "10 events",
                     "C": "8 events",
-                    "D": "11 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -801464,7 +801464,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can host four hundred people or more?",
-                "answer": "8 events",
+                "answer": "9 events",
                 "target_step_id": [
                     [
                         5,
@@ -801508,9 +801508,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "8 events",
+                    "A": "9 events",
                     "B": "7 events",
-                    "C": "9 events",
+                    "C": "10 events",
                     "D": "5 events"
                 },
                 "ground_truth": "A",
@@ -803233,7 +803233,7 @@
                 ],
                 "choices": {
                     "A": "8 events",
-                    "B": "11 events",
+                    "B": "10 events",
                     "C": "9 events",
                     "D": "6 events"
                 },
@@ -806636,7 +806636,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last more than a week?",
-                "answer": "2 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         3,
@@ -806680,9 +806680,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
-                    "B": "2 events",
-                    "C": "3 events",
+                    "A": "1 events",
+                    "B": "3 events",
+                    "C": "2 events",
                     "D": "4 events"
                 },
                 "ground_truth": "B",
@@ -809269,7 +809269,7 @@
                     "A": "8 events",
                     "B": "9 events",
                     "C": "10 events",
-                    "D": "11 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -810991,8 +810991,8 @@
                 ],
                 "choices": {
                     "A": "9 events",
-                    "B": "12 events",
-                    "C": "15 events",
+                    "B": "8 events",
+                    "C": "7 events",
                     "D": "10 events"
                 },
                 "ground_truth": "D",
@@ -819566,7 +819566,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for a week or shorter?",
-                "answer": "3 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         4,
@@ -819610,10 +819610,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
+                    "A": "5 events",
                     "B": "4 events",
                     "C": "2 events",
-                    "D": "5 events"
+                    "D": "6 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -821290,7 +821290,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a capacity of five hundred people or more?",
-                "answer": "2 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         10,
@@ -821334,10 +821334,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
-                    "B": "1 event",
+                    "A": "4 events",
+                    "B": "1 events",
                     "C": "5 events",
-                    "D": "2 events"
+                    "D": "3 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -822152,7 +822152,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around seven hundred attendees?",
-                "answer": "4 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         0,
@@ -822197,8 +822197,8 @@
                 ],
                 "choices": {
                     "A": "5 events",
-                    "B": "4 events",
-                    "C": "3 events",
+                    "B": "3 events",
+                    "C": "4 events",
                     "D": "6 events"
                 },
                 "ground_truth": "B",
@@ -824782,10 +824782,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "11 events",
+                    "A": "8 events",
                     "B": "9 events",
                     "C": "10 events",
-                    "D": "12 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -827369,7 +827369,7 @@
                 ],
                 "choices": {
                     "A": "7 events",
-                    "B": "12 events",
+                    "B": "8 events",
                     "C": "10 events",
                     "D": "9 events"
                 },
@@ -829048,7 +829048,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for four weeks or more?",
-                "answer": "3 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         3,
@@ -829093,8 +829093,8 @@
                 ],
                 "choices": {
                     "A": "2 events",
-                    "B": "5 events",
-                    "C": "3 events",
+                    "B": "6 events",
+                    "C": "5 events",
                     "D": "4 events"
                 },
                 "ground_truth": "C",
@@ -829910,7 +829910,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than a week?",
-                "answer": "3 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         10,
@@ -829954,8 +829954,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
-                    "B": "3 events",
+                    "A": "6 events",
+                    "B": "5 events",
                     "C": "2 events",
                     "D": "4 events"
                 },
@@ -833358,7 +833358,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have an attendance of one hundred people?",
-                "answer": "8 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         1,
@@ -833402,7 +833402,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "8 events",
+                    "A": "2 events",
                     "B": "7 events",
                     "C": "9 events",
                     "D": "10 events"
@@ -835129,7 +835129,7 @@
                     "A": "2 events",
                     "B": "3 events",
                     "C": "5 events",
-                    "D": "1 event"
+                    "D": "1 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -835988,7 +835988,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
+                    "A": "1 events",
                     "B": "3 events",
                     "C": "4 events",
                     "D": "2 events"
@@ -838530,7 +838530,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a capacity of one hundred people?",
-                "answer": "10 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         0,
@@ -838575,9 +838575,9 @@
                 ],
                 "choices": {
                     "A": "9 events",
-                    "B": "12 events",
+                    "B": "3 events",
                     "C": "8 events",
-                    "D": "10 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -840254,7 +840254,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can hold five hundred people or fewer?",
-                "answer": "5 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         8,
@@ -840298,7 +840298,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "3 events",
                     "B": "4 events",
                     "C": "6 events",
                     "D": "7 events"
@@ -841116,7 +841116,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last longer than a week?",
-                "answer": "6 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         0,
@@ -841162,8 +841162,8 @@
                 "choices": {
                     "A": "5 events",
                     "B": "8 events",
-                    "C": "6 events",
-                    "D": "7 events"
+                    "C": "7 events",
+                    "D": "6 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -843748,8 +843748,8 @@
                 "choices": {
                     "A": "8 events",
                     "B": "10 events",
-                    "C": "12 events",
-                    "D": "15 events"
+                    "C": "9 events",
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -844564,7 +844564,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around three hundred attendees?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         5,
@@ -844608,8 +844608,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
-                    "B": "2 events",
+                    "A": "2 events",
+                    "B": "3 events",
                     "C": "4 events",
                     "D": "5 events"
                 },
@@ -845426,7 +845426,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around five hundred attendees?",
-                "answer": "5 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         0,
@@ -845470,10 +845470,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "3 events",
                     "B": "4 events",
                     "C": "6 events",
-                    "D": "3 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -850612,7 +850612,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a attendance of seven hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         0,
@@ -850657,8 +850657,8 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "5 events",
-                    "C": "6 events",
+                    "B": "6 events",
+                    "C": "7 events",
                     "D": "8 events"
                 },
                 "ground_truth": "B",
@@ -853198,7 +853198,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have approximately three hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         1,
@@ -853243,9 +853243,9 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "6 events",
+                    "B": "7 events",
                     "C": "3 events",
-                    "D": "5 events"
+                    "D": "6 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -857552,7 +857552,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
+                    "A": "1 events",
                     "B": "2 events",
                     "C": "3 events",
                     "D": "4 events"
@@ -859232,7 +859232,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for a week or more?",
-                "answer": "8 events",
+                "answer": "9 events",
                 "target_step_id": [
                     [
                         2,
@@ -859277,8 +859277,8 @@
                 ],
                 "choices": {
                     "A": "7 events",
-                    "B": "8 events",
-                    "C": "9 events",
+                    "B": "9 events",
+                    "C": "10 events",
                     "D": "6 events"
                 },
                 "ground_truth": "B",
@@ -860956,7 +860956,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around three hundred people involved?",
-                "answer": "5 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         5,
@@ -861001,9 +861001,9 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "5 events",
+                    "B": "3 events",
                     "C": "6 events",
-                    "D": "3 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -864404,7 +864404,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events typically host around a hundred people?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         4,
@@ -864448,9 +864448,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 events",
+                    "A": "3 events",
                     "B": "4 events",
-                    "C": "3 events",
+                    "C": "2 events",
                     "D": "10 events"
                 },
                 "ground_truth": "C",
@@ -865266,7 +865266,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around six hundred attendees or more?",
-                "answer": "4 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         2,
@@ -865312,8 +865312,8 @@
                 "choices": {
                     "A": "3 events",
                     "B": "5 events",
-                    "C": "6 events",
-                    "D": "4 events"
+                    "C": "7 events",
+                    "D": "6 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -867037,7 +867037,7 @@
                     "A": "2 events",
                     "B": "3 events",
                     "C": "4 events",
-                    "D": "1 event"
+                    "D": "1 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -867852,7 +867852,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around seven hundred attendees?",
-                "answer": "4 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         6,
@@ -867896,8 +867896,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 events",
-                    "B": "3 events",
+                    "A": "3 events",
+                    "B": "4 events",
                     "C": "5 events",
                     "D": "8 events"
                 },
@@ -868707,7 +868707,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for eight days or longer?",
-                "answer": "2 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         2,
@@ -868752,8 +868752,8 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "1 event",
-                    "C": "2 events",
+                    "B": "1 events",
+                    "C": "5 events",
                     "D": "4 events"
                 },
                 "ground_truth": "C",
@@ -873017,7 +873017,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for more than a week?",
-                "answer": "3 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         0,
@@ -873061,9 +873061,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
+                    "A": "4 events",
                     "B": "2 events",
-                    "C": "4 events",
+                    "C": "3 events",
                     "D": "5 events"
                 },
                 "ground_truth": "A",
@@ -875603,7 +875603,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around four hundred or more people on their teams?",
-                "answer": "2 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         10,
@@ -875648,9 +875648,9 @@
                 ],
                 "choices": {
                     "A": "1 events",
-                    "B": "2 events",
+                    "B": "5 events",
                     "C": "3 events",
-                    "D": "5 events"
+                    "D": "6 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -882545,7 +882545,7 @@
                 "choices": {
                     "A": "10 events",
                     "B": "9 events",
-                    "C": "12 events",
+                    "C": "7 events",
                     "D": "8 events"
                 },
                 "ground_truth": "A",
@@ -883408,7 +883408,7 @@
                     "A": "4 events",
                     "B": "5 events",
                     "C": "6 events",
-                    "D": "5 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -888533,7 +888533,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events had a turnout of six hundred people?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         6,
@@ -888579,8 +888579,8 @@
                 "choices": {
                     "A": "4 events",
                     "B": "5 events",
-                    "C": "3 events",
-                    "D": "2 events"
+                    "C": "2 events",
+                    "D": "3 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -889442,7 +889442,7 @@
                     "A": "5 events",
                     "B": "4 events",
                     "C": "6 events",
-                    "D": "500 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -892836,7 +892836,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for a week?",
-                "answer": "4 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         1,
@@ -892881,8 +892881,8 @@
                 ],
                 "choices": {
                     "A": "5 events",
-                    "B": "3 events",
-                    "C": "4 events",
+                    "B": "4 events",
+                    "C": "3 events",
                     "D": "6 events"
                 },
                 "ground_truth": "C",
@@ -898062,7 +898062,7 @@
                     "A": "10 events",
                     "B": "8 events",
                     "C": "9 events",
-                    "D": "12 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:51' Tuesday"
@@ -903187,7 +903187,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can accommodate a crowd of six hundred people or more?",
-                "answer": "3 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         9,
@@ -903231,10 +903231,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
+                    "A": "6 events",
                     "B": "4 events",
                     "C": "2 events",
-                    "D": "3 events"
+                    "D": "5 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -904042,7 +904042,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have around three hundred people attending?",
-                "answer": "5 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         10,
@@ -904087,9 +904087,9 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "5 events",
+                    "B": "3 events",
                     "C": "6 events",
-                    "D": "3 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:49' Tuesday"
@@ -908352,7 +908352,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last longer than a week?",
-                "answer": "2 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         2,
@@ -908396,9 +908396,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
-                    "B": "2 events",
-                    "C": "1 event",
+                    "A": "2 events",
+                    "B": "3 events",
+                    "C": "1 events",
                     "D": "4 events"
                 },
                 "ground_truth": "B",
@@ -913524,7 +913524,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for five days or more?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         6,
@@ -913569,9 +913569,9 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "5 events",
+                    "B": "4 events",
                     "C": "6 events",
-                    "D": "4 events"
+                    "D": "5 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -915248,7 +915248,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have about three hundred people involved?",
-                "answer": "4 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         2,
@@ -915292,9 +915292,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
+                    "A": "4 events",
                     "B": "5 events",
-                    "C": "4 events",
+                    "C": "3 events",
                     "D": "6 events"
                 },
                 "ground_truth": "C",
@@ -916110,7 +916110,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for four days or more?",
-                "answer": "5 events",
+                "answer": "8 events",
                 "target_step_id": [
                     [
                         9,
@@ -916155,7 +916155,7 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "5 events",
+                    "B": "8 events",
                     "C": "6 events",
                     "D": "4 events"
                 },
@@ -921282,7 +921282,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events are anticipated to have a turnout of five hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         8,
@@ -921327,9 +921327,9 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "6 events",
+                    "B": "5 events",
                     "C": "7 events",
-                    "D": "5 events"
+                    "D": "6 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -923868,7 +923868,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last a week or less?",
-                "answer": "1 events",
+                "answer": "4 events",
                 "target_step_id": [
                     [
                         1,
@@ -923914,7 +923914,7 @@
                 "choices": {
                     "A": "2 events",
                     "B": "0 events",
-                    "C": "1 events",
+                    "C": "4 events",
                     "D": "3 events"
                 },
                 "ground_truth": "C",
@@ -925599,7 +925599,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many venues can accommodate about six hundred people?",
-                "answer": "6 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         3,
@@ -925646,7 +925646,7 @@
                     "A": "5 events",
                     "B": "7 events",
                     "C": "8 events",
-                    "D": "6 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -927323,7 +927323,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for three weeks or fewer?",
-                "answer": "4 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         4,
@@ -927369,8 +927369,8 @@
                 "choices": {
                     "A": "5 events",
                     "B": "3 events",
-                    "C": "6 events",
-                    "D": "4 events"
+                    "C": "7 events",
+                    "D": "6 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -930764,7 +930764,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a capacity of five hundred people or fewer?",
-                "answer": "3 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         0,
@@ -930810,8 +930810,8 @@
                 "choices": {
                     "A": "2 events",
                     "B": "4 events",
-                    "C": "5 events",
-                    "D": "3 events"
+                    "C": "6 events",
+                    "D": "5 events"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -931671,8 +931671,8 @@
                 ],
                 "choices": {
                     "A": "9 events",
-                    "B": "11 events",
-                    "C": "12 events",
+                    "B": "8 events",
+                    "C": "7 events",
                     "D": "10 events"
                 },
                 "ground_truth": "D",
@@ -935119,9 +935119,9 @@
                 ],
                 "choices": {
                     "A": "8 events",
-                    "B": "12 events",
+                    "B": "9 events",
                     "C": "10 events",
-                    "D": "15 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -948896,10 +948896,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
+                    "A": "1 events",
                     "B": "10 events",
                     "C": "0 events",
-                    "D": "100 events"
+                    "D": "2 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -953162,7 +953162,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events involve around eight hundred people?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         4,
@@ -953206,8 +953206,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 events",
-                    "B": "3 events",
+                    "A": "3 events",
+                    "B": "2 events",
                     "C": "5 events",
                     "D": "7 events"
                 },
@@ -954886,7 +954886,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last for a week or less?",
-                "answer": "3 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         9,
@@ -954932,8 +954932,8 @@
                 "choices": {
                     "A": "2 events",
                     "B": "4 events",
-                    "C": "3 events",
-                    "D": "5 events"
+                    "C": "5 events",
+                    "D": "6 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -955795,7 +955795,7 @@
                     "A": "4 events",
                     "B": "6 events",
                     "C": "5 events",
-                    "D": "5 events 1"
+                    "D": "7 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -961789,7 +961789,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have approximately four hundred or more people participating?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         2,
@@ -961833,8 +961833,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "5 events",
-                    "B": "4 events",
+                    "A": "4 events",
+                    "B": "5 events",
                     "C": "3 events",
                     "D": "6 events"
                 },
@@ -964420,7 +964420,7 @@
                 ],
                 "choices": {
                     "A": "2 events",
-                    "B": "1 event",
+                    "B": "1 events",
                     "C": "3 events",
                     "D": "4 events"
                 },
@@ -966138,7 +966138,7 @@
                 "choices": {
                     "A": "6 events",
                     "B": "10 events",
-                    "C": "12 events",
+                    "C": "9 events",
                     "D": "8 events"
                 },
                 "ground_truth": "D",
@@ -969540,7 +969540,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have roughly eight hundred attendees?",
-                "answer": "3 events",
+                "answer": "2 events",
                 "target_step_id": [
                     [
                         5,
@@ -969584,8 +969584,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 events",
-                    "B": "3 events",
+                    "A": "3 events",
+                    "B": "2 events",
                     "C": "5 events",
                     "D": "4 events"
                 },
@@ -976497,7 +976497,7 @@
                     "A": "8 events",
                     "B": "9 events",
                     "C": "10 events",
-                    "D": "12 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -978221,7 +978221,7 @@
                     "A": "8 events",
                     "B": "9 events",
                     "C": "10 events",
-                    "D": "12 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -979905,7 +979905,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events had a crowd of three hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         1,
@@ -979950,8 +979950,8 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "5 events",
-                    "C": "6 events",
+                    "B": "6 events",
+                    "C": "7 events",
                     "D": "3 events"
                 },
                 "ground_truth": "B",
@@ -981629,7 +981629,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have a crowd size of four hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         4,
@@ -981674,8 +981674,8 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "6 events",
-                    "C": "5 events",
+                    "B": "5 events",
+                    "C": "6 events",
                     "D": "7 events"
                 },
                 "ground_truth": "C",
@@ -985077,7 +985077,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events have an attendance of six hundred people or more?",
-                "answer": "3 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         8,
@@ -985121,10 +985121,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "3 events",
+                    "A": "5 events",
                     "B": "2 events",
                     "C": "4 events",
-                    "D": "5 events"
+                    "D": "6 events"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -990295,8 +990295,8 @@
                 "choices": {
                     "A": "8 events",
                     "B": "10 events",
-                    "C": "12 events",
-                    "D": "15 events"
+                    "C": "9 events",
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -995468,7 +995468,7 @@
                     "A": "3 events",
                     "B": "5 events",
                     "C": "2 events",
-                    "D": "1 event"
+                    "D": "1 events"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -998915,7 +998915,7 @@
                 "choices": {
                     "A": "2 events",
                     "B": "3 events",
-                    "C": "1 event",
+                    "C": "1 events",
                     "D": "4 events"
                 },
                 "ground_truth": "A",
@@ -1000639,7 +1000639,7 @@
                 "choices": {
                     "A": "4 events",
                     "B": "6 events",
-                    "C": "5 events",
+                    "C": "7 events",
                     "D": "5 events"
                 },
                 "ground_truth": "D",
@@ -1001455,7 +1001455,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events involve a team of more than a thousand people?",
-                "answer": "1 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         2,
@@ -1001499,9 +1001499,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 events",
+                    "A": "3 events",
                     "B": "2 events",
-                    "C": "3 events",
+                    "C": "4 events",
                     "D": "0 events"
                 },
                 "ground_truth": "A",
@@ -1003179,7 +1003179,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last more than a week?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         3,
@@ -1003224,8 +1003224,8 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "4 events",
-                    "C": "5 events",
+                    "B": "5 events",
+                    "C": "6 events",
                     "D": "7 events"
                 },
                 "ground_truth": "B",
@@ -1004087,7 +1004087,7 @@
                 "choices": {
                     "A": "3 events",
                     "B": "2 events",
-                    "C": "1 event",
+                    "C": "1 events",
                     "D": "4 events"
                 },
                 "ground_truth": "B",
@@ -1005810,7 +1005810,7 @@
                 ],
                 "choices": {
                     "A": "3 events",
-                    "B": "1 event",
+                    "B": "1 events",
                     "C": "2 events",
                     "D": "4 events"
                 },
@@ -1008396,7 +1008396,7 @@
                 ],
                 "choices": {
                     "A": "8 events",
-                    "B": "11 events",
+                    "B": "10 events",
                     "C": "7 events",
                     "D": "9 events"
                 },
@@ -1009258,7 +1009258,7 @@
                 ],
                 "choices": {
                     "A": "7 events",
-                    "B": "11 events",
+                    "B": "8 events",
                     "C": "9 events",
                     "D": "10 events"
                 },
@@ -1013570,7 +1013570,7 @@
                     "A": "8 events",
                     "B": "9 events",
                     "C": "10 events",
-                    "D": "11 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -1015247,7 +1015247,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events draw a crowd of eight hundred people or more?",
-                "answer": "4 events",
+                "answer": "5 events",
                 "target_step_id": [
                     [
                         3,
@@ -1015291,9 +1015291,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "4 events",
+                    "A": "5 events",
                     "B": "3 events",
-                    "C": "5 events",
+                    "C": "6 events",
                     "D": "2 events"
                 },
                 "ground_truth": "A",
@@ -1018740,8 +1018740,8 @@
                 ],
                 "choices": {
                     "A": "9 events",
-                    "B": "11 events",
-                    "C": "12 events",
+                    "B": "8 events",
+                    "C": "7 events",
                     "D": "10 events"
                 },
                 "ground_truth": "D",
@@ -1023913,7 +1023913,7 @@
                 "choices": {
                     "A": "8 events",
                     "B": "10 events",
-                    "C": "12 events",
+                    "C": "7 events",
                     "D": "9 events"
                 },
                 "ground_truth": "D",
@@ -1024729,7 +1024729,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can hold five hundred people or more?",
-                "answer": "5 events",
+                "answer": "6 events",
                 "target_step_id": [
                     [
                         2,
@@ -1024774,8 +1024774,8 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "5 events",
-                    "C": "6 events",
+                    "B": "6 events",
+                    "C": "7 events",
                     "D": "3 events"
                 },
                 "ground_truth": "B",
@@ -1025637,7 +1025637,7 @@
                 "choices": {
                     "A": "6 events",
                     "B": "8 events",
-                    "C": "12 events",
+                    "C": "9 events",
                     "D": "7 events"
                 },
                 "ground_truth": "D",
@@ -1027359,7 +1027359,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "1 event",
+                    "A": "1 events",
                     "B": "3 events",
                     "C": "4 events",
                     "D": "2 events"
@@ -1029053,7 +1029053,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events can hold eight hundred people or more?",
-                "answer": "2 events",
+                "answer": "3 events",
                 "target_step_id": [
                     [
                         8,
@@ -1029097,9 +1029097,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2 events",
-                    "B": "1 event",
-                    "C": "3 events",
+                    "A": "3 events",
+                    "B": "1 events",
+                    "C": "4 events",
                     "D": "2 events"
                 },
                 "ground_truth": "A",
@@ -1031686,7 +1031686,7 @@
                     "A": "10 events",
                     "B": "9 events",
                     "C": "8 events",
-                    "D": "12 events"
+                    "D": "7 events"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 09:50' Tuesday"
@@ -1036811,7 +1036811,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How many events last a week or less?",
-                "answer": "3 events",
+                "answer": "7 events",
                 "target_step_id": [
                     [
                         4,
@@ -1036856,7 +1036856,7 @@
                 ],
                 "choices": {
                     "A": "4 events",
-                    "B": "3 events",
+                    "B": "7 events",
                     "C": "2 events",
                     "D": "5 events"
                 },
