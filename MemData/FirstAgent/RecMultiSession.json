@@ -46982,8 +46982,7 @@
                     "12 Angry Men (1957)",
                     "To Kill a Mockingbird (1962)",
                     "Spicy Szechuan Tofu",
-                    "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!",
-                    "Stupid White Men ...and Other Sorry Excuses for the State of the Nation!"
+                    "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!"
                 ],
                 "target_step_id": [
                     [
@@ -47011,26 +47010,22 @@
                     "A": [
                         "To Kill a Mockingbird (1962)",
                         "Spicy Szechuan Tofu",
-                        "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!",
-                        "Stupid White Men ...and Other Sorry Excuses for the State of the Nation!"
+                        "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!"
                     ],
                     "B": [
                         "12 Angry Men (1957)",
                         "Spicy Szechuan Tofu",
-                        "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!",
-                        "Stupid White Men ...and Other Sorry Excuses for the State of the Nation!"
+                        "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!"
                     ],
                     "C": [
                         "12 Angry Men (1957)",
                         "To Kill a Mockingbird (1962)",
                         "Spicy Szechuan Tofu",
-                        "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!",
-                        "Stupid White Men ...and Other Sorry Excuses for the State of the Nation!"
+                        "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!"
                     ],
                     "D": [
                         "12 Angry Men (1957)",
                         "To Kill a Mockingbird (1962)",
-                        "Spicy Szechuan Tofu",
                         "Stupid White Men : ...And Other Sorry Excuses for the State of the Nation!"
                     ]
                 },
@@ -58997,7 +58992,6 @@
                     "Princess Bride, The (1987)",
                     "Ramen",
                     "Anchovy Pizza",
-                    "Dr. Atkins' New Diet Revolution",
                     "Dr. Atkins' New Diet Revolution"
                 ],
                 "target_step_id": [
@@ -59026,26 +59020,22 @@
                     "A": [
                         "Ramen",
                         "Anchovy Pizza",
-                        "Dr. Atkins' New Diet Revolution",
                         "Dr. Atkins' New Diet Revolution"
                     ],
                     "B": [
                         "Princess Bride, The (1987)",
                         "Ramen",
                         "Anchovy Pizza",
-                        "Dr. Atkins' New Diet Revolution",
                         "Dr. Atkins' New Diet Revolution"
                     ],
                     "C": [
                         "Princess Bride, The (1987)",
                         "Anchovy Pizza",
-                        "Dr. Atkins' New Diet Revolution",
                         "Dr. Atkins' New Diet Revolution"
                     ],
                     "D": [
                         "Princess Bride, The (1987)",
                         "Ramen",
-                        "Anchovy Pizza",
                         "Dr. Atkins' New Diet Revolution"
                     ]
                 },
@@ -130944,7 +130934,6 @@
                 "answer": [
                     "Sling Blade (1996)",
                     "Chocolate Covered Pretzels",
-                    "Harry Potter and the Goblet of Fire (Book 4)",
                     "Harry Potter and the Goblet of Fire (Book 4)"
                 ],
                 "target_step_id": [
@@ -130969,23 +130958,19 @@
                     "A": [
                         "Sling Blade (1996)",
                         "Chocolate Covered Pretzels",
-                        "Harry Potter and the Goblet of Fire (Book 4)",
                         "Harry Potter and the Goblet of Fire (Book 4)"
                     ],
                     "B": [
                         "Chocolate Covered Pretzels",
-                        "Harry Potter and the Goblet of Fire (Book 4)",
                         "Harry Potter and the Goblet of Fire (Book 4)"
                     ],
                     "C": [
                         "Sling Blade (1996)",
-                        "Harry Potter and the Goblet of Fire (Book 4)",
                         "Harry Potter and the Goblet of Fire (Book 4)"
                     ],
                     "D": [
                         "Sling Blade (1996)",
-                        "Chocolate Covered Pretzels",
-                        "Harry Potter and the Goblet of Fire (Book 4)"
+                        "Chocolate Covered Pretzels"
                     ]
                 },
                 "ground_truth": "A",

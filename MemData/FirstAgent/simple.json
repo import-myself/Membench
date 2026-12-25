@@ -2436,7 +2436,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "aiden.parker@innovativeresearchdynamics.com",
+                    "A": "liam.anderson@innovativeresearchdynamics.com",
                     "B": "aiden.parker@innovativeresearchdynamics.com",
                     "C": "aiden.parker@innovationresearchdynamics.com",
                     "D": "aiden.parker@innovativeresearchdyamics.com"
@@ -7307,7 +7307,7 @@
                 "choices": {
                     "A": "Listening to Music",
                     "B": "Playing Video Games",
-                    "C": "Listening to Music",
+                    "C": "Yoga",
                     "D": "Watching Movies"
                 },
                 "ground_truth": "A",
@@ -14591,7 +14591,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Miami, FL",
+                    "A": "Austin, TX",
                     "B": "Orlando, FL",
                     "C": "Miami, FL",
                     "D": "Tampa, FL"
@@ -38862,7 +38862,7 @@
                     "A": "161cm",
                     "B": "164cm",
                     "C": "167cm",
-                    "D": "164cm"
+                    "D": "165cm"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 15:48' Wednesday"
@@ -60612,7 +60612,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "isaiah.carter@pinnaclelegaladvisors.com",
+                    "A": "ella.watson@innovativesciencedynamics.com",
                     "B": "isaiah.carter@pinnaclelegaladvisers.com",
                     "C": "isaiah.carter@pinaclelegaladvisors.com",
                     "D": "isaiah.carter@pinnaclelegaladvisors.com"
@@ -61832,7 +61832,7 @@
                 ],
                 "choices": {
                     "A": "Cooking",
-                    "B": "Gardening",
+                    "B": "Photography",
                     "C": "Painting",
                     "D": "Gardening"
                 },
@@ -66658,7 +66658,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Austin, TX",
+                    "A": "Miami, FL",
                     "B": "Atlanta, GA",
                     "C": "Houston, TX",
                     "D": "Austin, TX"
@@ -90863,7 +90863,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "logan.pierce@sunnycoastretail.com",
+                    "A": "cameron.myers@communitycarewa.com",
                     "B": "logan.pires@sunnycoasretail.com",
                     "C": "logan.pierce@sunnycoastretail.com",
                     "D": "logan.pierce@sunnycoastretail.co"
@@ -93317,7 +93317,7 @@
                 "choices": {
                     "A": "Skiing",
                     "B": "Skateboarding",
-                    "C": "Surfing",
+                    "C": "Programming",
                     "D": "Surfing"
                 },
                 "ground_truth": "D",
@@ -125943,7 +125943,7 @@
                 "choices": {
                     "A": "Chicago, IL",
                     "B": "Boston, MA",
-                    "C": "Boston, MA",
+                    "C": "Los Angeles, CA",
                     "D": "New York, NY"
                 },
                 "ground_truth": "B",
@@ -129549,7 +129549,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Miami, FL",
+                    "A": "Jacksonville, FL",
                     "B": "Miami, FL",
                     "C": "Orlando, FL",
                     "D": "Fort Lauderdale, FL"
@@ -130769,7 +130769,7 @@
                 ],
                 "choices": {
                     "A": "Cooking",
-                    "B": "Sports",
+                    "B": "Playing Musical Instruments",
                     "C": "Reading",
                     "D": "Sports"
                 },
@@ -131975,7 +131975,7 @@
                 "choices": {
                     "A": "ethan.carter@precisionfinancial.com",
                     "B": "ethan.carter@precisionfinancial.co",
-                    "C": "ethan.carter@precisionfinancial.com",
+                    "C": "zoe.harper@precisionfinancial.com",
                     "D": "ethen.carter@precisionfinancial.com"
                 },
                 "ground_truth": "A",
@@ -138006,7 +138006,7 @@
                 ],
                 "choices": {
                     "A": "Ivy Sullivan",
-                    "B": "Ivy Sullivan",
+                    "B": "Mia Thomas",
                     "C": "Ivy Sommers",
                     "D": "Ivy Sullivan Jr."
                 },
@@ -142875,7 +142875,7 @@
                 ],
                 "choices": {
                     "A": "Denver, NH",
-                    "B": "Denver, CO",
+                    "B": "Miami, FL",
                     "C": "Englewood, CO",
                     "D": "Denver, CO"
                 },
@@ -148965,7 +148965,7 @@
                     "A": "37 years old",
                     "B": "34 years old",
                     "C": "36 years old",
-                    "D": "36 years and 1 month old"
+                    "D": "35 years old"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 16:35' Thursday"
@@ -175510,7 +175510,7 @@
                     "A": "70705519329",
                     "B": "70705519319",
                     "C": "70705519309",
-                    "D": "70705519319"
+                    "D": "70705570467"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 07:49' Friday"
@@ -196077,7 +196077,7 @@
                 ],
                 "choices": {
                     "A": "hazel.montgomeery@codecrafterstech.com",
-                    "B": "hazel.montgomery@codecrafterstech.com",
+                    "B": "brandon.watson@codecrafterstech.com",
                     "C": "hazel.montgomer@codecrafterstech.com",
                     "D": "hazel.montgomery@codecrafterstech.com"
                 },
@@ -209373,7 +209373,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "landon.cole@seattleshieldsecurity.com",
+                    "A": "dylan.perez@pinnaclewealthadvisors.com",
                     "B": "landon.cole@seattleshieldsecurity.com",
                     "C": "landon.co1e@seattleshieldsecurity.com",
                     "D": "landon.cole@seattlehsieldsecurity.com"
@@ -215413,7 +215413,7 @@
                 ],
                 "choices": {
                     "A": "Photography",
-                    "B": "Traveling",
+                    "B": "Model Making",
                     "C": "Reading",
                     "D": "Traveling"
                 },
@@ -227521,7 +227521,7 @@
                     "A": "23 years old",
                     "B": "28 years old",
                     "C": "25 years old",
-                    "D": "25 years old"
+                    "D": "26 years old"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 20:24' Tuesday"
@@ -231119,7 +231119,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Carter Reynolds",
+                    "A": "Hunter Simmons",
                     "B": "Carter Renolds",
                     "C": "Carter Reynolds",
                     "D": "Karter Reynolds"
@@ -232334,7 +232334,7 @@
                     "A": "Los Angeles, CA",
                     "B": "Las Vegas, NV",
                     "C": "Las Vegas, NM",
-                    "D": "Las Vegas, NV"
+                    "D": "San Francisco, CA"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 08:21' Wednesday"
@@ -234763,7 +234763,7 @@
                 ],
                 "choices": {
                     "A": "Drawing and Painting",
-                    "B": "Playing Musical Instruments",
+                    "B": "Photography",
                     "C": "Collecting Stamps",
                     "D": "Playing Musical Instruments"
                 },
@@ -244375,7 +244375,7 @@
                 ],
                 "choices": {
                     "A": "Engineer",
-                    "B": "Scientist",
+                    "B": "Doctor",
                     "C": "Scientist",
                     "D": "Biologist"
                 },
@@ -262473,7 +262473,7 @@
                     "A": "158cm",
                     "B": "159cm",
                     "C": "161cm",
-                    "D": "159cm"
+                    "D": "160cm"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 08:24' Friday"
@@ -284273,7 +284273,7 @@
                 ],
                 "choices": {
                     "A": "Lila Thompson",
-                    "B": "Lila Thompson",
+                    "B": "Andrew Phillips",
                     "C": "Lila Thompsan",
                     "D": "Lila Thompsonn"
                 },
@@ -289094,7 +289094,7 @@
                 "choices": {
                     "A": "Gardening",
                     "B": "Traveling",
-                    "C": "Volunteering",
+                    "C": "Camping",
                     "D": "Volunteering"
                 },
                 "ground_truth": "D",
@@ -304743,7 +304743,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "carson.mitchell@pioneersalesgroup.com",
+                    "A": "victoria.torres@pioneersalesgroup.com",
                     "B": "carson.mitchell@pioneersalesgroup.com",
                     "C": "carson.mitchll@pioneersalesgroup.com",
                     "D": "carson.mitchell@pioneersalesggroup.com"
@@ -308361,7 +308361,7 @@
                     "A": "Gavin Marcher",
                     "B": "Carvin Archer",
                     "C": "Gavin Archer",
-                    "D": "Gavin Archer"
+                    "D": "Samuel Bailey"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 15:40' Thursday"
@@ -317965,7 +317965,7 @@
                 "choices": {
                     "A": "Atlanta Harmony Collective",
                     "B": "Atlanta Harmony Coalition",
-                    "C": "Atlanta Harmony Collective",
+                    "C": "Pinnacle Sales Group",
                     "D": "Atlanta Harmonize Collective"
                 },
                 "ground_truth": "A",
@@ -325242,7 +325242,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nathan.bellamy@urbanexpresscouriers.com",
+                    "A": "ryan.hughes@urbanexpresscouriers.com",
                     "B": "nathan.bellamy@urbanexpresscouriers.org",
                     "C": "nathan.bellamy@urbanexspresscouriers.com",
                     "D": "nathan.bellamy@urbanexpresscouriers.com"
@@ -326441,7 +326441,7 @@
                 ],
                 "choices": {
                     "A": "Mountain Biking",
-                    "B": "Rock Climbing",
+                    "B": "Bird Watching",
                     "C": "Sky Diving",
                     "D": "Rock Climbing"
                 },
@@ -349337,7 +349337,7 @@
                 "choices": {
                     "A": "70701476599",
                     "B": "70701476500",
-                    "C": "70701476599",
+                    "C": "70701487563",
                     "D": "70701476589"
                 },
                 "ground_truth": "A",
@@ -355361,7 +355361,7 @@
                 ],
                 "choices": {
                     "A": "Austin, TX",
-                    "B": "Atlanta, GA",
+                    "B": "Seattle, WA",
                     "C": "Orlando, FL",
                     "D": "Atlanta, GA"
                 },
@@ -361427,7 +361427,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Florida Academic Innovations LLC",
+                    "A": "Peak Performance Sales Group",
                     "B": "Florida Academics Innovations LLC",
                     "C": "Florida Academic Innovations LLC",
                     "D": "Florida Academic Innovation LLC"
@@ -377093,7 +377093,7 @@
                 ],
                 "choices": {
                     "A": "20106612624",
-                    "B": "20106612634",
+                    "B": "20106618418",
                     "C": "20106612634",
                     "D": "20106612614"
                 },
@@ -397628,7 +397628,7 @@
                 "choices": {
                     "A": "34 years old",
                     "B": "36 years old",
-                    "C": "36 years old",
+                    "C": "37 years old",
                     "D": "38 years old"
                 },
                 "ground_truth": "B",
@@ -413251,7 +413251,7 @@
                 "choices": {
                     "A": "Tessa Malone",
                     "B": "Tessa Johnson",
-                    "C": "Tessa Malone",
+                    "C": "Madison Roberts",
                     "D": "Lila Malone"
                 },
                 "ground_truth": "A",
@@ -441065,7 +441065,7 @@
                     "A": "153cm",
                     "B": "150cm",
                     "C": "156cm",
-                    "D": "153.5cm"
+                    "D": "152cm"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-05 21:53' Saturday"
@@ -444670,7 +444670,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Accountant",
+                    "A": "Chef",
                     "B": "Accountant Trainee",
                     "C": "Accountant",
                     "D": "Auditor"
@@ -445891,7 +445891,7 @@
                 "choices": {
                     "A": "Cooking",
                     "B": "Theater",
-                    "C": "Theater",
+                    "C": "Yoga",
                     "D": "Basketball"
                 },
                 "ground_truth": "B",
@@ -451958,7 +451958,7 @@
                 "choices": {
                     "A": "Going to Art Galleries",
                     "B": "Attending Concerts",
-                    "C": "Attending Concerts",
+                    "C": "Fishing",
                     "D": "Playing Video Games"
                 },
                 "ground_truth": "B",
@@ -453168,7 +453168,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Researcher",
+                    "A": "Lawyer",
                     "B": "Technician",
                     "C": "Researcher",
                     "D": "Manager"
@@ -457991,7 +457991,7 @@
                     "A": "Las Vegas, NV",
                     "B": "Los Angeles, CA",
                     "C": "Las Vegas, NM",
-                    "D": "Las Vegas, NV"
+                    "D": "Chicago, IL"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-06 21:20' Sunday"
@@ -466444,7 +466444,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "lila.monroe@innovativeresearchlabs.com",
+                    "A": "riley.morgan@innovativeresearchlabs.com",
                     "B": "lila.monro@innovateresearchlabs.com",
                     "C": "lila.m0nroe@innovativeresearchlabs.com",
                     "D": "lila.monroe@innovativeresearchlabs.com"
@@ -472486,7 +472486,7 @@
                     "A": "154cm",
                     "B": "156cm",
                     "C": "158cm",
-                    "D": "156.5cm"
+                    "D": "157cm"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 15:41' Saturday"
@@ -494154,7 +494154,7 @@
                 "choices": {
                     "A": "Los Angeles, CA",
                     "B": "Las Vegas, NV",
-                    "C": "Las Vegas, NV",
+                    "C": "New York, NY",
                     "D": "Las Vegas, CA"
                 },
                 "ground_truth": "B",
@@ -495352,7 +495352,7 @@
                 "choices": {
                     "A": "30501058150",
                     "B": "30501058152",
-                    "C": "30501058152",
+                    "C": "30501028533",
                     "D": "30501058154"
                 },
                 "ground_truth": "B",
@@ -503766,7 +503766,7 @@
                 "choices": {
                     "A": "Ethan Carter",
                     "B": "Ethan Parker",
-                    "C": "Ethan Carter",
+                    "C": "Alexander Lee",
                     "D": "Ethan Baker"
                 },
                 "ground_truth": "A",
@@ -515886,7 +515886,7 @@
                 "choices": {
                     "A": "Singing",
                     "B": "Drawing",
-                    "C": "Dancing",
+                    "C": "Reading",
                     "D": "Dancing"
                 },
                 "ground_truth": "D",
@@ -519471,7 +519471,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Registered Nurse",
+                    "A": "Farm Supervisor",
                     "B": "Registered Nurs",
                     "C": "Registred Nurse",
                     "D": "Registered Nurse"
@@ -520672,7 +520672,7 @@
                     "A": "Swimming",
                     "B": "Cooking",
                     "C": "Cycling",
-                    "D": "Cycling"
+                    "D": "Writing"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 07:56' Saturday"
@@ -554411,7 +554411,7 @@
                 "choices": {
                     "A": "PhD",
                     "B": "MA",
-                    "C": "PhD",
+                    "C": "Bachelor",
                     "D": "Bachelor's"
                 },
                 "ground_truth": "A",
@@ -564085,7 +564085,7 @@
                 ],
                 "choices": {
                     "A": "grayson.miles@pacificresearchinnovations.com",
-                    "B": "grayson.miles@pacificresearchinnovations.com",
+                    "B": "brandon.watson@harmonysoundproductions.com",
                     "C": "grayson.mile@pacificresearchinnovations.com",
                     "D": "grayson.miles@pacificresearchinnovation.com"
                 },
@@ -570138,7 +570138,7 @@
                 ],
                 "choices": {
                     "A": "70705767712",
-                    "B": "70705767752",
+                    "B": "70705730825",
                     "C": "70705767752",
                     "D": "70805767752"
                 },
@@ -579798,7 +579798,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Atlanta, GA",
+                    "A": "Orlando, FL",
                     "B": "Atlanta, GA",
                     "C": "Alpharetta, GA",
                     "D": "Augusta, GA"
@@ -587113,7 +587113,7 @@
                 ],
                 "choices": {
                     "A": "MSc",
-                    "B": "PhD",
+                    "B": "Bachelor",
                     "C": "PhD",
                     "D": "BA"
                 },
@@ -607352,7 +607352,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does FinReview last?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         20,
@@ -607360,8 +607360,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
-                    "B": "four day",
+                    "A": "five days",
+                    "B": "four days",
                     "C": "seven days",
                     "D": "three days"
                 },
@@ -608196,7 +608196,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the Delivery Summit last?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         36,
@@ -608204,10 +608204,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
-                    "B": "eight day",
-                    "C": "ten day",
-                    "D": "nine day"
+                    "A": "seven days",
+                    "B": "eight days",
+                    "C": "ten days",
+                    "D": "nine days"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 21:38' Wednesday"
@@ -609884,7 +609884,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does TechSpark 2024 last?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         10,
@@ -609892,10 +609892,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "five of week",
-                    "C": "eight of week",
-                    "D": "six of week"
+                    "A": "seven weeks",
+                    "B": "five weeks",
+                    "C": "eight weeks",
+                    "D": "six weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -611582,7 +611582,7 @@
                 "choices": {
                     "A": "2024-10-08 Tuesday 09:00",
                     "B": "2024-10-10 Thursday 10:00",
-                    "C": "2024-09-09 Wednesday 09:00",
+                    "C": "2024-09-09 Monday 09:00",
                     "D": "2024-10-09 Wednesday 09:00"
                 },
                 "ground_truth": "D",
@@ -613267,7 +613267,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long will DesignCon 2024 be?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         28,
@@ -613276,7 +613276,7 @@
                 ],
                 "choices": {
                     "A": "two weeks",
-                    "B": "one of week",
+                    "B": "one week",
                     "C": "one month",
                     "D": "three days"
                 },
@@ -616643,7 +616643,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Music Fest! last?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         56,
@@ -616651,7 +616651,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
+                    "A": "two weeks",
                     "B": "three weeks",
                     "C": "one week",
                     "D": "four days"
@@ -619175,7 +619175,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long is the duration of Coastal Birds?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         33,
@@ -619183,10 +619183,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
+                    "A": "eight days",
                     "B": "ten days",
-                    "C": "nine days",
-                    "D": "nine day"
+                    "C": "seven days",
+                    "D": "nine days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 11:34' Wednesday"
@@ -620872,8 +620872,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-15 Tuesday 19:00",
-                    "B": "2024-10-14 Tuesday 19:05",
-                    "C": "2024-10-15 Monday 19:00",
+                    "B": "2024-10-14 Monday 19:05",
+                    "C": "2024-10-14 Monday 19:00",
                     "D": "2024-10-15 Tuesday 18:00"
                 },
                 "ground_truth": "A",
@@ -624232,7 +624232,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Build Together?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         6,
@@ -624240,7 +624240,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "three days",
                     "D": "one month"
@@ -626764,7 +626764,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Nurse Innovate last?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         41,
@@ -626772,10 +626772,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
+                    "A": "five days",
                     "B": "seven days",
-                    "C": "eight day",
-                    "D": "six day"
+                    "C": "eight days",
+                    "D": "six days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 19:34' Wednesday"
@@ -628460,10 +628460,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-10 Saturday 09:00",
+                    "A": "2024-10-10 Thursday 09:00",
                     "B": "2024-10-12 Saturday 09:00",
-                    "C": "2024-10-12 Sunday 08:00",
-                    "D": "2024-10-15 Saturday 09:30"
+                    "C": "2024-10-12 Saturday 08:00",
+                    "D": "2024-10-15 Tuesday 09:30"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 07:58' Saturday"
@@ -629304,7 +629304,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-05 Friday 14:00",
+                    "A": "2024-10-05 Saturday 14:00",
                     "B": "2024-10-07 Monday 13:00",
                     "C": "2024-10-08 Tuesday 14:00",
                     "D": "2024-10-07 Monday 14:00"
@@ -633516,7 +633516,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does HealthUnity last?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         102,
@@ -633525,7 +633525,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "ten days"
                 },
@@ -634360,7 +634360,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Courier Assess take?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         96,
@@ -634368,7 +634368,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
+                    "A": "eight days",
                     "B": "seven days",
                     "C": "nine days",
                     "D": "ten days"
@@ -637736,7 +637736,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Sales Synergy last?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         47,
@@ -637744,7 +637744,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six day",
+                    "A": "six days",
                     "B": "seven days",
                     "C": "five days",
                     "D": "eight days"
@@ -639424,7 +639424,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long is Aqua Cinema's duration?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         56,
@@ -639432,10 +639432,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of weeks",
-                    "B": "four of week",
-                    "C": "five of days",
-                    "D": "four of months"
+                    "A": "three weeks",
+                    "B": "four weeks",
+                    "C": "five days",
+                    "D": "four months"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 08:26' Friday"
@@ -640268,7 +640268,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Cast for Cause?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         102,
@@ -640277,7 +640277,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "eight days"
                 },
@@ -641112,7 +641112,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does ChessArt Fest last?",
-                "answer": "five of week",
+                "answer": "five weeks",
                 "target_step_id": [
                     [
                         42,
@@ -641120,10 +641120,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four of week",
-                    "B": "five of week",
-                    "C": "six of week",
-                    "D": "seven of week"
+                    "A": "four weeks",
+                    "B": "five weeks",
+                    "C": "six weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 08:23' Thursday"
@@ -644495,7 +644495,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long is the duration of Nature Reads?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         27,
@@ -644505,7 +644505,7 @@
                 "choices": {
                     "A": "two days",
                     "B": "four days",
-                    "C": "three day",
+                    "C": "three days",
                     "D": "five days"
                 },
                 "ground_truth": "C",
@@ -646193,7 +646193,7 @@
                 "choices": {
                     "A": "2024-10-20 Sunday 19:00",
                     "B": "2024-10-19 Saturday 18:00",
-                    "C": "2023-10-19 Saturday 19:00",
+                    "C": "2023-10-19 Thursday 19:00",
                     "D": "2024-10-19 Saturday 19:00"
                 },
                 "ground_truth": "D",
@@ -647871,7 +647871,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Drive Together last?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         97,
@@ -647882,7 +647882,7 @@
                     "A": "three days",
                     "B": "two and a half days",
                     "C": "one day",
-                    "D": "two day"
+                    "D": "two days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-06 08:28' Sunday"
@@ -648715,7 +648715,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does CulturalQuest last?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         93,
@@ -648723,10 +648723,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four of week",
+                    "A": "four weeks",
                     "B": "three weeks",
                     "C": "five weeks",
-                    "D": "four weeks"
+                    "D": "six weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-07 08:19' Monday"
@@ -651240,7 +651240,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of HikeFit Fun?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         50,
@@ -651250,7 +651250,7 @@
                 "choices": {
                     "A": "three days",
                     "B": "five days",
-                    "C": "four day",
+                    "C": "four days",
                     "D": "seven days"
                 },
                 "ground_truth": "C",
@@ -654616,7 +654616,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Knit & Read?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         34,
@@ -654625,7 +654625,7 @@
                 ],
                 "choices": {
                     "A": "three days",
-                    "B": "two day",
+                    "B": "two days",
                     "C": "one day",
                     "D": "four days"
                 },
@@ -656304,7 +656304,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does DanceConnect last?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         73,
@@ -656312,10 +656312,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five of week",
-                    "B": "seven of week",
-                    "C": "four of week",
-                    "D": "six of week"
+                    "A": "five weeks",
+                    "B": "seven weeks",
+                    "C": "four weeks",
+                    "D": "six weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 18:54' Friday"
@@ -657159,7 +657159,7 @@
                     "A": "2024-10-12 Saturday 19:00",
                     "B": "2024-10-11 Friday 19:00",
                     "C": "2024-10-12 Saturday 18:00",
-                    "D": "2024-10-12 Sunday 19:00"
+                    "D": "2024-10-13 Sunday 19:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 07:30' Friday"
@@ -658836,7 +658836,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does ArtSync Live last?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         10,
@@ -658847,7 +658847,7 @@
                     "A": "eight days",
                     "B": "ten days",
                     "C": "seven days",
-                    "D": "nine day"
+                    "D": "nine days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -659680,7 +659680,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of BankUp!?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         102,
@@ -659691,7 +659691,7 @@
                     "A": "five weeks",
                     "B": "seven weeks",
                     "C": "eight weeks",
-                    "D": "six of week"
+                    "D": "six weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 20:49' Monday"
@@ -662222,7 +662222,7 @@
                 "choices": {
                     "A": "2024-10-14 Monday 19:00",
                     "B": "2024-10-15 Tuesday 19:00",
-                    "C": "2024-10-15 Wednesday 18:00",
+                    "C": "2024-10-15 Tuesday 18:00",
                     "D": "2024-10-15 Tuesday 20:00"
                 },
                 "ground_truth": "B",
@@ -667276,7 +667276,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Hike & Camp last?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         46,
@@ -667284,10 +667284,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine day",
-                    "B": "seven day",
-                    "C": "eleven day",
-                    "D": "ten day"
+                    "A": "nine days",
+                    "B": "seven days",
+                    "C": "eleven days",
+                    "D": "ten days"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:29' Friday"
@@ -670670,7 +670670,7 @@
                     "A": "2024-10-14 Monday 14:00",
                     "B": "2024-10-14 Monday 15:00",
                     "C": "2024-10-13 Sunday 14:00",
-                    "D": "2024-10-14 Tuesday 14:00"
+                    "D": "2024-10-15 Tuesday 14:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:21' Friday"
@@ -673191,7 +673191,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Team Quest last?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         83,
@@ -673199,7 +673199,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two day",
+                    "A": "two days",
                     "B": "three days",
                     "C": "two weeks",
                     "D": "one day"
@@ -675731,10 +675731,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Thursday 14:30",
+                    "A": "2024-10-11 Friday 14:30",
                     "B": "2024-10-10 Thursday 14:00",
-                    "C": "2024-10-10 Wednesday 14:00",
-                    "D": "2024-10-12 Thursday 13:00"
+                    "C": "2024-10-09 Wednesday 14:00",
+                    "D": "2024-10-12 Saturday 13:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 08:19' Wednesday"
@@ -679860,7 +679860,7 @@
                 [
                     {
                         "sid": 99,
-                        "user_message": "I'm going to attend Edu Review‍.",
+                        "user_message": "I'm going to attend Edu Review.",
                         "assistant_message": "That sounds interesting! The Edu Review focuses on educational strategies and outcomes.",
                         "time": "'2024-10-07 21:46' Monday",
                         "place": "Seattle, WA"
@@ -679896,7 +679896,7 @@
                     {
                         "sid": 104,
                         "user_message": "I wonder how many people will be attending.",
-                        "assistant_message": "The Edu Review‍ will have around two hundred people, so it should be a dynamic gathering!",
+                        "assistant_message": "The Edu Review will have around two hundred people, so it should be a dynamic gathering!",
                         "time": "'2024-10-07 21:51' Monday",
                         "place": "Seattle, WA"
                     },
@@ -679913,7 +679913,7 @@
                         "assistant_message": "That sounds like a good timeframe to assess your experience with My Edu Review. It's great to have that period to fully evaluate it.",
                         "time": "'2024-10-07 21:53' Monday",
                         "place": "Seattle, WA",
-                        "rel": "Edu Review‍",
+                        "rel": "Edu Review",
                         "attr": "duration",
                         "value": "two of week"
                     },
@@ -679934,7 +679934,7 @@
                     {
                         "sid": 109,
                         "user_message": "I'll definitely make sure to do that. I'm really looking forward to it!",
-                        "assistant_message": "It sounds like you're going to have an enriching experience at the Edu Review‍!",
+                        "assistant_message": "It sounds like you're going to have an enriching experience at the Edu Review!",
                         "time": "'2024-10-07 21:56' Monday",
                         "place": "Seattle, WA"
                     }
@@ -679943,7 +679943,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Block Bash last?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         41,
@@ -679952,7 +679952,7 @@
                 ],
                 "choices": {
                     "A": "seven days",
-                    "B": "eight day",
+                    "B": "eight days",
                     "C": "nine days",
                     "D": "ten days"
                 },
@@ -681639,9 +681639,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Saturday 14:00",
+                    "A": "2024-10-11 Friday 14:00",
                     "B": "2024-10-12 Saturday 14:00",
-                    "C": "2024-10-12 Sunday 14:00",
+                    "C": "2024-10-13 Sunday 14:00",
                     "D": "2024-10-12 Saturday 15:00"
                 },
                 "ground_truth": "B",
@@ -683334,9 +683334,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-09-15 Tuesday 19:00",
-                    "B": "2024-10-15 Wednesday 19:00",
-                    "C": "2024-10-14 Tuesday 18:00",
+                    "A": "2024-09-15 Sunday 19:00",
+                    "B": "2024-10-14 Monday 19:00",
+                    "C": "2024-10-14 Monday 18:00",
                     "D": "2024-10-15 Tuesday 19:00"
                 },
                 "ground_truth": "D",
@@ -685029,10 +685029,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-12 Sunday 19:00",
+                    "A": "2024-10-12 Saturday 19:00",
                     "B": "2024-10-13 Sunday 19:00",
                     "C": "2024-10-14 Monday 19:30",
-                    "D": "2024-10-13 Saturday 18:00"
+                    "D": "2024-10-13 Sunday 18:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 07:49' Friday"
@@ -685865,7 +685865,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does StoryFest last?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         74,
@@ -685874,7 +685874,7 @@
                 ],
                 "choices": {
                     "A": "six days",
-                    "B": "seven day",
+                    "B": "seven days",
                     "C": "eight days",
                     "D": "nine days"
                 },
@@ -687553,7 +687553,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Engage Police last?",
-                "answer": "five of week",
+                "answer": "five weeks",
                 "target_step_id": [
                     [
                         5,
@@ -687561,10 +687561,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five of week",
-                    "B": "four of week",
-                    "C": "six of weeks",
-                    "D": "five weeks"
+                    "A": "five weeks",
+                    "B": "four weeks",
+                    "C": "six weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -689241,7 +689241,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does KnitTogether last?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         109,
@@ -689252,7 +689252,7 @@
                     "A": "seven days",
                     "B": "four days",
                     "C": "three days",
-                    "D": "five day"
+                    "D": "five days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 07:33' Monday"
@@ -690929,7 +690929,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long is the duration of Quantum Quest?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         104,
@@ -690940,7 +690940,7 @@
                     "A": "two weeks",
                     "B": "one month",
                     "C": "three weeks",
-                    "D": "one of week"
+                    "D": "one week"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 08:16' Monday"
@@ -696837,7 +696837,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Kickoff 2024 last?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         91,
@@ -696847,7 +696847,7 @@
                 "choices": {
                     "A": "two days",
                     "B": "four days",
-                    "C": "three day",
+                    "C": "three days",
                     "D": "five days"
                 },
                 "ground_truth": "C",
@@ -700213,7 +700213,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the Wellness Hub?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         25,
@@ -700221,8 +700221,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
-                    "B": "nine day",
+                    "A": "eight days",
+                    "B": "nine days",
                     "C": "ten days",
                     "D": "seven days"
                 },
@@ -701057,7 +701057,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does AeroSkillz last?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         7,
@@ -701065,9 +701065,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "three of week",
-                    "C": "two of weeks",
+                    "A": "two weeks",
+                    "B": "three weeks",
+                    "C": "four weeks",
                     "D": "one week"
                 },
                 "ground_truth": "A",
@@ -703597,9 +703597,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Thursday 19:00",
+                    "A": "2024-10-11 Friday 19:00",
                     "B": "2024-10-10 Thursday 18:00",
-                    "C": "2024-10-10 Friday 19:00",
+                    "C": "2024-10-09 Wednesday 19:00",
                     "D": "2024-10-10 Thursday 19:00"
                 },
                 "ground_truth": "D",
@@ -706965,7 +706965,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of TechStrategic?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         52,
@@ -706973,10 +706973,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven weeks",
-                    "B": "six of week",
-                    "C": "seven of week",
-                    "D": "eight of week"
+                    "A": "five weeks",
+                    "B": "six weeks",
+                    "C": "seven weeks",
+                    "D": "eight weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 07:31' Friday"
@@ -708653,7 +708653,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does InnovateEd last?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         45,
@@ -708661,10 +708661,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six of week",
-                    "B": "five of week",
-                    "C": "seven of week",
-                    "D": "four of week"
+                    "A": "six weeks",
+                    "B": "five weeks",
+                    "C": "seven weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:03' Friday"
@@ -709497,7 +709497,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the SkyCareer Fair last?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         99,
@@ -709507,7 +709507,7 @@
                 "choices": {
                     "A": "four days",
                     "B": "six days",
-                    "C": "five day",
+                    "C": "five days",
                     "D": "seven days"
                 },
                 "ground_truth": "C",
@@ -711193,10 +711193,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-19 Sunday 18:00",
+                    "A": "2024-10-19 Saturday 18:00",
                     "B": "2024-10-21 Monday 20:00",
                     "C": "2024-10-20 Sunday 19:00",
-                    "D": "2024-10-20 Saturday 19:30"
+                    "D": "2024-10-20 Sunday 19:30"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 08:09' Wednesday"
@@ -712873,7 +712873,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Urban MedTech last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         78,
@@ -712884,7 +712884,7 @@
                     "A": "four weeks",
                     "B": "two weeks",
                     "C": "three days",
-                    "D": "three of week"
+                    "D": "three weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-05 11:08' Saturday"
@@ -716235,7 +716235,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does ElectriCon last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         72,
@@ -716243,7 +716243,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "three days",
                     "D": "five weeks"
@@ -720463,10 +720463,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-09-11 Friday 09:00",
-                    "B": "2024-10-10 Saturday 10:00",
+                    "A": "2024-09-11 Wednesday 09:00",
+                    "B": "2024-10-10 Thursday 10:00",
                     "C": "2024-10-11 Friday 09:00",
-                    "D": "2024-10-11 Thursday 09:30"
+                    "D": "2024-10-11 Friday 09:30"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 19:13' Tuesday"
@@ -725547,7 +725547,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the Logistics Hub last?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         87,
@@ -725556,7 +725556,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "nine days"
                 },
@@ -726282,7 +726282,7 @@
                     },
                     {
                         "sid": 96,
-                        "user_message": "My Golf Fest lasts for a full week.",
+                        "user_message": "My Golf Fest lasts for seven weeks.",
                         "assistant_message": "That sounds like a fantastic week ahead! Enjoy every moment of your Golf Fest.",
                         "time": "'2024-10-05 08:00' Saturday",
                         "place": "Houston, TX",
@@ -726391,7 +726391,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Golf Fest last?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         96,
@@ -726399,10 +726399,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "six of week",
-                    "C": "seven of week",
-                    "D": "five of week"
+                    "A": "eight weeks",
+                    "B": "six weeks",
+                    "C": "seven weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 08:03' Saturday"
@@ -734022,7 +734022,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Camp n' Golf last?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         25,
@@ -734032,7 +734032,7 @@
                 "choices": {
                     "A": "eight days",
                     "B": "ten days",
-                    "C": "nine day",
+                    "C": "nine days",
                     "D": "seven days"
                 },
                 "ground_truth": "C",
@@ -734866,7 +734866,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long is the duration of Real Estate Recap?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         76,
@@ -734874,9 +734874,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three day",
+                    "A": "three days",
                     "B": "four days",
-                    "C": "two day",
+                    "C": "two days",
                     "D": "one day"
                 },
                 "ground_truth": "C",
@@ -738242,7 +738242,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Craft Fest last?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         54,
@@ -738253,7 +738253,7 @@
                     "A": "two days",
                     "B": "four days",
                     "C": "five days",
-                    "D": "three day"
+                    "D": "three days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 12:25' Thursday"
@@ -739930,7 +739930,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Film Unity Fest last?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         62,
@@ -739940,8 +739940,8 @@
                 "choices": {
                     "A": "five weeks",
                     "B": "three weeks",
-                    "C": "four of week",
-                    "D": "six half-weeks"
+                    "C": "four weeks",
+                    "D": "two weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-06 08:50' Sunday"
@@ -741618,7 +741618,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does MathFusion last?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         78,
@@ -741628,7 +741628,7 @@
                 "choices": {
                     "A": "three days",
                     "B": "five days",
-                    "C": "four day",
+                    "C": "four days",
                     "D": "six days"
                 },
                 "ground_truth": "C",
@@ -747534,7 +747534,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-08 Wednesday 08:00",
+                    "A": "2024-10-08 Tuesday 08:00",
                     "B": "2024-10-09 Wednesday 09:00",
                     "C": "2024-10-10 Thursday 10:00",
                     "D": "2023-10-09 Monday 09:00"
@@ -754278,7 +754278,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Research Rally last?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         0,
@@ -754286,10 +754286,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "six of week",
-                    "C": "eight of week",
-                    "D": "five of week"
+                    "A": "seven weeks",
+                    "B": "six weeks",
+                    "C": "eight weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -760179,7 +760179,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does ElectroSafe Con last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         108,
@@ -760187,10 +760187,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "two of week",
-                    "C": "four of week",
-                    "D": "three and a half of week"
+                    "A": "three weeks",
+                    "B": "two weeks",
+                    "C": "four weeks",
+                    "D": "three and a half weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-06 07:18' Sunday"
@@ -762718,7 +762718,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does CollabConnect last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         106,
@@ -762726,10 +762726,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of weeks",
-                    "B": "three weeks",
-                    "C": "four of weeks",
-                    "D": "three of week"
+                    "A": "two weeks",
+                    "B": "one week",
+                    "C": "four weeks",
+                    "D": "three weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 07:07' Monday"
@@ -767791,7 +767791,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IL",
-                    "B": "Chicago, IL",
+                    "B": "Columbus, OH",
                     "C": "Cincinnati, OH",
                     "D": "Cleveland, OH"
                 },
@@ -772002,7 +772002,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does FinReview last?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         3,
@@ -772010,10 +772010,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
-                    "B": "nine day",
+                    "A": "seven days",
+                    "B": "nine days",
                     "C": "ten days",
-                    "D": "eight day"
+                    "D": "eight days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -774534,7 +774534,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Sandy Swing?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         39,
@@ -774542,7 +774542,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two day",
+                    "A": "two days",
                     "B": "three days",
                     "C": "two weeks",
                     "D": "one day"
@@ -777910,7 +777910,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does SoundScapeFest last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         104,
@@ -777921,7 +777921,7 @@
                     "A": "two weeks",
                     "B": "one month",
                     "C": "three days",
-                    "D": "one of week"
+                    "D": "one week"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-08 08:15' Tuesday"
@@ -778762,10 +778762,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2023-10-17 Thursday 14:00",
-                    "B": "2024-10-18 Wednesday 14:00",
+                    "A": "2023-10-17 Tuesday 14:00",
+                    "B": "2024-10-18 Friday 14:00",
                     "C": "2024-10-17 Thursday 14:00",
-                    "D": "2024-11-17 Thursday 14:30"
+                    "D": "2024-11-17 Sunday 14:30"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 19:49' Saturday"
@@ -780442,7 +780442,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does HikeCraft Fest last?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         19,
@@ -780450,10 +780450,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of weeks",
-                    "B": "five of weeks",
-                    "C": "eight of week",
-                    "D": "six of week"
+                    "A": "seven weeks",
+                    "B": "five weeks",
+                    "C": "eight weeks",
+                    "D": "six weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 07:58' Wednesday"
@@ -783818,7 +783818,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Team Connect last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         102,
@@ -783826,10 +783826,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of weeks",
-                    "B": "three of week",
-                    "C": "four of week",
-                    "D": "three of weeks"
+                    "A": "two weeks",
+                    "B": "three weeks",
+                    "C": "four weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-07 08:30' Monday"
@@ -785506,7 +785506,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Lit Fest+ last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         45,
@@ -785517,7 +785517,7 @@
                     "A": "ten days",
                     "B": "two weeks",
                     "C": "one month",
-                    "D": "one of week"
+                    "D": "one week"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 08:34' Thursday"
@@ -788047,7 +788047,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IN",
-                    "B": "Chicago, IL",
+                    "B": "Miami, FL",
                     "C": "Chicago, IL",
                     "D": "Chicago, TX"
                 },
@@ -789726,7 +789726,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the Wealth Expo last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         54,
@@ -789736,7 +789736,7 @@
                 "choices": {
                     "A": "two weeks",
                     "B": "three days",
-                    "C": "one of week",
+                    "C": "one week",
                     "D": "one month"
                 },
                 "ground_truth": "C",
@@ -791414,7 +791414,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Trail Bites Fest last?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         63,
@@ -791423,7 +791423,7 @@
                 ],
                 "choices": {
                     "A": "two days",
-                    "B": "three day",
+                    "B": "three days",
                     "C": "four days",
                     "D": "five days"
                 },
@@ -793946,7 +793946,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of FinKickoff?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         11,
@@ -793955,7 +793955,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "ten days"
                 },
@@ -795634,7 +795634,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does LitTunes Fest last?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         25,
@@ -795642,10 +795642,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "two days",
-                    "C": "five day",
-                    "D": "three day"
+                    "C": "five days",
+                    "D": "three days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 18:45' Wednesday"
@@ -799862,10 +799862,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-06 Monday 18:00",
+                    "A": "2024-10-06 Sunday 18:00",
                     "B": "2024-10-08 Tuesday 19:00",
                     "C": "2024-10-09 Wednesday 20:00",
-                    "D": "2024-10-07 Sunday 19:30"
+                    "D": "2024-10-07 Monday 19:30"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 10:47' Wednesday"
@@ -801551,7 +801551,7 @@
                 ],
                 "choices": {
                     "A": "2024-10-11 Friday 09:01",
-                    "B": "2023-10-11 Friday 09:00",
+                    "B": "2023-10-11 Wednesday 09:00",
                     "C": "2024-10-11 Friday 09:00",
                     "D": "2024-10-12 Saturday 09:00"
                 },
@@ -802386,7 +802386,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Cycle Fest last?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         54,
@@ -802396,7 +802396,7 @@
                 "choices": {
                     "A": "two days",
                     "B": "four days",
-                    "C": "three day",
+                    "C": "three days",
                     "D": "five days"
                 },
                 "ground_truth": "C",
@@ -803230,7 +803230,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long will BioSales 2024 last?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         37,
@@ -803238,10 +803238,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of weeks",
-                    "B": "eight of week",
-                    "C": "nine of weeks",
-                    "D": "ten of week"
+                    "A": "seven weeks",
+                    "B": "eight weeks",
+                    "C": "nine weeks",
+                    "D": "ten weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 08:44' Thursday"
@@ -804074,7 +804074,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Biophys Budge?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         26,
@@ -804083,7 +804083,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "ten days"
                 },
@@ -804918,7 +804918,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Team Unites?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         79,
@@ -804927,7 +804927,7 @@
                 ],
                 "choices": {
                     "A": "six days",
-                    "B": "seven day",
+                    "B": "seven days",
                     "C": "eight days",
                     "D": "ten days"
                 },
@@ -805770,10 +805770,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-28 Friday 14:00",
+                    "A": "2024-10-28 Monday 14:00",
                     "B": "2024-10-18 Friday 14:00",
-                    "C": "2024-09-18 Friday 14:00",
-                    "D": "2024-10-18 Saturday 13:00"
+                    "C": "2024-09-18 Wednesday 14:00",
+                    "D": "2024-10-18 Friday 13:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 09:49' Thursday"
@@ -808302,9 +808302,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-19 Sunday 09:00",
-                    "B": "2024-11-20 Sunday 10:00",
-                    "C": "2024-10-20 Saturday 09:30",
+                    "A": "2024-10-19 Saturday 09:00",
+                    "B": "2024-11-20 Wednesday 10:00",
+                    "C": "2024-10-20 Sunday 09:30",
                     "D": "2024-10-20 Sunday 09:00"
                 },
                 "ground_truth": "D",
@@ -810835,7 +810835,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IN",
-                    "B": "Chicago, IL",
+                    "B": "Portland, OR",
                     "C": "Chicago, IL",
                     "D": "Cleveland, OH"
                 },
@@ -814210,8 +814210,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-15 Wednesday 14:00",
-                    "B": "2024-10-16 Thursday 14:00",
+                    "A": "2024-10-15 Tuesday 14:00",
+                    "B": "2024-10-17 Thursday 14:00",
                     "C": "2024-10-16 Wednesday 15:00",
                     "D": "2024-10-16 Wednesday 14:00"
                 },
@@ -820070,7 +820070,7 @@
                     {
                         "sid": 105,
                         "user_message": "My CineCalligrah lasts for eight weeks.",
-                        "assistant_message": "That sounds like a great opportunity to immerse yourself in the experience for two months. Enjoy every moment!",
+                        "assistant_message": "That sounds like a great opportunity to immerse yourself in the experience for eight weeks. Enjoy every moment!",
                         "time": "'2024-10-06 07:52' Sunday",
                         "place": "Orlando, FL",
                         "rel": "CineCalligrah",
@@ -820103,7 +820103,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of CineCalligrah?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         105,
@@ -820111,10 +820111,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "nine of week",
-                    "C": "eight of week",
-                    "D": "ten of week"
+                    "A": "seven weeks",
+                    "B": "nine weeks",
+                    "C": "eight weeks",
+                    "D": "ten weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-06 07:56' Sunday"
@@ -820947,7 +820947,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does CineArtFest last?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         79,
@@ -820955,10 +820955,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "three of weeks",
+                    "A": "two weeks",
+                    "B": "three weeks",
                     "C": "one week",
-                    "D": "four of weeks"
+                    "D": "four weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 11:15' Thursday"
@@ -822643,10 +822643,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2023-10-08 Tuesday 09:00",
-                    "B": "2024-10-07 Tuesday 09:00",
+                    "A": "2023-10-08 Sunday 09:00",
+                    "B": "2024-10-07 Monday 09:00",
                     "C": "2024-10-08 Tuesday 09:00",
-                    "D": "2024-10-08 Wednesday 09:00"
+                    "D": "2024-10-09 Wednesday 09:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 19:54' Friday"
@@ -828543,7 +828543,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does CommUnity Up! last?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         47,
@@ -828551,7 +828551,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "three days",
                     "C": "four weeks",
                     "D": "five days"
@@ -830231,7 +830231,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long is the duration of GameScreen?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         76,
@@ -830239,7 +830239,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
+                    "A": "five days",
                     "B": "four days",
                     "C": "six days",
                     "D": "seven days"
@@ -831919,7 +831919,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Birdwatch Fest last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         65,
@@ -831927,7 +831927,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "one month",
                     "D": "three days"
@@ -839557,7 +839557,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long will ReInvent 2024 last?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         46,
@@ -839565,10 +839565,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
+                    "A": "two weeks",
                     "B": "one week",
                     "C": "three weeks",
-                    "D": "two weeks"
+                    "D": "four weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:10' Friday"
@@ -841244,7 +841244,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "What time is the Finish Line in 2024?",
+                "question": "What time is Finish Line 2024?",
                 "answer": "2024-10-18 Friday 19:00",
                 "target_step_id": [
                     [
@@ -841255,7 +841255,7 @@
                 "choices": {
                     "A": "2024-10-18 Friday 20:00",
                     "B": "2024-10-19 Saturday 19:00",
-                    "C": "2024-10-18 Thursday 19:00",
+                    "C": "2024-10-17 Thursday 19:00",
                     "D": "2024-10-18 Friday 19:00"
                 },
                 "ground_truth": "D",
@@ -843777,7 +843777,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of RealEstateX?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         32,
@@ -843785,10 +843785,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
-                    "B": "seven day",
-                    "C": "six day",
-                    "D": "eight day"
+                    "A": "five days",
+                    "B": "seven days",
+                    "C": "six days",
+                    "D": "eight days"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 07:36' Wednesday"
@@ -844630,7 +844630,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IL",
-                    "B": "Chicago, IL",
+                    "B": "Seattle, WA",
                     "C": "Cincinnati, OH",
                     "D": "Detroit, MI"
                 },
@@ -847153,7 +847153,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Stamp Camp last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         58,
@@ -847161,10 +847161,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "two of week",
-                    "C": "four of week",
-                    "D": "five of week"
+                    "A": "three weeks",
+                    "B": "two weeks",
+                    "C": "four weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 10:25' Friday"
@@ -849685,7 +849685,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of ElectroNexus?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         69,
@@ -849693,7 +849693,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "three days",
                     "D": "one month"
@@ -850537,7 +850537,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Indianapolis, IN",
+                    "A": "Las Vegas, NV",
                     "B": "Indianapolis, IN",
                     "C": "Indianapolis, IL",
                     "D": "Indiannapolis, IN"
@@ -852227,8 +852227,8 @@
                 "choices": {
                     "A": "2024-10-11 Friday 19:00",
                     "B": "2024-10-12 Saturday 19:00",
-                    "C": "2025-10-12 Saturday 20:00",
-                    "D": "2024-10-12 Sunday 19:30"
+                    "C": "2025-10-12 Sunday 20:00",
+                    "D": "2024-10-12 Saturday 19:30"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 19:44' Wednesday"
@@ -853905,7 +853905,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the Nature Craft Fest last?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         21,
@@ -853915,7 +853915,7 @@
                 "choices": {
                     "A": "eight days",
                     "B": "ten days",
-                    "C": "nine day",
+                    "C": "nine days",
                     "D": "eleven days"
                 },
                 "ground_truth": "C",
@@ -854749,7 +854749,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does ScaleFest last?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         44,
@@ -854757,8 +854757,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five of weeks",
-                    "B": "six of week",
+                    "A": "five weeks",
+                    "B": "six weeks",
                     "C": "six months",
                     "D": "four weeks"
                 },
@@ -857281,7 +857281,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Zen Harmony last?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         26,
@@ -857289,10 +857289,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "six days",
                     "C": "seven days",
-                    "D": "five day"
+                    "D": "five days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 09:12' Wednesday"
@@ -860657,7 +860657,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Chess Connect last?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         109,
@@ -860666,7 +860666,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "six weeks"
                 },
@@ -861511,8 +861511,8 @@
                 "choices": {
                     "A": "2024-10-14 Monday 14:00",
                     "B": "2024-10-14 Monday 15:00",
-                    "C": "2024-10-14 Sunday 14:00",
-                    "D": "2024-10-13 Monday 14:00"
+                    "C": "2024-10-15 Tuesday 14:00",
+                    "D": "2024-10-13 Sunday 14:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 14:57' Friday"
@@ -864041,9 +864041,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Sunday 09:00",
+                    "A": "2024-10-21 Monday 09:00",
                     "B": "2024-10-20 Sunday 09:00",
-                    "C": "2024-10-20 Saturday 09:15",
+                    "C": "2024-10-20 Sunday 09:15",
                     "D": "2024-10-20 Sunday 08:00"
                 },
                 "ground_truth": "B",
@@ -864877,7 +864877,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does CraftTune Fest last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         63,
@@ -864885,10 +864885,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four of weeks",
-                    "B": "three of week",
-                    "C": "three weeks",
-                    "D": "two of week"
+                    "A": "four weeks",
+                    "B": "three weeks",
+                    "C": "five weeks",
+                    "D": "two weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 08:31' Friday"
@@ -869941,7 +869941,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the SkyTech Expo last?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         4,
@@ -869949,9 +869949,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
-                    "B": "four day",
-                    "C": "six day",
+                    "A": "five days",
+                    "B": "four days",
+                    "C": "six days",
                     "D": "seven days"
                 },
                 "ground_truth": "A",
@@ -870785,7 +870785,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Model Fest last?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         35,
@@ -870793,10 +870793,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "seven of week",
-                    "C": "nine of week",
-                    "D": "ten of week"
+                    "A": "eight weeks",
+                    "B": "seven weeks",
+                    "C": "nine weeks",
+                    "D": "ten weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:15' Thursday"
@@ -874155,8 +874155,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-14 Tuesday 14:00",
-                    "B": "2024-10-15 Monday 15:00",
+                    "A": "2024-10-14 Monday 14:00",
+                    "B": "2024-10-15 Tuesday 15:00",
                     "C": "2024-10-16 Wednesday 14:00",
                     "D": "2024-10-15 Tuesday 14:00"
                 },
@@ -879225,7 +879225,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does LabConnect last?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         8,
@@ -879234,7 +879234,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "seven day",
+                    "B": "seven days",
                     "C": "ten days",
                     "D": "four days"
                 },
@@ -886814,7 +886814,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does CodeWave last?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         85,
@@ -886822,10 +886822,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two day",
-                    "B": "three days",
-                    "C": "three day",
-                    "D": "four day"
+                    "A": "two days",
+                    "B": "one day",
+                    "C": "three days",
+                    "D": "four days"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 08:50' Saturday"
@@ -895247,7 +895247,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does RunFest last?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         15,
@@ -895258,7 +895258,7 @@
                     "A": "five days",
                     "B": "seven days",
                     "C": "eight days",
-                    "D": "six day"
+                    "D": "six days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 16:01' Tuesday"
@@ -895394,7 +895394,7 @@
                     },
                     {
                         "sid": 17,
-                        "user_message": "My Team Up! Retreat lasts for a whole week.",
+                        "user_message": "My Team Up! Retreat lasts for seven weeks.",
                         "assistant_message": "That sounds like an exciting and productive week ahead for your team!",
                         "time": "'2024-10-01 16:07' Tuesday",
                         "place": "Seattle, WA",
@@ -896091,7 +896091,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the Team Up! Retreat last?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         17,
@@ -896099,10 +896099,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "seven of week",
-                    "C": "seven of days",
-                    "D": "six of week"
+                    "A": "eight weeks",
+                    "B": "seven weeks",
+                    "C": "seven days",
+                    "D": "six weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 16:12' Tuesday"
@@ -896935,7 +896935,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does RhythmFest last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         96,
@@ -896946,7 +896946,7 @@
                     "A": "two weeks",
                     "B": "one month",
                     "C": "three days",
-                    "D": "one of week"
+                    "D": "one week"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 08:10' Monday"
@@ -897779,7 +897779,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Surf & Sip last?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         69,
@@ -897787,10 +897787,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine day",
-                    "B": "eight day",
-                    "C": "ten day",
-                    "D": "seven day"
+                    "A": "nine days",
+                    "B": "eight days",
+                    "C": "ten days",
+                    "D": "seven days"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-05 07:59' Saturday"
@@ -899467,7 +899467,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of LawComm Connect?",
-                "answer": "five of week",
+                "answer": "five weeks",
                 "target_step_id": [
                     [
                         92,
@@ -899476,7 +899476,7 @@
                 ],
                 "choices": {
                     "A": "four weeks",
-                    "B": "five of week",
+                    "B": "five weeks",
                     "C": "six days",
                     "D": "seven weeks"
                 },
@@ -902843,7 +902843,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the TechNet Fair last?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         81,
@@ -902853,7 +902853,7 @@
                 "choices": {
                     "A": "one day",
                     "B": "three days",
-                    "C": "two day",
+                    "C": "two days",
                     "D": "four days"
                 },
                 "ground_truth": "C",
@@ -905384,7 +905384,7 @@
                 ],
                 "choices": {
                     "A": "2024-10-12 Saturday 09:00",
-                    "B": "2034-10-13 Sunday 10:00",
+                    "B": "2034-10-13 Friday 10:00",
                     "C": "2024-10-13 Sunday 08:00",
                     "D": "2024-10-13 Sunday 09:00"
                 },
@@ -907063,7 +907063,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does SalesSync 2024 last?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         101,
@@ -907071,10 +907071,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of weeks",
-                    "B": "two of week",
-                    "C": "one of week",
-                    "D": "two of weeks"
+                    "A": "three weeks",
+                    "B": "two weeks",
+                    "C": "one week",
+                    "D": "four weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-07 08:29' Monday"
@@ -909604,7 +909604,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IN",
-                    "B": "Chicago, IL",
+                    "B": "Los Angeles, CA",
                     "C": "Chicago, IL",
                     "D": "Cleveland, OH"
                 },
@@ -912971,7 +912971,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Cognitive Budg?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         15,
@@ -912982,7 +912982,7 @@
                     "A": "five weeks",
                     "B": "seven weeks",
                     "C": "four weeks",
-                    "D": "six of week"
+                    "D": "six weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 20:10' Tuesday"
@@ -914659,7 +914659,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Knit & Tune?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         98,
@@ -914667,10 +914667,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "three of week",
-                    "C": "four of week",
-                    "D": "five of week"
+                    "A": "two weeks",
+                    "B": "three weeks",
+                    "C": "four weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-06 17:25' Sunday"
@@ -916356,9 +916356,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-18 Friday 09:00",
-                    "B": "2024-10-19 Friday 09:05",
+                    "B": "2024-10-19 Saturday 09:05",
                     "C": "2024-10-17 Thursday 08:00",
-                    "D": "2024-10-18 Saturday 10:00"
+                    "D": "2024-10-18 Friday 10:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -918035,7 +918035,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of CineSymph?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         3,
@@ -918045,7 +918045,7 @@
                 "choices": {
                     "A": "four days",
                     "B": "six days",
-                    "C": "five day",
+                    "C": "five days",
                     "D": "three days"
                 },
                 "ground_truth": "C",
@@ -918889,7 +918889,7 @@
                 "choices": {
                     "A": "six hundred and fifteen people",
                     "B": "six hundred people",
-                    "C": "six hundred people",
+                    "C": "five hundred forty people",
                     "D": "six hundred and twenty-two people"
                 },
                 "ground_truth": "B",
@@ -921411,7 +921411,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the Corp Law Lab last?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         74,
@@ -921422,7 +921422,7 @@
                     "A": "seven weeks",
                     "B": "nine weeks",
                     "C": "ten weeks",
-                    "D": "eight of week"
+                    "D": "eight weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-05 08:53' Saturday"
@@ -931555,7 +931555,7 @@
                 ],
                 "choices": {
                     "A": "2024-10-19 Saturday 09:30",
-                    "B": "2023-10-18 Friday 09:00",
+                    "B": "2023-10-18 Wednesday 09:00",
                     "C": "2024-10-18 Friday 08:00",
                     "D": "2024-10-18 Friday 09:00"
                 },
@@ -936610,7 +936610,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Finance Sync last?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         82,
@@ -936621,7 +936621,7 @@
                     "A": "three days",
                     "B": "four weeks",
                     "C": "five days",
-                    "D": "four day"
+                    "D": "four days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 17:03' Friday"
@@ -937454,7 +937454,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does the Retail Launch last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         73,
@@ -937463,7 +937463,7 @@
                 ],
                 "choices": {
                     "A": "four weeks",
-                    "B": "three of week",
+                    "B": "three weeks",
                     "C": "two weeks",
                     "D": "three months"
                 },
@@ -941681,7 +941681,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Film Run Fest?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         89,
@@ -941689,7 +941689,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "three days",
                     "C": "five days",
                     "D": "four weeks"
@@ -947589,7 +947589,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does TechBudget 2024 last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         30,
@@ -947597,7 +947597,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "three weeks",
                     "D": "one month"
@@ -951802,7 +951802,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Knit Hike Fun last?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         73,
@@ -951810,9 +951810,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ten day",
+                    "A": "ten days",
                     "B": "eight days",
-                    "C": "nine day",
+                    "C": "nine days",
                     "D": "seven days"
                 },
                 "ground_truth": "C",
@@ -955178,7 +955178,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Taste & Toast last?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         82,
@@ -955186,7 +955186,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three day",
+                    "A": "three days",
                     "B": "four days",
                     "C": "two days",
                     "D": "five days"
@@ -956031,9 +956031,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-19 Saturday 09:00",
-                    "B": "2024-10-20 Saturday 09:00",
+                    "B": "2024-10-20 Sunday 09:00",
                     "C": "2024-10-19 Saturday 08:00",
-                    "D": "2024-10-19 Sunday 09:00"
+                    "D": "2024-10-18 Friday 09:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 19:21' Wednesday"
@@ -963618,7 +963618,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does FitFusionFest last?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         75,
@@ -963626,7 +963626,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
+                    "A": "three weeks",
                     "B": "two weeks",
                     "C": "four weeks",
                     "D": "five weeks"
@@ -966150,7 +966150,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Bird Book Bash last?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         63,
@@ -966158,7 +966158,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "three days",
                     "C": "five days",
                     "D": "ten days"
@@ -969526,7 +969526,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Nature Snap last?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         66,
@@ -969534,10 +969534,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "nine of week",
-                    "C": "ten of week",
-                    "D": "seven of week"
+                    "A": "eight weeks",
+                    "B": "nine weeks",
+                    "C": "ten weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 09:03' Saturday"
@@ -970370,7 +970370,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Fish Festiva last?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         48,
@@ -970381,7 +970381,7 @@
                     "A": "six days",
                     "B": "eight days",
                     "C": "ten days",
-                    "D": "seven day"
+                    "D": "seven days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 07:25' Thursday"
@@ -972066,8 +972066,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-12 Sunday 19:00",
-                    "B": "2024-10-13 Saturday 19:00",
+                    "A": "2024-10-12 Saturday 19:00",
+                    "B": "2024-10-14 Monday 19:00",
                     "C": "2024-10-13 Sunday 19:00",
                     "D": "2024-10-13 Sunday 18:00"
                 },
@@ -972910,10 +972910,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Saturday 14:00",
+                    "A": "2024-10-18 Friday 14:00",
                     "B": "2024-10-19 Saturday 14:00",
-                    "C": "2024-10-19 Sunday 15:00",
-                    "D": "2024-10-20 Saturday 14:30"
+                    "C": "2024-10-19 Saturday 15:00",
+                    "D": "2024-10-20 Sunday 14:30"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 07:59' Wednesday"
@@ -974601,7 +974601,7 @@
                     "A": "2024-10-16 Wednesday 14:00",
                     "B": "2024-10-15 Tuesday 14:00",
                     "C": "2024-10-16 Wednesday 15:00",
-                    "D": "2024-09-16 Wednesday 14:00"
+                    "D": "2024-09-16 Monday 14:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-06 08:02' Sunday"
@@ -975434,7 +975434,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Run & Rhythm?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         10,
@@ -975442,8 +975442,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
-                    "B": "six day",
+                    "A": "five days",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "six weeks"
                 },
@@ -976287,9 +976287,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-14 Monday 14:00",
-                    "B": "2023-10-14 Monday 15:00",
+                    "B": "2023-10-14 Saturday 15:00",
                     "C": "2024-10-13 Sunday 14:00",
-                    "D": "2024-10-14 Tuesday 14:00"
+                    "D": "2024-10-15 Tuesday 14:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-06 07:12' Sunday"
@@ -977975,7 +977975,7 @@
                 ],
                 "choices": {
                     "A": "2024-10-18 Friday 09:00",
-                    "B": "2023-10-18 Friday 09:00",
+                    "B": "2023-10-18 Wednesday 09:00",
                     "C": "2024-10-19 Saturday 09:00",
                     "D": "2024-10-17 Thursday 09:00"
                 },
@@ -979665,7 +979665,7 @@
                     "A": "Las Vegas, NV",
                     "B": "Los Angeles, CA",
                     "C": "Las Vegas, NM",
-                    "D": "Las Vegas, NV"
+                    "D": "Portland, OR"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -984726,8 +984726,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-12 Friday 18:00",
-                    "B": "2024-10-11 Saturday 19:30",
+                    "A": "2024-10-12 Saturday 18:00",
+                    "B": "2024-10-11 Friday 19:30",
                     "C": "2024-10-11 Friday 19:00",
                     "D": "2024-10-11 Friday 18:00"
                 },
@@ -985562,7 +985562,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Surf & Savor last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         40,
@@ -985570,7 +985570,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "one month",
                     "D": "three days"
@@ -986406,7 +986406,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Cycle Fest last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         54,
@@ -986415,7 +986415,7 @@
                 ],
                 "choices": {
                     "A": "two weeks",
-                    "B": "one of week",
+                    "B": "one week",
                     "C": "three days",
                     "D": "one month"
                 },
@@ -987250,7 +987250,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Serve & Screen?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         63,
@@ -987259,7 +987259,7 @@
                 ],
                 "choices": {
                     "A": "three days",
-                    "B": "two day",
+                    "B": "two days",
                     "C": "one day",
                     "D": "four days"
                 },
@@ -989796,7 +989796,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Read Fest last?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         33,
@@ -989807,7 +989807,7 @@
                     "A": "five days",
                     "B": "seven days",
                     "C": "eight days",
-                    "D": "six day"
+                    "D": "six days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 16:43' Thursday"
@@ -992328,7 +992328,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does StampFest last?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         1,
@@ -992336,7 +992336,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "one month",
                     "D": "several days"
@@ -993172,7 +993172,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long is the duration of Global Harmony?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         109,
@@ -993180,10 +993180,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
+                    "A": "seven days",
                     "B": "nine days",
-                    "C": "ten day",
-                    "D": "eight day"
+                    "C": "ten days",
+                    "D": "eight days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-06 15:18' Sunday"
@@ -997392,7 +997392,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Music Nexus?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         105,
@@ -997400,10 +997400,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
-                    "B": "three of week",
-                    "C": "two of week",
-                    "D": "four of week"
+                    "A": "one week",
+                    "B": "three weeks",
+                    "C": "two weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-07 07:59' Monday"
@@ -998236,7 +998236,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Sunset Yoga last?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         13,
@@ -998244,8 +998244,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
-                    "B": "three day",
+                    "A": "four days",
+                    "B": "three days",
                     "C": "five days",
                     "D": "four weeks"
                 },
@@ -999924,7 +999924,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Med Innovate last?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         21,
@@ -999932,10 +999932,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
-                    "B": "ten day",
-                    "C": "nine day",
-                    "D": "seven day"
+                    "A": "eight days",
+                    "B": "ten days",
+                    "C": "nine days",
+                    "D": "seven days"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 16:48' Tuesday"
@@ -1006676,7 +1006676,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Surf & Screen?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         3,
@@ -1006685,7 +1006685,7 @@
                 ],
                 "choices": {
                     "A": "three days",
-                    "B": "two day",
+                    "B": "two days",
                     "C": "one day",
                     "D": "four days"
                 },
@@ -1010910,7 +1010910,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does HikeFest last?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         67,
@@ -1010918,10 +1010918,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "twelve of week",
-                    "C": "eight of week",
-                    "D": "nine of week"
+                    "A": "seven weeks",
+                    "B": "twelve weeks",
+                    "C": "eight weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 08:46' Saturday"
@@ -1012606,8 +1012606,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Saturday 09:30",
-                    "B": "2024-10-19 Sunday 10:00",
+                    "A": "2024-10-21 Monday 09:30",
+                    "B": "2024-10-19 Saturday 10:00",
                     "C": "2024-10-20 Sunday 08:00",
                     "D": "2024-10-20 Sunday 09:00"
                 },
@@ -1015983,9 +1015983,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-15 Tuesday 09:00",
-                    "B": "2024-11-16 Wednesday 09:00",
+                    "B": "2024-11-16 Saturday 09:00",
                     "C": "2024-10-16 Wednesday 09:00",
-                    "D": "2024-10-16 Thursday 09:00"
+                    "D": "2024-10-17 Thursday 09:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 08:11' Tuesday"
@@ -1016818,7 +1016818,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Renewable Synergy?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         44,
@@ -1016826,7 +1016826,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "three days",
                     "D": "one month"
@@ -1017662,7 +1017662,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Sales Growth Hub last?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         105,
@@ -1017670,10 +1017670,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "two of week",
-                    "C": "two weeks",
-                    "D": "ten of week"
+                    "A": "three weeks",
+                    "B": "two weeks",
+                    "C": "four weeks",
+                    "D": "ten weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-07 09:12' Monday"
@@ -1018506,7 +1018506,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Tech Sparks last?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         57,
@@ -1018514,7 +1018514,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
+                    "A": "seven days",
                     "B": "six days",
                     "C": "three weeks",
                     "D": "five days"
@@ -1020194,7 +1020194,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of Sports Flicks?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         42,
@@ -1020204,7 +1020204,7 @@
                 "choices": {
                     "A": "thirty hours",
                     "B": "one week",
-                    "C": "two day",
+                    "C": "two days",
                     "D": "twenty-four hours"
                 },
                 "ground_truth": "C",
@@ -1022726,7 +1022726,7 @@
             "QA": {
                 "qid": 0,
                 "question": "How long does Nature Unite last?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         17,
@@ -1022735,7 +1022735,7 @@
                 ],
                 "choices": {
                     "A": "six days",
-                    "B": "seven day",
+                    "B": "seven days",
                     "C": "ten days",
                     "D": "seven weeks"
                 },

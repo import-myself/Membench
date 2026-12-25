@@ -5661,7 +5661,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has an earlier birthday, Lucas Bennett or Ethan Miller?",
-                "answer": "Lucas Bennett",
+                "answer": "Ethan Miller",
                 "target_step_id": [
                     [
                         97,
@@ -5673,10 +5673,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Ethan Miller",
+                    "A": "Lucas Bennett",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Lucas Bennett"
+                    "D": "Ethan Miller"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:59' Tuesday"
@@ -76161,7 +76161,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday earlier in the year, Evan Cole or Nolan Hayes?",
-                "answer": "Evan Cole",
+                "answer": "Nolan Hayes",
                 "target_step_id": [
                     [
                         2,
@@ -76173,8 +76173,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Evan Cole",
-                    "B": "Nolan Hayes",
+                    "A": "Nolan Hayes",
+                    "B": "Evan Cole",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -157639,7 +157639,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Whose birthday is later in the year, Hannah Sinclair or Mia Caldwell?",
-                "answer": "Mia Caldwell",
+                "answer": "Hannah Sinclair",
                 "target_step_id": [
                     [
                         132,
@@ -157651,8 +157651,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Mia Caldwell",
-                    "B": "Hannah Sinclair",
+                    "A": "Hannah Sinclair",
+                    "B": "Mia Caldwell",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -200559,7 +200559,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Whose birthday comes first in the year, Landon Pierce or Carter Sinclair?",
-                "answer": "Landon Pierce",
+                "answer": "Carter Sinclair",
                 "target_step_id": [
                     [
                         20,
@@ -200571,10 +200571,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Carter Sinclair",
+                    "A": "Landon Pierce",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Landon Pierce"
+                    "D": "Carter Sinclair"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 08:42' Tuesday"
@@ -204183,7 +204183,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday later in the year, Gideon Carter or Maya Thompson?",
-                "answer": "Maya Thompson",
+                "answer": "Gideon Carter",
                 "target_step_id": [
                     [
                         60,
@@ -204195,8 +204195,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Gideon Carter",
-                    "B": "Maya Thompson",
+                    "A": "Maya Thompson",
+                    "B": "Gideon Carter",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -226088,7 +226088,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Who has a different level of education, Gavin Sinclair or Brock Anderson?",
+                "question": "Who has the same level of education, Gavin Sinclair or Brock Anderson?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -235451,7 +235451,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday earlier in the year, Mira Lawson or Colton Hayes?",
-                "answer": "Mira Lawson",
+                "answer": "Colton Hayes",
                 "target_step_id": [
                     [
                         134,
@@ -235463,8 +235463,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Colton Hayes",
-                    "B": "Mira Lawson",
+                    "A": "Mira Lawson",
+                    "B": "Colton Hayes",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -245045,7 +245045,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday that comes earlier in the year, Liam Johnson or Chloe Ramirez?",
-                "answer": "Liam Johnson",
+                "answer": "Chloe Ramirez",
                 "target_step_id": [
                     [
                         83,
@@ -245057,10 +245057,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Chloe Ramirez",
+                    "A": "Liam Johnson",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Liam Johnson"
+                    "D": "Chloe Ramirez"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:05' Tuesday"
@@ -286897,7 +286897,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has an earlier birthday, Liam Foster or Caleb Archer?",
-                "answer": "Liam Foster",
+                "answer": "Caleb Archer",
                 "target_step_id": [
                     [
                         14,
@@ -286909,9 +286909,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Caleb Archer",
+                    "A": "Liam Foster",
                     "B": "Both the same",
-                    "C": "Liam Foster",
+                    "C": "Caleb Archer",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -303809,7 +303809,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday earlier in the year, Nathaniel Graves or Tessa Everhart?",
-                "answer": "Nathaniel Graves",
+                "answer": "Tessa Everhart",
                 "target_step_id": [
                     [
                         54,
@@ -303821,10 +303821,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Tessa Everhart",
+                    "A": "Nathaniel Graves",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Nathaniel Graves"
+                    "D": "Tessa Everhart"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:22' Tuesday"
@@ -328784,7 +328784,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which birthday comes first in the year, Liam Carter's or Sophie Parks's?",
-                "answer": "Liam Carter",
+                "answer": "Sophie Parks",
                 "target_step_id": [
                     [
                         55,
@@ -328796,8 +328796,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Liam Carter",
-                    "B": "Sophie Parks",
+                    "A": "Sophie Parks",
+                    "B": "Liam Carter",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -342044,7 +342044,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday that comes earlier in the year, Landon Reed or Mason Taylor?",
-                "answer": "Landon Reed",
+                "answer": "Mason Taylor",
                 "target_step_id": [
                     [
                         102,
@@ -342056,10 +342056,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Mason Taylor",
+                    "A": "Landon Reed",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Landon Reed"
+                    "D": "Mason Taylor"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 10:03' Tuesday"
@@ -384739,7 +384739,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday earlier in the year, Sienna Morgan or Grayson Taylor?",
-                "answer": "Sienna Morgan",
+                "answer": "Grayson Taylor",
                 "target_step_id": [
                     [
                         58,
@@ -384751,8 +384751,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Grayson Taylor",
-                    "B": "Sienna Morgan",
+                    "A": "Sienna Morgan",
+                    "B": "Grayson Taylor",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -418416,7 +418416,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday that comes earlier in the year, Isabella Tate or Lila Carter?",
-                "answer": "Isabella Tate",
+                "answer": "Lila Carter",
                 "target_step_id": [
                     [
                         52,
@@ -418428,10 +418428,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Lila Carter",
+                    "A": "Isabella Tate",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Isabella Tate"
+                    "D": "Lila Carter"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:20' Tuesday"
@@ -498229,7 +498229,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has an earlier birthday, Clara Mitchell or Jasper Sinclair?",
-                "answer": "Clara Mitchell",
+                "answer": "Jasper Sinclair",
                 "target_step_id": [
                     [
                         93,
@@ -498241,9 +498241,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Jasper Sinclair",
+                    "A": "Clara Mitchell",
                     "B": "Both the same",
-                    "C": "Clara Mitchell",
+                    "C": "Jasper Sinclair",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -515050,7 +515050,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who celebrates their birthday earlier in the year, Lila Dawson or Finn Callahan?",
-                "answer": "Lila Dawson",
+                "answer": "Finn Callahan",
                 "target_step_id": [
                     [
                         54,
@@ -515062,10 +515062,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Finn Callahan",
+                    "A": "Lila Dawson",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Lila Dawson"
+                    "D": "Finn Callahan"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 09:22' Tuesday"
@@ -516258,7 +516258,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday that comes first in the year, Clara Bennett or Savannah Blake?",
-                "answer": "Clara Bennett",
+                "answer": "Savannah Blake",
                 "target_step_id": [
                     [
                         124,
@@ -516270,9 +516270,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Savannah Blake",
+                    "A": "Clara Bennett",
                     "B": "Both the same",
-                    "C": "Clara Bennett",
+                    "C": "Savannah Blake",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -567817,7 +567817,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Who has a birthday that occurs later in the year, Liam Ramirez or Isla Thompson?",
-                "answer": "Isla Thompson",
+                "answer": "Liam Ramirez",
                 "target_step_id": [
                     [
                         44,
@@ -567829,8 +567829,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Isla Thompson",
-                    "B": "Liam Ramirez",
+                    "A": "Liam Ramirez",
+                    "B": "Isla Thompson",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -595749,8 +595749,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, ClimbFest with eight hundred people or ClimbFest with nine hundred people?",
-                "answer": "ClimbFest with nine hundred people",
+                "question": "Which event has a larger scale, ClimbFest with eight hundred people or Climb Fest with nine hundred people?",
+                "answer": "Climb Fest with nine hundred people",
                 "target_step_id": [
                     [
                         76,
@@ -595764,8 +595764,8 @@
                 "choices": {
                     "A": "Both the same",
                     "B": "Both incorrect",
-                    "C": "Obtuse angle",
-                    "D": "ClimbFest with nine hundred people"
+                    "C": "ClimbFest with eight hundred people",
+                    "D": "Climb Fest with nine hundred people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 16:27' Wednesday"
@@ -597441,7 +597441,7 @@
                     "A": "Both the same",
                     "B": "LogiBoost",
                     "C": "Both incorrect",
-                    "D": "Obtuse angle"
+                    "D": "Climb & Wave"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 17:53' Friday"
@@ -598277,7 +598277,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Finovation Summit or the Bird & Wine Fest?",
+                "question": "Which event has a larger scale, Finovation Summit or Bird & Wine Fest?",
                 "answer": "Finovation Summit",
                 "target_step_id": [
                     [
@@ -599110,7 +599110,10 @@
                         "user_message": "I've got to say, Deliver Fest lasts for a whole six days!",
                         "assistant_message": "That sounds like an exciting event! A six-day festival offers plenty of opportunities to enjoy everything it has to offer.",
                         "time": "'2024-10-04 08:55' Friday",
-                        "place": "Washington, DC"
+                        "place": "Washington, DC",
+                        "rel": "Deliver Fest",
+                        "attr": "duration",
+                        "value": "six day"
                     }
                 ]
             ],
@@ -599124,7 +599127,7 @@
                         4
                     ],
                     [
-                        111,
+                        110,
                         4
                     ]
                 ],
@@ -600793,7 +600796,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Music Fest or Harmony Fest?",
-                "answer": "Music Fest",
+                "answer": "Harmony Fest",
                 "target_step_id": [
                     [
                         89,
@@ -600805,9 +600808,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Harmony Fest",
+                    "A": "Music Fest",
                     "B": "Both the same",
-                    "C": "Music Fest",
+                    "C": "Harmony Fest",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -605814,7 +605817,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, Team Synergy's event or Teach Innovate's event?",
+                "question": "Which event has a larger scale, Team Synergy or Teach Innovate?",
                 "answer": "Teach Innovate",
                 "target_step_id": [
                     [
@@ -607170,7 +607173,7 @@
                     },
                     {
                         "sid": 67,
-                        "user_message": "StarJam Camp lasts for a whole week, and I can't wait to dive into all the fun activities lined up!",
+                        "user_message": "StarJam Camp lasts for seven weeks, and I can't wait to dive into all the fun activities lined up!",
                         "assistant_message": "That sounds like an exciting week ahead! It’s great that you’re looking forward to all the fun activities planned for StarJam Camp. Enjoy every moment!",
                         "time": "'2024-10-03 08:54' Thursday",
                         "place": "San Francisco, CA",
@@ -609853,8 +609856,8 @@
                     },
                     {
                         "sid": 91,
-                        "user_message": "I'm excited that Birdwatch Fest lasts for a full week!",
-                        "assistant_message": "That sounds like a fantastic way to enjoy the festivities! A whole week of activities will surely offer plenty of opportunities for fun and exploration.",
+                        "user_message": "I'm excited that Birdwatch Fest lasts for seven weeks!",
+                        "assistant_message": "That sounds like a fantastic way to enjoy the festivities! Seven weeks of activities will surely offer plenty of opportunities for fun and exploration.",
                         "time": "'2024-10-03 09:45' Thursday",
                         "place": "Houston, TX",
                         "rel": "Birdwatch Fest",
@@ -616198,7 +616201,10 @@
                         "user_message": "I heard that Culture Fest is set to welcome six thousand people.",
                         "assistant_message": "That sounds exciting! Hosting six thousand people is quite an achievement for Culture Fest. It should be a fantastic event!",
                         "time": "'2024-10-02 08:14' Wednesday",
-                        "place": "New York, NY"
+                        "place": "New York, NY",
+                        "rel": "Culture Fest",
+                        "attr": "scale",
+                        "value": "six thousand people"
                     }
                 ],
                 [
@@ -616698,7 +616704,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -622030,8 +622036,8 @@
                     },
                     {
                         "sid": 39,
-                        "user_message": "AquaArtistry lasts for a whole week, and I'm really looking forward to it!",
-                        "assistant_message": "I'm excited for you! A week of AquaArtistry sounds like a fantastic experience. Enjoy every moment!",
+                        "user_message": "AquaArtistry lasts for seven weeks, and I'm really looking forward to it!",
+                        "assistant_message": "I'm excited for you! Seven weeks of AquaArtistry sound like a fantastic experience. Enjoy every moment!",
                         "time": "'2024-10-01 17:00' Tuesday",
                         "place": "Las Vegas, NV",
                         "rel": "AquaArtistry",
@@ -622557,7 +622563,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Nature Unite or AquaArtistry?",
-                "answer": "Both the same",
+                "answer": "AquaArtistry",
                 "target_step_id": [
                     [
                         28,
@@ -622570,9 +622576,9 @@
                 ],
                 "choices": {
                     "A": "Nature Unite",
-                    "B": "AquaArtistry",
-                    "C": "Both the same",
-                    "D": "Unable to determine"
+                    "B": "Both the same",
+                    "C": "AquaArtistry",
+                    "D": "Both incorrect"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 17:05' Tuesday"
@@ -623394,7 +623400,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Agtech Summit or GameTrail?",
+                "question": "Which event has a larger scale, Agtech Summit or GameTrail?",
                 "answer": "Agtech Summit",
                 "target_step_id": [
                     [
@@ -625067,7 +625073,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Nature Walks or Courier Assess?",
+                "question": "Which event lasts longer, Nature Walks or Courier Assess?",
                 "answer": "Nature Walks",
                 "target_step_id": [
                     [
@@ -633444,7 +633450,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event spans a longer duration, Retail Insights or Retail Connect?",
+                "question": "Which event lasts longer, Retail Insights or Retail Connect?",
                 "answer": "Retail Insights",
                 "target_step_id": [
                     [
@@ -635117,7 +635123,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the DriveTech Expo or the Courier Budget Summit?",
+                "question": "Which event has a larger scale, DriveTech Expo or Courier Budget Summit?",
                 "answer": "Courier Budget Summit",
                 "target_step_id": [
                     [
@@ -636298,7 +636304,10 @@
                         "user_message": "I'm really excited about CineTravel Fest; it can accommodate up to five hundred people!",
                         "assistant_message": "That's great to hear! It sounds like a fantastic event with plenty of space for participants. Enjoy the festivities!",
                         "time": "'2024-10-01 18:47' Tuesday",
-                        "place": "Houston, TX"
+                        "place": "Houston, TX",
+                        "rel": "CineTravel Fest",
+                        "attr": "scale",
+                        "value": "five hundred people"
                     }
                 ],
                 [
@@ -636798,7 +636807,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -638288,7 +638297,10 @@
                         "user_message": "I'm working with a logistics budget designed to support a scale of seven hundred people.",
                         "assistant_message": "That sounds like a significant project. If you need assistance with budget allocation or any specific areas within the logistics plan, feel free to reach out.",
                         "time": "'2024-10-03 15:28' Thursday",
-                        "place": "Portland, OR"
+                        "place": "Portland, OR",
+                        "rel": "Logistics Budg",
+                        "attr": "scale",
+                        "value": "seven hundred people"
                     }
                 ],
                 [
@@ -638464,7 +638476,7 @@
                         3
                     ],
                     [
-                        88,
+                        87,
                         3
                     ]
                 ],
@@ -641983,7 +641995,10 @@
                         "user_message": "I'm impressed that ClimbFest draws a crowd of eight thousand people.",
                         "assistant_message": "That’s quite an impressive turnout! It really shows the popularity and appeal of the event.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Las Vegas, NV"
+                        "place": "Las Vegas, NV",
+                        "rel": "ClimbFest",
+                        "attr": "scale",
+                        "value": "eight thousand people"
                     }
                 ],
                 [
@@ -642628,20 +642643,20 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event has a larger scale, ClimbFest with seven hundred people or ClimbFest with eight thousand people?",
-                "answer": "ClimbFest",
+                "answer": "ClimbFest with eight thousand people",
                 "target_step_id": [
                     [
                         5,
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
                 "choices": {
-                    "A": "ClimbFest",
-                    "B": "ClimbFest",
+                    "A": "ClimbFest with eight thousand people",
+                    "B": "ClimbFest with seven hundred people",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -644303,7 +644318,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, MindMeld or Beach Bash!?",
+                "question": "Which event lasts longer, MindMelds or Beach Bash!?",
                 "answer": "MindMelds",
                 "target_step_id": [
                     [
@@ -648123,7 +648138,7 @@
                     },
                     {
                         "sid": 61,
-                        "user_message": "I'm excited for Harmony Fest, which lasts a full seven days of the week!",
+                        "user_message": "I'm excited for Harmony Fest, which lasts seven weeks!",
                         "assistant_message": "It sounds like a fantastic event! Enjoy all the activities and experiences that Harmony Fest has to offer.",
                         "time": "'2024-10-02 08:24' Wednesday",
                         "place": "Boston, MA",
@@ -648961,8 +648976,8 @@
                     },
                     {
                         "sid": 62,
-                        "user_message": "I'm really excited that ArtBeat Fest lasts for a whole week; it's going to be an incredible time filled with creativity and fun!",
-                        "assistant_message": "It's great to hear your enthusiasm for ArtBeat Fest! A whole week of creativity and fun sounds like an amazing experience. Enjoy every moment!",
+                        "user_message": "I'm really excited that ArtBeat Fest lasts for seven weeks; it's going to be an incredible time filled with creativity and fun!",
+                        "assistant_message": "It's great to hear your enthusiasm for ArtBeat Fest! Seven weeks of creativity and fun sound like an amazing experience. Enjoy every moment!",
                         "time": "'2024-10-03 07:59' Thursday",
                         "place": "San Francisco, CA",
                         "rel": "ArtBeat Fest",
@@ -649315,7 +649330,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the MedTech Expo or the ArtBeat Fest?",
+                "question": "Which event lasts longer, MedTech Expo or ArtBeat Fest?",
                 "answer": "MedTech Expo",
                 "target_step_id": [
                     [
@@ -651826,7 +651841,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Sales Summit or InnovaSales?",
+                "question": "Which event lasts longer, Sales Summit or InnovaSales?",
                 "answer": "InnovaSales",
                 "target_step_id": [
                     [
@@ -654338,7 +654353,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Vintage Taste or LogiCon 2024?",
-                "answer": "Vintage Taste",
+                "answer": "LogiCon 2024",
                 "target_step_id": [
                     [
                         48,
@@ -654350,9 +654365,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "LogiCon 2024",
+                    "A": "Vintage Taste",
                     "B": "Both the same",
-                    "C": "Vintage Taste",
+                    "C": "LogiCon 2024",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -661867,8 +661882,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, ClimbFest with eight hundred participants or ClimbFest with six hundred participants?",
-                "answer": "ClimbFest",
+                "question": "Which event has a larger scale, ClimbFest with eight hundred people or ClimbFest with six hundred people?",
+                "answer": "ClimbFest with eight hundred people",
                 "target_step_id": [
                     [
                         95,
@@ -661880,10 +661895,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ClimbFest",
+                    "A": "ClimbFest with six hundred people",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "ClimbFest"
+                    "D": "ClimbFest with eight hundred people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 08:23' Friday"
@@ -663372,7 +663387,10 @@
                         "user_message": "I think it's pretty cool that Nature Flicks has a scale of five hundred people.",
                         "assistant_message": "It's great to hear that you appreciate Nature Flicks' community size! A scale of five hundred people certainly adds a unique dimension to their offerings.",
                         "time": "'2024-10-03 08:33' Thursday",
-                        "place": "Seattle, WA"
+                        "place": "Seattle, WA",
+                        "rel": "Nature Flicks",
+                        "attr": "scale",
+                        "value": "five hundred people"
                     }
                 ],
                 [
@@ -663540,23 +663558,23 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Nature Flicks event with seven hundred people or the Nature Flicks event with five hundred people?",
-                "answer": "Nature Flicks",
+                "question": "Which event has a larger scale, Nature Flicks with seven hundred people or Nature Flicks with five hundred people?",
+                "answer": "Nature Flicks with seven hundred people",
                 "target_step_id": [
                     [
                         76,
                         3
                     ],
                     [
-                        88,
+                        87,
                         3
                     ]
                 ],
                 "choices": {
-                    "A": "Nature Flicks",
+                    "A": "Nature Flicks with five hundred people",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Nature Flicks"
+                    "D": "Nature Flicks with seven hundred people"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 08:34' Thursday"
@@ -666052,7 +666070,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Collab Hub or Community Connect?",
-                "answer": "Both the same",
+                "answer": "Collab Hub",
                 "target_step_id": [
                     [
                         28,
@@ -666064,10 +666082,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Collab Hub",
+                    "A": "Both the same",
                     "B": "Community Connect",
-                    "C": "Unable to determine",
-                    "D": "Both the same"
+                    "C": "Both incorrect",
+                    "D": "Collab Hub"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 14:32' Tuesday"
@@ -666889,7 +666907,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, BankSkills Lab or BankSell Con?",
+                "question": "Which event lasts longer, BankSkills Lab or BankSell Con?",
                 "answer": "BankSkills Lab",
                 "target_step_id": [
                     [
@@ -669911,8 +669929,8 @@
                 [
                     {
                         "sid": 66,
-                        "user_message": "I'm going to attend Edu Review‍.",
-                        "assistant_message": "That sounds exciting! Edu Review‍ will focus on educational strategies and outcomes.",
+                        "user_message": "I'm going to attend Edu Review.",
+                        "assistant_message": "That sounds exciting! Edu Review will focus on educational strategies and outcomes.",
                         "time": "'2024-10-03 07:09' Thursday",
                         "place": "Seattle, WA"
                     },
@@ -669922,7 +669940,7 @@
                         "assistant_message": "It's definitely intriguing how a sample of that size can provide insights into educational experiences. A diverse group can capture a wide range of perspectives.",
                         "time": "'2024-10-03 07:10' Thursday",
                         "place": "Seattle, WA",
-                        "rel": "Edu Review‍",
+                        "rel": "Edu Review",
                         "attr": "scale",
                         "value": "two hundred people"
                     },
@@ -670248,7 +670266,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Edu Review‍",
+                    "A": "Edu Review",
                     "B": "Beach Blast",
                     "C": "Both the same",
                     "D": "Both incorrect"
@@ -672251,7 +672269,10 @@
                         "user_message": "I'm excited for TeamSync 2024, which lasts for three weeks!",
                         "assistant_message": "That sounds fantastic! Three weeks of TeamSync will surely bring a lot of great opportunities and collaborations. Enjoy every moment!",
                         "time": "'2024-10-01 21:47' Tuesday",
-                        "place": "San Francisco, CA"
+                        "place": "San Francisco, CA",
+                        "rel": "TeamSync 2024",
+                        "attr": "duration",
+                        "value": "three of week"
                     }
                 ],
                 [
@@ -672741,21 +672762,21 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Nature Trek or TeamSync 2024?",
-                "answer": "Nature Trek",
+                "answer": "TeamSync 2024",
                 "target_step_id": [
                     [
                         26,
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
                 "choices": {
-                    "A": "TeamSync 2024",
+                    "A": "Nature Trek",
                     "B": "Both the same",
-                    "C": "Nature Trek",
+                    "C": "TeamSync 2024",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -676425,7 +676446,10 @@
                         "user_message": "I find that TasteLit is made up of five hundred people, which really adds to its diverse and vibrant community.",
                         "assistant_message": "It's great to hear that TasteLit has such a large and diverse community; a variety of perspectives can really enhance the overall experience for everyone involved.",
                         "time": "'2024-10-02 08:08' Wednesday",
-                        "place": "Denver, CO"
+                        "place": "Denver, CO",
+                        "rel": "TasteLit",
+                        "attr": "scale",
+                        "value": "five hundred people"
                     }
                 ],
                 [
@@ -676918,7 +676942,7 @@
                         1
                     ],
                     [
-                        43,
+                        42,
                         1
                     ]
                 ],
@@ -677745,7 +677769,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the SafeTech Fair or Law Connect?",
+                "question": "Which event has a larger scale, SafeTech Fair or Law Connect?",
                 "answer": "SafeTech Fair",
                 "target_step_id": [
                     [
@@ -678410,9 +678434,12 @@
                     {
                         "sid": 87,
                         "user_message": "I'm excited that the Art & Film Fest lasts for eight whole days!",
-                        "assistant_message": "That sounds like a fantastic way to immerse yourself in creativity and entertainment for an entire week! Enjoy every moment of it.",
+                        "assistant_message": "That sounds like a fantastic way to immerse yourself in creativity and entertainment for eight days! Enjoy every moment of it.",
                         "time": "'2024-10-02 16:54' Wednesday",
-                        "place": "New York, NY"
+                        "place": "New York, NY",
+                        "rel": "Art & Film Fest",
+                        "attr": "duration",
+                        "value": "eight day"
                     }
                 ],
                 [
@@ -678580,7 +678607,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Budget Connect or the Art & Film Fest?",
+                "question": "Which event lasts longer, Budget Connect or Art & Film Fest?",
                 "answer": "Art & Film Fest",
                 "target_step_id": [
                     [
@@ -678588,7 +678615,7 @@
                         3
                     ],
                     [
-                        88,
+                        87,
                         3
                     ]
                 ],
@@ -681922,7 +681949,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Book Haven or WellReadFit?",
+                "question": "Which event lasts longer, Book Haven or WellReadFit?",
                 "answer": "WellReadFit",
                 "target_step_id": [
                     [
@@ -683596,7 +683623,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Culinary Crew or Knit Festiv?",
-                "answer": "Knit Festiv",
+                "answer": "Culinary Crew",
                 "target_step_id": [
                     [
                         45,
@@ -683608,8 +683635,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Knit Festiv",
-                    "B": "Culinary Crew",
+                    "A": "Culinary Crew",
+                    "B": "Knit Festiv",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -684437,7 +684464,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, InnoTrends or Research Recap?",
+                "question": "Which event lasts longer, InnoTrends or Research Recap?",
                 "answer": "Research Recap",
                 "target_step_id": [
                     [
@@ -685808,7 +685835,7 @@
                     {
                         "sid": 68,
                         "user_message": "I'm excited that Lit Fest 2024 is going to last for four whole weeks!",
-                        "assistant_message": "That sounds fantastic! A month-long celebration of literature will definitely bring a lot of energy and creativity. Enjoy all the events and activities!",
+                        "assistant_message": "That sounds fantastic! A four-week celebration of literature will definitely bring a lot of energy and creativity. Enjoy all the events and activities!",
                         "time": "'2024-10-03 07:25' Thursday",
                         "place": "Portland, OR",
                         "rel": "Lit Fest 2024",
@@ -686117,7 +686144,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, Lit Fest 2024 or the Growth Summit?",
+                "question": "Which event lasts longer, Lit Fest 2024 or Growth Summit?",
                 "answer": "Lit Fest 2024",
                 "target_step_id": [
                     [
@@ -686952,7 +686979,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, MechInnov8 or Kickoff 2024?",
+                "question": "Which event lasts longer, MechInnov8 or Kickoff 2024?",
                 "answer": "MechInnov8",
                 "target_step_id": [
                     [
@@ -688633,7 +688660,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, MusicFest or Camp Jamfest?",
-                "answer": "Both the same",
+                "answer": "Camp Jamfest",
                 "target_step_id": [
                     [
                         51,
@@ -688646,9 +688673,9 @@
                 ],
                 "choices": {
                     "A": "MusicFest",
-                    "B": "Camp Jamfest",
-                    "C": "Both the same",
-                    "D": "Unable to determine"
+                    "B": "Both the same",
+                    "C": "Camp Jamfest",
+                    "D": "Both incorrect"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 07:58' Wednesday"
@@ -689483,7 +689510,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "BirdFest   ",
+                    "A": "BirdFest",
                     "B": "Insight Boost",
                     "C": "Both the same",
                     "D": "Unable to determine"
@@ -692159,7 +692186,10 @@
                         "user_message": "I'm really excited about SplashFest, which is expecting around four thousand people to show up!",
                         "assistant_message": "That sounds fantastic! It must be exciting to see such a large crowd coming together for SplashFest.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Atlanta, GA"
+                        "place": "Atlanta, GA",
+                        "rel": "SplashFest",
+                        "attr": "scale",
+                        "value": "four thousand people"
                     }
                 ],
                 [
@@ -692818,7 +692848,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -702845,7 +702875,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Reel Fest or Fishing Tales?",
-                "answer": "Fishing Tales",
+                "answer": "Reel Fest",
                 "target_step_id": [
                     [
                         24,
@@ -702857,8 +702887,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Reel Fest",
-                    "B": "Fishing Tales",
+                    "A": "Fishing Tales",
+                    "B": "Reel Fest",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -704527,7 +704557,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Urban Care Conference or Climb & Dine?",
+                "question": "Which event has a larger scale, Urban Care Cnfrnce or Climb & Dine?",
                 "answer": "Urban Care Cnfrnce",
                 "target_step_id": [
                     [
@@ -705365,7 +705395,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the LogiNext Summit or the Logistics Lab?",
+                "question": "Which event lasts longer, LogiNext Summit or Logistics Lab?",
                 "answer": "Logistics Lab",
                 "target_step_id": [
                     [
@@ -707877,7 +707907,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Surf & Share or Surf Fest?",
-                "answer": "Surf & Share",
+                "answer": "Surf Fest",
                 "target_step_id": [
                     [
                         53,
@@ -707889,8 +707919,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Surf Fest",
-                    "B": "Surf & Share",
+                    "A": "Surf & Share",
+                    "B": "Surf Fest",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -708057,7 +708087,10 @@
                         "user_message": "I find that the Impact Review lasts for four weeks.",
                         "assistant_message": "Thank you for sharing that information about the Impact Review duration. It's helpful to know how long the process takes.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Denver, CO"
+                        "place": "Denver, CO",
+                        "rel": "Impact Review",
+                        "attr": "duration",
+                        "value": "four of week"
                     }
                 ],
                 [
@@ -708712,20 +708745,20 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Coastal Bites or Impact Review?",
-                "answer": "Coastal Bites",
+                "answer": "Impact Review",
                 "target_step_id": [
                     [
                         8,
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
                 "choices": {
-                    "A": "Impact Review",
-                    "B": "Coastal Bites",
+                    "A": "Coastal Bites",
+                    "B": "Impact Review",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -712241,7 +712274,10 @@
                         "user_message": "Artful Reads lasts for eight days, and I’m looking forward to enjoying every moment of it!",
                         "assistant_message": "That sounds wonderful! Enjoy every moment of Artful Reads.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Seattle, WA"
+                        "place": "Seattle, WA",
+                        "rel": "Artful Reads",
+                        "attr": "duration",
+                        "value": "eight day"
                     }
                 ],
                 [
@@ -712900,7 +712936,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -713583,7 +713619,7 @@
                     },
                     {
                         "sid": 91,
-                        "user_message": "I'm really excited that Culinary Jam lasts for a whole week!",
+                        "user_message": "I'm really excited that Culinary Jam lasts for seven weeks!",
                         "assistant_message": "That sounds like a fantastic way to enjoy a variety of culinary experiences! It will be a great opportunity to explore different cuisines and techniques throughout the week.",
                         "time": "'2024-10-03 15:37' Thursday",
                         "place": "San Francisco, CA",
@@ -714563,7 +714599,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, FitMind Flow or SoulFest?",
-                "answer": "FitMind Flow",
+                "answer": "SoulFest",
                 "target_step_id": [
                     [
                         95,
@@ -714575,8 +714611,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "SoulFest",
-                    "B": "FitMind Flow",
+                    "A": "FitMind Flow",
+                    "B": "SoulFest",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -714902,10 +714938,13 @@
                     },
                     {
                         "sid": 43,
-                        "user_message": "I'm excited about Crafted Fair; it lasts for a whole week!",
-                        "assistant_message": "That sounds fantastic! A whole week of Crafted Fair will surely be an amazing experience filled with plenty of activities and creativity. Enjoy every moment!",
+                        "user_message": "I'm excited about Crafted Fair; it lasts for seven weeks!",
+                        "assistant_message": "That sounds fantastic! Seven weeks of Crafted Fair will surely be an amazing experience filled with plenty of activities and creativity. Enjoy every moment!",
                         "time": "'2024-10-01 16:29' Tuesday",
-                        "place": "Austin, TX"
+                        "place": "Austin, TX",
+                        "rel": "Crafted Fair",
+                        "attr": "duration",
+                        "value": "seven of week"
                     }
                 ],
                 [
@@ -715405,7 +715444,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -716235,7 +716274,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Golf Lit Fest or the Golf Travel Fest?",
+                "question": "Which event has a larger scale, Golf Lit Fest or Golf Travel Fest?",
                 "answer": "Golf Travel Fest",
                 "target_step_id": [
                     [
@@ -722076,7 +722115,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, PsyInsights or Psych Trendz?",
+                "question": "Which event lasts longer, PsyInsights or Psych Trendz?",
                 "answer": "PsyInsights",
                 "target_step_id": [
                     [
@@ -723752,8 +723791,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the AgriTech Hub or the AgriTech Meet?",
-                "answer": "AgriTech Hub",
+                "question": "Which event lasts longer, AgriTech Hub or AgriTech Meet?",
+                "answer": "AgriTech Meet",
                 "target_step_id": [
                     [
                         69,
@@ -723765,8 +723804,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "AgriTech Hub",
-                    "B": "AgriTech Meet",
+                    "A": "AgriTech Meet",
+                    "B": "AgriTech Hub",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -727094,7 +727133,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, Climb Fest or ClimbFest?",
+                "question": "Which event lasts longer, the first Climb Fest with one week or the second ClimbFest with seven days?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -727107,8 +727146,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Climb Fest",
-                    "B": "ClimbFest",
+                    "A": "the first Climb Fest with one week",
+                    "B": "the second ClimbFest with seven days",
                     "C": "Unable to determine",
                     "D": "Both the same"
                 },
@@ -729606,7 +729645,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Care Connect or Global Frames?",
-                "answer": "Both the same",
+                "answer": "Global Frames",
                 "target_step_id": [
                     [
                         30,
@@ -729619,9 +729658,9 @@
                 ],
                 "choices": {
                     "A": "Care Connect",
-                    "B": "Global Frames",
-                    "C": "Both the same",
-                    "D": "Unable to determine"
+                    "B": "Both the same",
+                    "C": "Global Frames",
+                    "D": "Both incorrect"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 07:53' Wednesday"
@@ -734627,7 +734666,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the TechVate Summit or Aqua Feast?",
+                "question": "Which event has a larger scale, TechVate Summit or Aqua Feast?",
                 "answer": "TechVate Summit",
                 "target_step_id": [
                     [
@@ -735455,7 +735494,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, CareSync or the Health Budget Summit?",
+                "question": "Which event has a larger scale, CareSync or Health Budget Summit?",
                 "answer": "CareSync",
                 "target_step_id": [
                     [
@@ -736294,7 +736333,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, TeamQuest or GameArt Expo?",
-                "answer": "TeamQuest",
+                "answer": "GameArt Expo",
                 "target_step_id": [
                     [
                         89,
@@ -736306,9 +736345,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "GameArt Expo",
+                    "A": "TeamQuest",
                     "B": "Both the same",
-                    "C": "TeamQuest",
+                    "C": "GameArt Expo",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -738804,7 +738843,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the AgriTech Fair or CodeRun4Charity?",
+                "question": "Which event lasts longer, AgriTech Fair or CodeRun4Charity?",
                 "answer": "AgriTech Fair",
                 "target_step_id": [
                     [
@@ -742149,7 +742188,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, FieldSync Meeting or TasteFest?",
+                "question": "Which event lasts longer, FieldSync Meeting or TasteFest!?",
                 "answer": "FieldSync Meeting",
                 "target_step_id": [
                     [
@@ -742987,7 +743026,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer in duration, ArtLit Fest or Artful Journey?",
+                "question": "Which event lasts longer, ArtLit Fest or Artful Journey?",
                 "answer": "ArtLit Fest",
                 "target_step_id": [
                     [
@@ -743825,7 +743864,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Model Mania or FitArt Fusion?",
+                "question": "Which event lasts longer, Model Mania or FitArt Fusion?",
                 "answer": "FitArt Fusion",
                 "target_step_id": [
                     [
@@ -748847,7 +748886,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Finance Summit or FinConnect?",
+                "question": "Which event has a larger scale, Finance Summit or FinConnect?",
                 "answer": "FinConnect",
                 "target_step_id": [
                     [
@@ -749683,7 +749722,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, LangFest or FitCultura?",
-                "answer": "LangFest",
+                "answer": "FitCultura",
                 "target_step_id": [
                     [
                         97,
@@ -749695,9 +749734,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "FitCultura",
+                    "A": "LangFest",
                     "B": "Both the same",
-                    "C": "LangFest",
+                    "C": "FitCultura",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -753911,7 +753950,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, Team Boost or the TechFlix Festival?",
+                "question": "Which event lasts longer, Team Boost or TechFlix Festival?",
                 "answer": "TechFlix Festival",
                 "target_step_id": [
                     [
@@ -756606,7 +756645,10 @@
                         "user_message": "I hear that Taste & Snap has a scale of three hundred people.",
                         "assistant_message": "It's great to hear about the scale of Taste & Snap; a three hundred person network can really enhance collaboration and creativity.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Chicago, IL"
+                        "place": "Chicago, IL",
+                        "rel": "Taste & Snap",
+                        "attr": "scale",
+                        "value": "three hundred people"
                     }
                 ],
                 [
@@ -757268,7 +757310,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -757661,8 +757703,8 @@
                     },
                     {
                         "sid": 51,
-                        "user_message": "I'm excited that ElectroFest lasts for five whole days!",
-                        "assistant_message": "That's fantastic! Five days of excitement means there will be plenty to enjoy and experience.",
+                        "user_message": "I'm excited that ElectroFest lasts for five weeks!",
+                        "assistant_message": "That's fantastic! Five weeks of excitement mean there will be plenty to enjoy and experience.",
                         "time": "'2024-10-02 07:56' Wednesday",
                         "place": "New York, NY",
                         "rel": "ElectroFest",
@@ -757727,8 +757769,8 @@
                     },
                     {
                         "sid": 60,
-                        "user_message": "I'm excited that ElectriCon lasts for five whole days!",
-                        "assistant_message": "That's great to hear! A five-day event will definitely provide plenty of opportunities to explore and enjoy all that ElectriCon has to offer.",
+                        "user_message": "I'm excited that ElectriCon lasts for five weeks!",
+                        "assistant_message": "That's great to hear! A five-week event will definitely provide plenty of opportunities to explore and enjoy all that ElectriCon has to offer.",
                         "time": "'2024-10-02 08:05' Wednesday",
                         "place": "New York, NY",
                         "rel": "ElectriCon",
@@ -762283,7 +762325,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Bookish Nights or TasteLit Fest?",
-                "answer": "Bookish Nights",
+                "answer": "TasteLit Fest",
                 "target_step_id": [
                     [
                         68,
@@ -762295,10 +762337,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "TasteLit Fest",
+                    "A": "Bookish Nights",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Bookish Nights"
+                    "D": "TasteLit Fest"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 08:46' Thursday"
@@ -763955,7 +763997,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the BioSync Workshop or Golf Tales?",
+                "question": "Which event has a larger scale, BioSync Workshop or Golf Tales?",
                 "answer": "BioSync Workshop",
                 "target_step_id": [
                     [
@@ -768142,7 +768184,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Health Budget Summit or Hike & Read?",
+                "question": "Which event lasts longer, Health Budget Summit or Hike & Read?",
                 "answer": "Health Budget Summit",
                 "target_step_id": [
                     [
@@ -768978,7 +769020,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, RealEst24 or Market Pulse?",
-                "answer": "RealEst24",
+                "answer": "Market Pulse",
                 "target_step_id": [
                     [
                         48,
@@ -768990,10 +769032,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Market Pulse",
+                    "A": "RealEst24",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "RealEst24"
+                    "D": "Market Pulse"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 19:01' Wednesday"
@@ -769320,7 +769362,10 @@
                         "user_message": "I'm excited to share that TeamSync lasts for a whole six days!",
                         "assistant_message": "That sounds fantastic! A six-day TeamSync will surely provide plenty of time for collaboration and connection.",
                         "time": "'2024-10-01 18:20' Tuesday",
-                        "place": "Atlanta, GA"
+                        "place": "Atlanta, GA",
+                        "rel": "TeamSync",
+                        "attr": "duration",
+                        "value": "six day"
                     }
                 ],
                 [
@@ -769820,7 +769865,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -769993,7 +770038,10 @@
                         "user_message": "I heard that FinStratCon is on a pretty impressive scale with around two hundred people involved.",
                         "assistant_message": "Yes, FinStratCon does have a substantial scale, bringing together a diverse group of around two hundred participants. It sounds like a great opportunity for networking and collaboration.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Las Vegas, NV"
+                        "place": "Las Vegas, NV",
+                        "rel": "FinStratCon",
+                        "attr": "scale",
+                        "value": "two hundred people"
                     }
                 ],
                 [
@@ -770662,7 +770710,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -771762,8 +771810,8 @@
                     },
                     {
                         "sid": 33,
-                        "user_message": "I'm excited that TruckWise Expo lasts for a whole month!",
-                        "assistant_message": "That's fantastic! A whole month of TruckWise Expo sounds like a great opportunity to explore and learn. Enjoy every moment!",
+                        "user_message": "I'm excited that TruckWise Expo lasts for four weeks!",
+                        "assistant_message": "That's fantastic! Four weeks of TruckWise Expo sound like a great opportunity to explore and learn. Enjoy every moment!",
                         "time": "'2024-10-01 18:20' Tuesday",
                         "place": "Boston, MA",
                         "rel": "TruckWise Expo",
@@ -774835,7 +774883,10 @@
                         "user_message": "I'm excited that LitFest2024 will have around six thousand attendees!",
                         "assistant_message": "That sounds amazing! It's great to see such a strong turnout for LitFest2024.",
                         "time": "'2024-10-03 16:00' Thursday",
-                        "place": "Los Angeles, CA"
+                        "place": "Los Angeles, CA",
+                        "rel": "LitFest2024",
+                        "attr": "scale",
+                        "value": "six thousand people"
                     }
                 ]
             ],
@@ -774849,7 +774900,7 @@
                         4
                     ],
                     [
-                        110,
+                        109,
                         4
                     ]
                 ],
@@ -775860,7 +775911,10 @@
                         "user_message": "I'm doing a thing with FishFit Fun, and it's all about getting two hundred people involved!",
                         "assistant_message": "That sounds like a great initiative! Engaging two hundred people is an exciting challenge, and I'm here to help you make it a success.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Las Vegas, NV"
+                        "place": "Las Vegas, NV",
+                        "rel": "FishFit Fun",
+                        "attr": "scale",
+                        "value": "two hundred people"
                     }
                 ],
                 [
@@ -776515,7 +776569,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -778682,7 +778736,10 @@
                         "user_message": "I know Playhouse Live can hold up to seven hundred people.",
                         "assistant_message": "That's impressive! Playhouse Live sounds like a great venue for hosting events with such a large capacity.",
                         "time": "'2024-10-02 19:30' Wednesday",
-                        "place": "Las Vegas, NV"
+                        "place": "Las Vegas, NV",
+                        "rel": "Playhouse Live",
+                        "attr": "scale",
+                        "value": "seven hundred people"
                     }
                 ],
                 [
@@ -779020,7 +779077,7 @@
                         2
                     ],
                     [
-                        66,
+                        65,
                         2
                     ]
                 ],
@@ -779850,7 +779907,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, InnovateNow with seven hundred people or SciBudget23 with nine hundred people?",
+                "question": "Which event has a larger scale, InnovateNow or SciBudget23?",
                 "answer": "SciBudget23",
                 "target_step_id": [
                     [
@@ -781514,7 +781571,10 @@
                         "user_message": "I know that Neuro Insights has a scale of five hundred people, which is pretty impressive!",
                         "assistant_message": "That is indeed an impressive scale for Neuro Insights, reflecting a significant reach and potential for valuable insights.",
                         "time": "'2024-10-04 07:42' Friday",
-                        "place": "Houston, TX"
+                        "place": "Houston, TX",
+                        "rel": "Neuro Insights",
+                        "attr": "scale",
+                        "value": "five hundred people"
                     }
                 ]
             ],
@@ -781528,7 +781588,7 @@
                         4
                     ],
                     [
-                        110,
+                        109,
                         4
                     ]
                 ],
@@ -784866,7 +784926,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Spark Summit or Camp Tunes?",
+                "question": "Which event has a larger scale, Spark Summit or Camp Tunes?",
                 "answer": "Spark Summit",
                 "target_step_id": [
                     [
@@ -787365,7 +787425,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, TeamFusion or ArtConnects?",
-                "answer": "TeamFusion",
+                "answer": "ArtConnects",
                 "target_step_id": [
                     [
                         49,
@@ -787377,9 +787437,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ArtConnects",
+                    "A": "TeamFusion",
                     "B": "Both the same",
-                    "C": "TeamFusion",
+                    "C": "ArtConnects",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -790696,7 +790756,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, YearEnd Recap or MechInnov8?",
+                "question": "Which event lasts longer, YearEnd Recap or MechInnov8?",
                 "answer": "MechInnov8",
                 "target_step_id": [
                     [
@@ -795715,7 +795775,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, AeroSafe Con or GameLit Club?",
+                "question": "Which event lasts longer, AeroSafe Con or GameLit Club?",
                 "answer": "AeroSafe Con",
                 "target_step_id": [
                     [
@@ -797391,7 +797451,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Tech Innovate or Avian Fest?",
+                "question": "Which event lasts longer, Tech Innovate or Avian Fest?",
                 "answer": "Avian Fest",
                 "target_step_id": [
                     [
@@ -798230,7 +798290,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, SportFest or Sportify Fest?",
-                "answer": "Sportify Fest",
+                "answer": "SportFest",
                 "target_step_id": [
                     [
                         74,
@@ -798242,9 +798302,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "SportFest",
+                    "A": "Sportify Fest",
                     "B": "Both the same",
-                    "C": "Sportify Fest",
+                    "C": "SportFest",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -799898,7 +799958,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Real Estate Forum or ModelFest?",
+                "question": "Which event has a larger scale, Real Estate Forum or ModelFest?",
                 "answer": "ModelFest",
                 "target_step_id": [
                     [
@@ -800736,7 +800796,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, MedInnovate or Nature Runfest?",
+                "question": "Which event lasts longer, MedInnovate or Nature Runfest?",
                 "answer": "MedInnovate",
                 "target_step_id": [
                     [
@@ -801571,7 +801631,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, InnoVate! or TheaterFest?",
+                "question": "Which event lasts longer, InnoVate! or TheaterFest?",
                 "answer": "InnoVate!",
                 "target_step_id": [
                     [
@@ -802410,7 +802470,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Wellness Fest or CineWellness?",
-                "answer": "CineWellness",
+                "answer": "Wellness Fest",
                 "target_step_id": [
                     [
                         9,
@@ -802422,10 +802482,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Wellness Fest",
+                    "A": "CineWellness",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "CineWellness"
+                    "D": "Wellness Fest"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 08:22' Tuesday"
@@ -803245,7 +803305,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Birding Buds or Aero Milestone?",
-                "answer": "Birding Buds",
+                "answer": "Aero Milestone",
                 "target_step_id": [
                     [
                         23,
@@ -803257,8 +803317,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Birding Buds",
-                    "B": "Aero Milestone",
+                    "A": "Aero Milestone",
+                    "B": "Birding Buds",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -803476,8 +803536,8 @@
                     },
                     {
                         "sid": 28,
-                        "user_message": "I'm excited for Botanic Fest; it lasts a full week, and I can't wait to dive into all the amazing plants and festivities!",
-                        "assistant_message": "That sounds fantastic! A whole week of celebrating plants and festivities will surely be a memorable experience. Enjoy every moment!",
+                        "user_message": "I'm excited for Botanic Fest; it lasts seven weeks, and I can't wait to dive into all the amazing plants and festivities!",
+                        "assistant_message": "That sounds fantastic! Seven weeks of celebrating plants and festivities will surely be a memorable experience. Enjoy every moment!",
                         "time": "'2024-10-02 08:00' Wednesday",
                         "place": "Seattle, WA",
                         "rel": "Botanic Fest",
@@ -803587,7 +803647,10 @@
                         "user_message": "Flora Fest runs for five days, and it’s always such a vibrant celebration of nature and color!",
                         "assistant_message": "That sounds wonderful! The celebration of nature and color must create such a lively atmosphere. Enjoy the festivities!",
                         "time": "'2024-10-02 08:15' Wednesday",
-                        "place": "Seattle, WA"
+                        "place": "Seattle, WA",
+                        "rel": "Flora Fest",
+                        "attr": "duration",
+                        "value": "five day"
                     }
                 ],
                 [
@@ -804079,7 +804142,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Botanic Fest or Flora Fest?",
+                "question": "Which event lasts longer, Botanic Fest or Flora Fest?",
                 "answer": "Botanic Fest",
                 "target_step_id": [
                     [
@@ -804087,7 +804150,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -805756,7 +805819,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, TasteArt Fest or Sales Boost?",
-                "answer": "TasteArt Fest",
+                "answer": "Sales Boost",
                 "target_step_id": [
                     [
                         52,
@@ -805768,9 +805831,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Sales Boost",
+                    "A": "TasteArt Fest",
                     "B": "Both the same",
-                    "C": "TasteArt Fest",
+                    "C": "Sales Boost",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -806260,7 +806323,10 @@
                         "user_message": "I'm excited for Taste & Tune to last a whole nine days!",
                         "assistant_message": "That sounds like a fantastic time! A nine-day event will definitely offer plenty of opportunities to enjoy everything it has to offer.",
                         "time": "'2024-10-02 08:33' Wednesday",
-                        "place": "Washington, DC"
+                        "place": "Washington, DC",
+                        "rel": "Taste & Tune",
+                        "attr": "duration",
+                        "value": "nine day"
                     }
                 ],
                 [
@@ -806598,7 +806664,7 @@
                         2
                     ],
                     [
-                        66,
+                        65,
                         2
                     ]
                 ],
@@ -807425,7 +807491,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Run for Zen or Wellness Trip?",
+                "question": "Which event lasts longer, Run for Zen or Wellness Trip?",
                 "answer": "Wellness Trip",
                 "target_step_id": [
                     [
@@ -808263,7 +808329,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, Run for Food with a duration of eight days or Crop Innovate with a duration of eight weeks?",
+                "question": "Which event lasts longer, Run for Food or Crop Innovate?",
                 "answer": "Crop Innovate",
                 "target_step_id": [
                     [
@@ -810117,7 +810183,10 @@
                         "user_message": "I heard that Trial Mastery has a scale of six hundred people.",
                         "assistant_message": "Trial Mastery indeed has a scale that accommodates six hundred people, reinforcing its capacity for extensive engagement and collaboration.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Boston, MA"
+                        "place": "Boston, MA",
+                        "rel": "Trial Mastery",
+                        "attr": "scale",
+                        "value": "six hundred people"
                     }
                 ],
                 [
@@ -810776,7 +810845,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -811111,7 +811180,10 @@
                         "user_message": "Music Connect has a scale of two hundred people, which is quite impressive for building a vibrant community of musicians and music lovers.",
                         "assistant_message": "That's a great size for fostering interaction and collaboration among musicians and music enthusiasts. It sounds like a fantastic environment for sharing ideas and creativity.",
                         "time": "'2024-10-02 08:17' Wednesday",
-                        "place": "Atlanta, GA"
+                        "place": "Atlanta, GA",
+                        "rel": "Music Connect",
+                        "attr": "scale",
+                        "value": "two hundred people"
                     }
                 ],
                 [
@@ -811611,7 +811683,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -812622,7 +812694,10 @@
                         "user_message": "I'm really excited about Lit Multiverse; it lasts for three whole days!",
                         "assistant_message": "That sounds fantastic! Enjoy every moment of Lit Multiverse and all the experiences it has to offer.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Houston, TX"
+                        "place": "Houston, TX",
+                        "rel": "Lit Multiverse",
+                        "attr": "duration",
+                        "value": "three day"
                     }
                 ],
                 [
@@ -813276,7 +813351,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, SafeComm Review or Lit Multiverse?",
+                "question": "Which event lasts longer, SafeComm Review or Lit Multiverse?",
                 "answer": "Lit Multiverse",
                 "target_step_id": [
                     [
@@ -813284,7 +813359,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -817292,7 +817367,10 @@
                         "user_message": "I'm excited about Calligraphy Fest, which lasts for a whole week!",
                         "assistant_message": "That sounds wonderful! A whole week of Calligraphy Fest will surely be a great experience to enjoy and learn from.",
                         "time": "'2024-10-02 18:56' Wednesday",
-                        "place": "Washington, DC"
+                        "place": "Washington, DC",
+                        "rel": "Calligraphy Fest",
+                        "attr": "duration",
+                        "value": "one of week"
                     }
                 ],
                 [
@@ -817461,20 +817539,20 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Fit & Flow or Calligraphy Fest?",
-                "answer": "Calligraphy Fest",
+                "answer": "Fit & Flow",
                 "target_step_id": [
                     [
                         67,
                         3
                     ],
                     [
-                        88,
+                        87,
                         3
                     ]
                 ],
                 "choices": {
-                    "A": "Fit & Flow",
-                    "B": "Calligraphy Fest",
+                    "A": "Calligraphy Fest",
+                    "B": "Fit & Flow",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -819136,7 +819214,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Gamer's Feast or GameScreen?",
+                "question": "Which event lasts longer, Gamer's Feast or GameScreen?",
                 "answer": "Gamer's Feast",
                 "target_step_id": [
                     [
@@ -823326,7 +823404,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, HealthSpark or the Care Strategy Summit?",
+                "question": "Which event lasts longer, HealthSpark or Care Strategy Summit?",
                 "answer": "HealthSpark",
                 "target_step_id": [
                     [
@@ -828404,7 +828482,7 @@
                     },
                     {
                         "sid": 4,
-                        "user_message": "I'm excited that the Crop Smart Expo lasts for a whole week!",
+                        "user_message": "I'm excited that the Crop Smart Expo lasts for five weeks!",
                         "assistant_message": "That sounds like a fantastic opportunity to dive deep into all things related to agriculture! Enjoy exploring everything the expo has to offer.",
                         "time": "'2024-10-01 08:04' Tuesday",
                         "place": "Atlanta, GA",
@@ -829183,7 +829261,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, the Crop Smart Expo or Birds & Trails?",
+                "question": "Which event lasts longer, Crop Smart Expo or Birds & Trails?",
                 "answer": "Crop Smart Expo",
                 "target_step_id": [
                     [
@@ -830018,7 +830096,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, FinSphere or FinConnect?",
+                "question": "Which event lasts longer, FinSphere or FinConnect?",
                 "answer": "FinSphere",
                 "target_step_id": [
                     [
@@ -830089,7 +830167,7 @@
                     {
                         "sid": 6,
                         "user_message": "I'm excited that LitFest 2024 lasts for four weeks!",
-                        "assistant_message": "That sounds fantastic! A month-long celebration of literature will surely offer a wealth of experiences and insights. Enjoy every moment!",
+                        "assistant_message": "That sounds fantastic! A four-week celebration of literature will surely offer a wealth of experiences and insights. Enjoy every moment!",
                         "time": "'2024-10-01 08:06' Tuesday",
                         "place": "Washington, DC",
                         "rel": "LitFest 2024",
@@ -831275,7 +831353,7 @@
                     },
                     {
                         "sid": 53,
-                        "user_message": "I'm excited for the NatureLens Fest, which lasts for a whole week!",
+                        "user_message": "I'm excited for the NatureLens Fest, which lasts for seven weeks!",
                         "assistant_message": "That sounds like a wonderful experience! Enjoy immersing yourself in all the activities throughout the week.",
                         "time": "'2024-10-02 09:34' Wednesday",
                         "place": "Las Vegas, NV",
@@ -831365,7 +831443,10 @@
                         "user_message": "I'm excited that TrailFit Fest lasts for nine whole days!",
                         "assistant_message": "That sounds fantastic! Nine days of TrailFit Fest will surely provide plenty of opportunities for fun and fitness. Enjoy every moment!",
                         "time": "'2024-10-02 09:46' Wednesday",
-                        "place": "Las Vegas, NV"
+                        "place": "Las Vegas, NV",
+                        "rel": "TrailFit Fest",
+                        "attr": "duration",
+                        "value": "nine day"
                     }
                 ],
                 [
@@ -831700,7 +831781,7 @@
                         2
                     ],
                     [
-                        66,
+                        65,
                         2
                     ]
                 ],
@@ -832035,7 +832116,10 @@
                         "user_message": "I'm excited that Birdsong Fest lasts for two whole days!",
                         "assistant_message": "That sounds like a fantastic way to enjoy the festival! Two days will give you plenty of time to soak in all the experiences.",
                         "time": "'2024-10-01 15:57' Tuesday",
-                        "place": "Chicago, IL"
+                        "place": "Chicago, IL",
+                        "rel": "Birdsong Fest",
+                        "attr": "duration",
+                        "value": "two day"
                     }
                 ],
                 [
@@ -832532,7 +832616,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -835039,7 +835123,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Sales Summit or WanderFlix?",
+                "question": "Which event has a larger scale, Sales Summit or WanderFlix?",
                 "answer": "Sales Summit",
                 "target_step_id": [
                     [
@@ -838384,8 +838468,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, ElectroNexus or Trail Tales?",
-                "answer": "ElectroNexus",
+                "question": "Which event lasts longer, ElectroNexus or Trail Tales?",
+                "answer": "Trail Tales",
                 "target_step_id": [
                     [
                         70,
@@ -838397,10 +838481,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Trail Tales",
+                    "A": "ElectroNexus",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "ElectroNexus"
+                    "D": "Trail Tales"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 19:57' Wednesday"
@@ -840895,7 +840979,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, FinAlign23 or the FinTech Forum?",
+                "question": "Which event lasts longer, FinAlign23 or FinTech Forum?",
                 "answer": "FinAlign23",
                 "target_step_id": [
                     [
@@ -841052,8 +841136,8 @@
                     },
                     {
                         "sid": 18,
-                        "user_message": "Camping Fest lasts for a whole week, and I can hardly wait for all the fun and excitement it brings!",
-                        "assistant_message": "That sounds amazing! A whole week of fun and excitement is sure to create unforgettable memories. Enjoy every moment!",
+                        "user_message": "Camping Fest lasts for seven weeks, and I can hardly wait for all the fun and excitement it brings!",
+                        "assistant_message": "That sounds amazing! Seven weeks of fun and excitement are sure to create unforgettable memories. Enjoy every moment!",
                         "time": "'2024-10-01 08:18' Tuesday",
                         "place": "Chicago, IL",
                         "rel": "Camping Fest",
@@ -842562,7 +842646,10 @@
                         "user_message": "I'm excited that SafeComm Launch lasts for six days!",
                         "assistant_message": "That sounds fantastic! A six-day launch event gives everyone plenty of time to get involved and engage with the offerings. It’s definitely something to look forward to!",
                         "time": "'2024-10-03 07:47' Thursday",
-                        "place": "Boston, MA"
+                        "place": "Boston, MA",
+                        "rel": "SafeComm Launch",
+                        "attr": "duration",
+                        "value": "six day"
                     }
                 ]
             ],
@@ -842576,7 +842663,7 @@
                         4
                     ],
                     [
-                        110,
+                        109,
                         4
                     ]
                 ],
@@ -847581,7 +847668,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Retail Job Fest or Starry Cinema?",
+                "question": "Which event has a larger scale, Retail Job Fest or Starry Cinema?",
                 "answer": "Retail Job Fest",
                 "target_step_id": [
                     [
@@ -850273,7 +850360,10 @@
                         "user_message": "I'm really impressed that Culinary Jam can accommodate seven hundred people!",
                         "assistant_message": "It's definitely an impressive capacity! Culinary Jam seems well-equipped to handle large events.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Seattle, WA"
+                        "place": "Seattle, WA",
+                        "rel": "Culinary Jam",
+                        "attr": "scale",
+                        "value": "seven hundred people"
                     }
                 ],
                 [
@@ -850935,7 +851025,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -850943,7 +851033,7 @@
                     "A": "Both the same",
                     "B": "Both incorrect",
                     "C": "Culinary Jam with seven hundred people",
-                    "D": "Obtuse angle"
+                    "D": "Culinary Jam with two hundred people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 08:22' Tuesday"
@@ -854279,7 +854369,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Seafood Fest or the Fish Fest?",
+                "question": "Which event has a larger scale, Seafood Fest or Fish Fest?",
                 "answer": "Seafood Fest",
                 "target_step_id": [
                     [
@@ -858466,7 +858556,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Birdwatch Hike or the SkyTech Expo?",
+                "question": "Which event has a larger scale, Birdwatch Hike or SkyTech Expo?",
                 "answer": "SkyTech Expo",
                 "target_step_id": [
                     [
@@ -859301,7 +859391,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Culinary Art Fest or the BuildTech Expo?",
+                "question": "Which event has a larger scale, Culinary Art Fest or BuildTech Expo?",
                 "answer": "BuildTech Expo",
                 "target_step_id": [
                     [
@@ -864320,13 +864410,16 @@
                         "user_message": "I'm excited that Craft Campout lasts for a whole six weeks!",
                         "assistant_message": "That sounds fantastic! Six weeks of creativity and fun will surely make for an unforgettable experience. Enjoy every moment!",
                         "time": "'2024-10-03 07:41' Thursday",
-                        "place": "San Francisco, CA"
+                        "place": "San Francisco, CA",
+                        "rel": "Craft Campout",
+                        "attr": "duration",
+                        "value": "six of week"
                     }
                 ]
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Coastal Crafts or Craft Campout?",
+                "question": "Which event lasts longer, Coastal Crafts or Craft Campout?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -864334,7 +864427,7 @@
                         4
                     ],
                     [
-                        110,
+                        109,
                         4
                     ]
                 ],
@@ -866351,8 +866444,8 @@
                 [
                     {
                         "sid": 44,
-                        "user_message": "I'm really looking forward to Stamp Fest; it lasts for an entire week!",
-                        "assistant_message": "That sounds exciting! A whole week of Stamp Fest will surely offer plenty of fun activities and opportunities to connect with others who share your interests. Enjoy every moment!",
+                        "user_message": "I'm really looking forward to Stamp Fest; it lasts for four weeks!",
+                        "assistant_message": "That sounds exciting! Four weeks of Stamp Fest will surely offer plenty of fun activities and opportunities to connect with others who share your interests. Enjoy every moment!",
                         "time": "'2024-10-01 22:14' Tuesday",
                         "place": "Boston, MA",
                         "rel": "Stamp Fest",
@@ -869348,7 +869441,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Sales Sync Up or the Campfire Feast?",
+                "question": "Which event lasts longer, Sales Sync Up or Campfire Feast?",
                 "answer": "Sales Sync Up",
                 "target_step_id": [
                     [
@@ -870143,7 +870236,7 @@
                     },
                     {
                         "sid": 105,
-                        "user_message": "InnoCollab lasts for a whole week!",
+                        "user_message": "InnoCollab lasts for seven weeks!",
                         "assistant_message": "That sounds like an exciting and productive week ahead!",
                         "time": "'2024-10-03 19:40' Thursday",
                         "place": "Houston, TX",
@@ -870183,7 +870276,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer in total, the Kickoff or InnoCollab?",
+                "question": "Which event lasts longer, Renew Kickoff or InnoCollab?",
                 "answer": "InnoCollab",
                 "target_step_id": [
                     [
@@ -874374,7 +874467,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Sales Success Lab or Antique Utopia?",
+                "question": "Which event lasts longer, Sales Success Lab or Antique Utopia?",
                 "answer": "Sales Success Lab",
                 "target_step_id": [
                     [
@@ -875717,7 +875810,10 @@
                         "user_message": "I'm excited for Fish Tales Fest, which lasts for nine weeks!",
                         "assistant_message": "That sounds like a fantastic event! Enjoy every moment of Fish Tales Fest!",
                         "time": "'2024-10-02 08:07' Wednesday",
-                        "place": "Boston, MA"
+                        "place": "Boston, MA",
+                        "rel": "Fish Tales Fest",
+                        "attr": "duration",
+                        "value": "nine of week"
                     }
                 ],
                 [
@@ -876047,7 +876143,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Trucking Job Fair or the Fish Tales Fest?",
+                "question": "Which event lasts longer, Trucking Job Fair or Fish Tales Fest?",
                 "answer": "Fish Tales Fest",
                 "target_step_id": [
                     [
@@ -876055,7 +876151,7 @@
                         2
                     ],
                     [
-                        66,
+                        65,
                         2
                     ]
                 ],
@@ -878548,7 +878644,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Model Fest or the other event?",
+                "question": "Which event lasts longer, the first Model Fest with one week or the second Model Fest with one week?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -878561,8 +878657,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Model Fest",
-                    "B": "Model Fest",
+                    "A": "the first Model Fest with one week",
+                    "B": "the second Model Fest with one week",
                     "C": "Both the same",
                     "D": "Unable to determine"
                 },
@@ -889457,7 +889553,7 @@
                     "A": "Both the same",
                     "B": "Both incorrect",
                     "C": "Care Review",
-                    "D": "Obtuse angle"
+                    "D": "Nurse Innovate"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 08:22' Tuesday"
@@ -891117,7 +891213,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Urban Tech Summit or Engage Fest?",
+                "question": "Which event has a larger scale, Urban Tech Summit or Engage Fest?",
                 "answer": "Engage Fest",
                 "target_step_id": [
                     [
@@ -895647,7 +895743,10 @@
                         "user_message": "I just found out that FinAlign 2024 can scale up to two hundred people.",
                         "assistant_message": "That's great to hear! It sounds like FinAlign 2024 will be well-equipped to handle larger teams effectively.",
                         "time": "'2024-10-01 20:25' Tuesday",
-                        "place": "Washington, DC"
+                        "place": "Washington, DC",
+                        "rel": "FinAlign 2024",
+                        "attr": "scale",
+                        "value": "two hundred people"
                     }
                 ],
                 [
@@ -896147,7 +896246,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -896638,7 +896737,10 @@
                         "user_message": "I’m all about EduBudgetCon, which has a crowd of five hundred people.",
                         "assistant_message": "That sounds exciting! A crowd of five hundred people would definitely create a vibrant atmosphere at EduBudgetCon.",
                         "time": "'2024-10-02 08:53' Wednesday",
-                        "place": "Atlanta, GA"
+                        "place": "Atlanta, GA",
+                        "rel": "EduBudgetCon",
+                        "attr": "scale",
+                        "value": "five hundred people"
                     }
                 ],
                 [
@@ -896976,7 +897078,7 @@
                         2
                     ],
                     [
-                        66,
+                        65,
                         2
                     ]
                 ],
@@ -898641,7 +898743,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Art & Sound Fest or TeamUp!?",
+                "question": "Which event lasts longer, Art & Sound Fest or TeamUp!?",
                 "answer": "Art & Sound Fest",
                 "target_step_id": [
                     [
@@ -907003,7 +907105,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, TeamFuse or Milestone Bash?",
+                "question": "Which event lasts longer, TeamFuse or Milestone Bash?",
                 "answer": "TeamFuse",
                 "target_step_id": [
                     [
@@ -910181,7 +910283,10 @@
                         "user_message": "I'm really looking forward to Culinary Con; it lasts for three whole weeks of delicious fun and tasty experiences.",
                         "assistant_message": "That sounds fantastic! Three weeks of culinary delights will surely be an amazing experience filled with flavors and creativity. Enjoy every moment!",
                         "time": "'2024-10-01 20:06' Tuesday",
-                        "place": "New York, NY"
+                        "place": "New York, NY",
+                        "rel": "Culinary Con",
+                        "attr": "duration",
+                        "value": "three of week"
                     }
                 ],
                 [
@@ -910350,20 +910455,20 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Culinary Kickoff or Culinary Con?",
-                "answer": "Culinary Kickoff",
+                "answer": "Culinary Con",
                 "target_step_id": [
                     [
                         70,
                         3
                     ],
                     [
-                        88,
+                        87,
                         3
                     ]
                 ],
                 "choices": {
-                    "A": "Culinary Kickoff",
-                    "B": "Culinary Con",
+                    "A": "Culinary Con",
+                    "B": "Culinary Kickoff",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -912868,7 +912973,7 @@
                 ],
                 "choices": {
                     "A": "TasteWorld Fest",
-                    "B": "BudgetBoost ",
+                    "B": "BudgetBoost",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -917041,7 +917146,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Golf Lit Fest or the Golf Beats Fest?",
+                "question": "Which event lasts longer, Golf Lit Fest or Golf Beats Fest?",
                 "answer": "Golf Beats Fest",
                 "target_step_id": [
                     [
@@ -918222,7 +918327,10 @@
                         "user_message": "I'm excited that Cookathon lasts for three whole days!",
                         "assistant_message": "That sounds fantastic! It's great to have such a long event to explore and enjoy all the cooking activities.",
                         "time": "'2024-10-02 08:20' Wednesday",
-                        "place": "Seattle, WA"
+                        "place": "Seattle, WA",
+                        "rel": "Cookathon",
+                        "attr": "duration",
+                        "value": "three day"
                     }
                 ],
                 [
@@ -918722,7 +918830,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -926260,7 +926368,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Real Estate Summit or Antique Quest?",
+                "question": "Which event has a larger scale, Real Estate Summit or Antique Quest?",
                 "answer": "Real Estate Summit",
                 "target_step_id": [
                     [
@@ -927111,7 +927219,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "BuildReview ",
+                    "A": "BuildReview",
                     "B": "Art in Motion",
                     "C": "Both the same",
                     "D": "Both incorrect"
@@ -929618,7 +929726,7 @@
                     "A": "Both the same",
                     "B": "Both incorrect",
                     "C": "CineFest",
-                    "D": "Obtuse angle"
+                    "D": "Film Run Fest"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 08:22' Tuesday"
@@ -930440,7 +930548,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the FinSync Summit or the Floral Bash?",
+                "question": "Which event has a larger scale, FinSync Summit or Floral Bash?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -932113,7 +932221,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, TruckNet 2024 or Nature Splash?",
+                "question": "Which event lasts longer, TruckNet 2024 or Nature Splash?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -934621,7 +934729,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Fit Campout or Med Summit 2024?",
+                "question": "Which event lasts longer, Fit Campout or Med Summit 2024?",
                 "answer": "Med Summit 2024",
                 "target_step_id": [
                     [
@@ -936294,7 +936402,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, the Crew Budget Summit or AeroSafe Lab?",
+                "question": "Which event lasts longer, Crew Budget Summit or AeroSafe Lab?",
                 "answer": "Crew Budget Summit",
                 "target_step_id": [
                     [
@@ -939637,8 +939745,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Innov8 Forum or the AI Skills Lab?",
-                "answer": "Innov8 Forum",
+                "question": "Which event lasts longer, Innov8 Forum or AI Skills Lab?",
+                "answer": "AI Skills Lab",
                 "target_step_id": [
                     [
                         73,
@@ -939650,10 +939758,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "AI Skills Lab",
+                    "A": "Innov8 Forum",
                     "B": "Both the same",
                     "C": "Both incorrect",
-                    "D": "Innov8 Forum"
+                    "D": "AI Skills Lab"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 17:22' Wednesday"
@@ -940475,7 +940583,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, the AI Project Kickoff or InnoCollab?",
+                "question": "Which event lasts longer, AI Project Kickoff or InnoCollab?",
                 "answer": "AI Project Kickoff",
                 "target_step_id": [
                     [
@@ -942148,7 +942256,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the FitLit Club or Budget Blueprint?",
+                "question": "Which event lasts longer, FitLit Club or Budget Blueprint?",
                 "answer": "Budget Blueprint",
                 "target_step_id": [
                     [
@@ -946326,7 +946434,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, AeroBudget or CraftSound Fest?",
+                "question": "Which event lasts longer, AeroBudget or CraftSound Fest?",
                 "answer": "CraftSound Fest",
                 "target_step_id": [
                     [
@@ -946507,7 +946615,10 @@
                         "user_message": "I've got to say, Flight Boost has a pretty impressive scale with eight hundred people on board.",
                         "assistant_message": "Absolutely, that's quite a significant number! It must create a dynamic environment for everyone involved.",
                         "time": "'2024-10-01 08:21' Tuesday",
-                        "place": "Chicago, IL"
+                        "place": "Chicago, IL",
+                        "rel": "Flight Boost",
+                        "attr": "scale",
+                        "value": "eight hundred people"
                     }
                 ],
                 [
@@ -947158,7 +947269,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which team has a larger scale, the Aviate Team or Flight Boost?",
+                "question": "Which team has a larger scale, Aviate Team or Flight Boost?",
                 "answer": "Flight Boost",
                 "target_step_id": [
                     [
@@ -947166,7 +947277,7 @@
                         0
                     ],
                     [
-                        22,
+                        21,
                         0
                     ]
                 ],
@@ -947663,7 +947774,10 @@
                         "user_message": "I'm excited that the Culinary Fest lasts for nine whole weeks!",
                         "assistant_message": "That’s fantastic! Nine weeks of delicious experiences sounds like a wonderful way to celebrate culinary arts. Enjoy every moment!",
                         "time": "'2024-10-02 08:25' Wednesday",
-                        "place": "Orlando, FL"
+                        "place": "Orlando, FL",
+                        "rel": "Culinary Fest",
+                        "attr": "duration",
+                        "value": "nine of week"
                     }
                 ],
                 [
@@ -947993,7 +948107,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, Hike & Swim or the Culinary Fest?",
+                "question": "Which event lasts longer, Hike & Swim or Culinary Fest?",
                 "answer": "Culinary Fest",
                 "target_step_id": [
                     [
@@ -948001,7 +948115,7 @@
                         2
                     ],
                     [
-                        66,
+                        65,
                         2
                     ]
                 ],
@@ -949666,7 +949780,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event spans a longer duration, Nurse Innovate or KnitFest 2024?",
+                "question": "Which event lasts longer, Nurse Innovate or KnitFest 2024?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -951336,7 +951450,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Gourmet Gala or InnoLaw 2024?",
+                "question": "Which event lasts longer, Gourmet Gala or InnoLaw 2024?",
                 "answer": "InnoLaw 2024",
                 "target_step_id": [
                     [
@@ -951841,7 +951955,10 @@
                         "user_message": "I'm excited for LitFest2019, which lasts for two weeks.",
                         "assistant_message": "That sounds fantastic! Enjoy the vibrant atmosphere and all the wonderful events that come with LitFest2019.",
                         "time": "'2024-10-02 18:14' Wednesday",
-                        "place": "Los Angeles, CA"
+                        "place": "Los Angeles, CA",
+                        "rel": "LitFest2019",
+                        "attr": "duration",
+                        "value": "two of week"
                     }
                 ],
                 [
@@ -952171,21 +952288,21 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Nature Connect or LitFest2019?",
-                "answer": "Nature Connect",
+                "question": "Which event lasts longer, Nature Connect or LitFest2019?",
+                "answer": "LitFest2019",
                 "target_step_id": [
                     [
                         49,
                         2
                     ],
                     [
-                        66,
+                        65,
                         2
                     ]
                 ],
                 "choices": {
-                    "A": "LitFest2019",
-                    "B": "Nature Connect",
+                    "A": "Nature Connect",
+                    "B": "LitFest2019",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -953025,7 +953142,7 @@
                     "A": "Both the same",
                     "B": "Both incorrect",
                     "C": "Case Review",
-                    "D": "Obtuse angle"
+                    "D": "Team Quest"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 14:18' Thursday"
@@ -958038,7 +958155,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, Fish Festival or Culinary Cheers?",
+                "question": "Which event has a larger scale, Fish Festiva or Culinary Cheers?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -958876,7 +958993,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the TrialEthics or the Culinary Fest?",
+                "question": "Which event lasts longer, TrialEthics or Culinary Fest?",
                 "answer": "TrialEthics",
                 "target_step_id": [
                     [
@@ -968416,7 +968533,10 @@
                         "user_message": "I'm excited to share that Sales Synergy lasts for six days!",
                         "assistant_message": "That sounds fantastic! A six-day Sales Synergy event will definitely provide ample time for valuable insights and networking.",
                         "time": "'2024-10-01 21:20' Tuesday",
-                        "place": "New York, NY"
+                        "place": "New York, NY",
+                        "rel": "Sales Synergy",
+                        "attr": "duration",
+                        "value": "six day"
                     }
                 ],
                 [
@@ -968908,7 +969028,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, SalesVision or Sales Synergy?",
+                "question": "Which event lasts longer, SalesVision or Sales Synergy?",
                 "answer": "SalesVision",
                 "target_step_id": [
                     [
@@ -968916,14 +969036,14 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
                 "choices": {
                     "A": "Both the same",
                     "B": "Both incorrect",
-                    "C": "Obtuse angle",
+                    "C": "Sales Synergy",
                     "D": "SalesVision"
                 },
                 "ground_truth": "D",
@@ -970584,7 +970704,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, Connect or Creative Kickoff?",
+                "question": "Which event lasts longer, Run Connect or Creative Kickoff?",
                 "answer": "Creative Kickoff",
                 "target_step_id": [
                     [
@@ -971419,7 +971539,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Build Kickoff or Climb Expo?",
+                "question": "Which event has a larger scale, Build Kickoff or Climb Expo?",
                 "answer": "Climb Expo",
                 "target_step_id": [
                     [
@@ -973933,7 +974053,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, Innov or CycleFest?",
+                "question": "Which event has a larger scale, Build Innov or CycleFest?",
                 "answer": "Build Innov",
                 "target_step_id": [
                     [
@@ -975615,7 +975735,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "MovaArt ",
+                    "A": "MovaArt",
                     "B": "Both the same",
                     "C": "Fit Fun Run",
                     "D": "Unable to determine"
@@ -978117,7 +978237,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, TeamForge or AquaFest?",
-                "answer": "TeamForge",
+                "answer": "AquaFest",
                 "target_step_id": [
                     [
                         0,
@@ -978129,9 +978249,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "AquaFest",
+                    "A": "TeamForge",
                     "B": "Both the same",
-                    "C": "TeamForge",
+                    "C": "AquaFest",
                     "D": "Both incorrect"
                 },
                 "ground_truth": "C",
@@ -979789,7 +979909,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Stamp Cinema or PsycheTeach?",
+                "question": "Which event lasts longer, Stamp Cinema or PsycheTeach?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -980624,7 +980744,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the Culinary Fest or the Cultural Voyage?",
+                "question": "Which event lasts longer, Culinary Fest or Cultural Voyage?",
                 "answer": "Culinary Fest",
                 "target_step_id": [
                     [
@@ -980909,7 +981029,7 @@
                     {
                         "sid": 35,
                         "user_message": "I'm excited that the Artistic Fest lasts for four whole weeks!",
-                        "assistant_message": "That sounds amazing! A whole month of creativity and expression will surely bring lots of inspiration and joy. Enjoy every moment!",
+                        "assistant_message": "That sounds amazing! Four weeks of creativity and expression will surely bring lots of inspiration and joy. Enjoy every moment!",
                         "time": "'2024-10-01 19:58' Tuesday",
                         "place": "Portland, OR",
                         "rel": "Artistic Fest",
@@ -983138,7 +983258,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, MedConnect or the Golf Gala?",
+                "question": "Which event has a larger scale, MedConnect or Golf Gala?",
                 "answer": "MedConnect",
                 "target_step_id": [
                     [
@@ -984811,7 +984931,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Global Giving Fest or Music Mastery?",
+                "question": "Which event has a larger scale, Global Giving Fest or Music Mastery?",
                 "answer": "Global Giving Fest",
                 "target_step_id": [
                     [
@@ -988155,7 +988275,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Craft & Coast or Cultural Fuse?",
-                "answer": "Craft & Coast",
+                "answer": "Cultural Fuse",
                 "target_step_id": [
                     [
                         31,
@@ -988167,8 +988287,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Craft & Coast",
-                    "B": "Cultural Fuse",
+                    "A": "Cultural Fuse",
+                    "B": "Craft & Coast",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -988989,7 +989109,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event lasts longer, the SurfFit Class or the Surf Odyssey?",
+                "question": "Which event lasts longer, SurfFit Class or Surf Odyssey?",
                 "answer": "SurfFit Class",
                 "target_step_id": [
                     [
@@ -989827,7 +989947,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, the Policy Forum or CodeFest?",
+                "question": "Which event lasts longer, Policy Forum or CodeFest?",
                 "answer": "CodeFest",
                 "target_step_id": [
                     [
@@ -990680,7 +990800,7 @@
                 "choices": {
                     "A": "Both the same",
                     "B": "Both incorrect",
-                    "C": "Obtuse angle",
+                    "C": "BankServe Pro",
                     "D": "Tune Trek"
                 },
                 "ground_truth": "D",
@@ -991503,7 +991623,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Brand Boost or InnovateUX?",
+                "question": "Which event lasts longer, Brand Boost or InnovateUX?",
                 "answer": "InnovateUX",
                 "target_step_id": [
                     [
@@ -997357,7 +997477,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Cook & Connect or StarScreen?",
+                "question": "Which event lasts longer, Cook & Connect or StarScreen?",
                 "answer": "StarScreen",
                 "target_step_id": [
                     [
@@ -1000545,7 +1000665,10 @@
                         "user_message": "I'm participating in NurseFunds, and it runs for three weeks.",
                         "assistant_message": "That sounds great! Wishing you success with NurseFunds over the next three weeks.",
                         "time": "'2024-10-03 08:42' Thursday",
-                        "place": "Seattle, WA"
+                        "place": "Seattle, WA",
+                        "rel": "NurseFunds",
+                        "attr": "duration",
+                        "value": "three of week"
                     }
                 ],
                 [
@@ -1000721,7 +1000844,7 @@
                         3
                     ],
                     [
-                        88,
+                        87,
                         3
                     ]
                 ],
@@ -1001380,7 +1001503,10 @@
                         "user_message": "Taste & Craft has a crew of a hundred people.",
                         "assistant_message": "It's impressive that Taste & Craft has such a large crew working together. That must contribute a lot to their overall success.",
                         "time": "'2024-10-03 09:03' Thursday",
-                        "place": "Austin, TX"
+                        "place": "Austin, TX",
+                        "rel": "Taste & Craft",
+                        "attr": "scale",
+                        "value": "one hundred people"
                     }
                 ],
                 [
@@ -1001548,7 +1001674,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event operates on a larger scale, Craft for Cause or Taste & Craft?",
+                "question": "Which event has a larger scale, Craft for Cause or Taste & Craft?",
                 "answer": "Craft for Cause",
                 "target_step_id": [
                     [
@@ -1001556,7 +1001682,7 @@
                         3
                     ],
                     [
-                        88,
+                        87,
                         3
                     ]
                 ],
@@ -1002386,7 +1002512,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the Budget Summit or LinguaFest?",
+                "question": "Which event has a larger scale, Budget Summit or LinguaFest?",
                 "answer": "Both the same",
                 "target_step_id": [
                     [
@@ -1003225,7 +1003351,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, Fit Bird Fest or BirdFlix Fest?",
-                "answer": "Fit Bird Fest",
+                "answer": "BirdFlix Fest",
                 "target_step_id": [
                     [
                         76,
@@ -1003237,8 +1003363,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "BirdFlix Fest",
-                    "B": "Fit Bird Fest",
+                    "A": "Fit Bird Fest",
+                    "B": "BirdFlix Fest",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -1004405,7 +1004531,10 @@
                         "user_message": "I think it's interesting that Sales Growth Hub has a team of five hundred people working there.",
                         "assistant_message": "That is indeed interesting! A team that size can certainly contribute a lot of diverse skills and perspectives to drive growth.",
                         "time": "'2024-10-01 12:48' Tuesday",
-                        "place": "Boston, MA"
+                        "place": "Boston, MA",
+                        "rel": "Sales Growth Hub",
+                        "attr": "scale",
+                        "value": "five hundred people"
                     }
                 ],
                 [
@@ -1004905,7 +1005034,7 @@
                         1
                     ],
                     [
-                        44,
+                        43,
                         1
                     ]
                 ],
@@ -1006570,7 +1006699,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a longer duration, Tune Trekker or EduSales Hub?",
+                "question": "Which event lasts longer, Tune Trekker or EduSales Hub?",
                 "answer": "Tune Trekker",
                 "target_step_id": [
                     [
@@ -1007406,7 +1007535,7 @@
             "QA": {
                 "qid": 0,
                 "question": "Which event lasts longer, SportStory Fest or Sporty Bites?",
-                "answer": "Sporty Bites",
+                "answer": "SportStory Fest",
                 "target_step_id": [
                     [
                         5,
@@ -1007418,8 +1007547,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Sporty Bites",
-                    "B": "SportStory Fest",
+                    "A": "SportStory Fest",
+                    "B": "Sporty Bites",
                     "C": "Both the same",
                     "D": "Both incorrect"
                 },
@@ -1010757,7 +1010886,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "Which event has a larger scale, the NatureArt Fest or the Project Launch?",
+                "question": "Which event has a larger scale, NatureArt Fest or Project Launch?",
                 "answer": "Project Launch",
                 "target_step_id": [
                     [

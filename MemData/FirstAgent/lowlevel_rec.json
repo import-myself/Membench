@@ -39054,13 +39054,12 @@
                         "African Queen, The (1951)"
                     ],
                     "C": [
-                        "Chasing Amy (1997)",
-                        "African Queen, The (1951)",
                         "Chasing Amy (1997)"
                     ],
                     "D": [
+                        "Chasing Amy (1997)",
                         "African Queen, The (1951)",
-                        "Chasing Amy (1997)"
+                        "Jurassic Park (1993)"
                     ]
                 },
                 "ground_truth": "B",
@@ -172175,7 +172174,6 @@
                 "question": "What books have you recommended to me before?",
                 "answer": [
                     "A Civil Action",
-                    "A Civil Action",
                     "One L : The Turbulent True Story of a First Year at Harvard Law School"
                 ],
                 "target_step_id": [
@@ -172195,23 +172193,18 @@
                 "choices": {
                     "A": [
                         "A Civil Action",
-                        "A Civil Action",
                         "One L : The Turbulent True Story of a First Year at Harvard Law School"
                     ],
                     "B": [
-                        "A Civil Action",
                         "One L : The Turbulent True Story of a First Year at Harvard Law School"
                     ],
                     "C": [
-                        "A Civil Action",
                         "A Civil Action",
                         "One L : The Turbulent True Story of a First Year at Harvard Law School",
                         "The Law"
                     ],
                     "D": [
-                        "A Civil Action",
-                        "One L : The Turbulent True Story of a First Year at Harvard Law School",
-                        "The Law"
+                        "A Civil Action"
                     ]
                 },
                 "ground_truth": "A",
@@ -173537,13 +173530,10 @@
                     ],
                     "C": [
                         "One L : The Turbulent True Story of a First Year at Harvard Law School",
-                        "A Civil Action",
-                        "The Cases That Haunt Us",
-                        "A Civil Action"
+                        "The Cases That Haunt Us"
                     ],
                     "D": [
-                        "A Civil Action",
-                        "The Cases That Haunt Us",
+                        "One L : The Turbulent True Story of a First Year at Harvard Law School",
                         "A Civil Action"
                     ]
                 },
@@ -181683,8 +181673,7 @@
                 "question": "What books have you recommended to me before?",
                 "answer": [
                     "Fraud: Essays",
-                    "Ex Libris: Confessions of a Common Reader",
-                    "Ex Libris : Confessions of a Common Reader"
+                    "Ex Libris: Confessions of a Common Reader"
                 ],
                 "target_step_id": [
                     [
@@ -181703,22 +181692,18 @@
                 "choices": {
                     "A": [
                         "Fraud: Essays",
-                        "Ex Libris: Confessions of a Common Reader",
-                        "Ex Libris : Confessions of a Common Reader"
+                        "Ex Libris: Confessions of a Common Reader"
                     ],
                     "B": [
-                        "Ex Libris: Confessions of a Common Reader",
-                        "Ex Libris : Confessions of a Common Reader"
+                        "Ex Libris: Confessions of a Common Reader"
                     ],
                     "C": [
                         "Fraud: Essays",
                         "Ex Libris: Confessions of a Common Reader",
-                        "Ex Libris : Confessions of a Common Reader",
                         "Civil Disobedience and Other Essays (Dover Thrift Editions)"
                     ],
                     "D": [
                         "Ex Libris: Confessions of a Common Reader",
-                        "Ex Libris : Confessions of a Common Reader",
                         "Civil Disobedience and Other Essays (Dover Thrift Editions)"
                     ]
                 },
@@ -182375,13 +182360,12 @@
                         "Dead Man Walking: An Eyewitness Account of the Death Penalty in the United States"
                     ],
                     "B": [
-                        "A Civil Action",
-                        "Dead Man Walking: An Eyewitness Account of the Death Penalty in the United States",
                         "A Civil Action"
                     ],
                     "C": [
+                        "A Civil Action",
                         "Dead Man Walking: An Eyewitness Account of the Death Penalty in the United States",
-                        "A Civil Action"
+                        "Dude, Where's My Country?"
                     ],
                     "D": [
                         "A Civil Action",
@@ -195962,7 +195946,6 @@
                 "qid": 0,
                 "question": "What books have you recommended to me before?",
                 "answer": [
-                    "The Te of Piglet",
                     "The Te of Piglet"
                 ],
                 "target_step_id": [
@@ -195977,20 +195960,19 @@
                 ],
                 "choices": {
                     "A": [
-                        "The Te of Piglet"
+                        "The Te of Piglet",
+                        "Dude, Where's My Country?"
                     ],
                     "B": [
-                        "The Te of Piglet",
                         "The Te of Piglet",
                         "Anger: Wisdom for Cooling the Flames"
                     ],
                     "C": [
-                        "The Te of Piglet",
                         "The Te of Piglet"
                     ],
                     "D": [
                         "The Te of Piglet",
-                        "Anger: Wisdom for Cooling the Flames"
+                        "The Darwin Awards: Evolution in Action"
                     ]
                 },
                 "ground_truth": "C",
@@ -209586,8 +209568,7 @@
                 "answer": [
                     "Fraud: Essays",
                     "Walden and Other Writings",
-                    "Small Wonder: Essays",
-                    "Small Wonder : Essays"
+                    "Small Wonder: Essays"
                 ],
                 "target_step_id": [
                     [
@@ -209610,27 +209591,23 @@
                 "choices": {
                     "A": [
                         "Walden and Other Writings",
-                        "Small Wonder: Essays",
-                        "Small Wonder : Essays"
+                        "Small Wonder: Essays"
                     ],
                     "B": [
                         "Fraud: Essays",
                         "Walden and Other Writings",
                         "Small Wonder: Essays",
-                        "Small Wonder : Essays",
                         "Ex Libris: Confessions of a Common Reader"
                     ],
                     "C": [
                         "Walden and Other Writings",
                         "Small Wonder: Essays",
-                        "Small Wonder : Essays",
                         "Ex Libris: Confessions of a Common Reader"
                     ],
                     "D": [
                         "Fraud: Essays",
                         "Walden and Other Writings",
-                        "Small Wonder: Essays",
-                        "Small Wonder : Essays"
+                        "Small Wonder: Essays"
                     ]
                 },
                 "ground_truth": "D",
@@ -213621,17 +213598,16 @@
                         "A Civil Action"
                     ],
                     "B": [
-                        "The Law",
-                        "A Civil Action",
-                        "A Civil Action"
+                        "The Law"
                     ],
                     "C": [
                         "The Law",
                         "A Civil Action"
                     ],
                     "D": [
+                        "The Law",
                         "A Civil Action",
-                        "A Civil Action"
+                        "Dude, Where's My Country?"
                     ]
                 },
                 "ground_truth": "C",
@@ -222307,13 +222283,14 @@
                     "A": "I haven't recommended you anything!",
                     "B": [
                         "Different Seasons",
-                        "Different Seasons"
+                        "Dude, Where's My Country?"
                     ],
                     "C": [
                         "Different Seasons"
                     ],
                     "D": [
-                        "Different Seasons"
+                        "Different Seasons",
+                        "The Darwin Awards: Evolution in Action"
                     ]
                 },
                 "ground_truth": "C",
@@ -235460,13 +235437,10 @@
                     ],
                     "C": [
                         "The Law",
-                        "A Civil Action",
-                        "Dead Man Walking: An Eyewitness Account of the Death Penalty in the United States",
-                        "A Civil Action"
+                        "Dead Man Walking: An Eyewitness Account of the Death Penalty in the United States"
                     ],
                     "D": [
-                        "A Civil Action",
-                        "Dead Man Walking: An Eyewitness Account of the Death Penalty in the United States",
+                        "The Law",
                         "A Civil Action"
                     ]
                 },
@@ -236170,10 +236144,11 @@
                     "A": "I haven't recommended you anything!",
                     "B": [
                         "Small Wonder : Essays",
-                        "Small Wonder: Essays"
+                        "Dude, Where's My Country?"
                     ],
                     "C": [
-                        "Small Wonder: Essays"
+                        "Small Wonder : Essays",
+                        "The Darwin Awards: Evolution in Action"
                     ],
                     "D": [
                         "Small Wonder : Essays"
@@ -238134,8 +238109,7 @@
                 "qid": 0,
                 "question": "What books have you recommended to me before?",
                 "answer": [
-                    "Small Wonder : Essays",
-                    "Small Wonder: Essays"
+                    "Small Wonder : Essays"
                 ],
                 "target_step_id": [
                     [
@@ -238149,20 +238123,19 @@
                 ],
                 "choices": {
                     "A": [
-                        "Small Wonder : Essays",
-                        "Small Wonder: Essays"
+                        "Small Wonder : Essays"
                     ],
                     "B": [
-                        "Small Wonder: Essays"
+                        "Small Wonder : Essays",
+                        "Dude, Where's My Country?"
                     ],
                     "C": [
                         "Small Wonder : Essays",
-                        "Small Wonder: Essays",
                         "Ex Libris: Confessions of a Common Reader"
                     ],
                     "D": [
-                        "Small Wonder: Essays",
-                        "Ex Libris: Confessions of a Common Reader"
+                        "Small Wonder : Essays",
+                        "The Darwin Awards: Evolution in Action"
                     ]
                 },
                 "ground_truth": "A",
@@ -248545,7 +248518,6 @@
                 "answer": [
                     "Who Moved My Cheese? An Amazing Way to Deal with Change in Your Work and in Your Life",
                     "Nickel and Dimed: On (Not) Getting By in America",
-                    "Nickel and Dimed: On (Not) Getting By in America",
                     "Fish! A Remarkable Way to Boost Morale and Improve Results"
                 ],
                 "target_step_id": [
@@ -248569,24 +248541,20 @@
                 "choices": {
                     "A": [
                         "Nickel and Dimed: On (Not) Getting By in America",
-                        "Nickel and Dimed: On (Not) Getting By in America",
                         "Fish! A Remarkable Way to Boost Morale and Improve Results"
                     ],
                     "B": [
                         "Who Moved My Cheese? An Amazing Way to Deal with Change in Your Work and in Your Life",
-                        "Nickel and Dimed: On (Not) Getting By in America",
                         "Nickel and Dimed: On (Not) Getting By in America",
                         "Fish! A Remarkable Way to Boost Morale and Improve Results"
                     ],
                     "C": [
                         "Who Moved My Cheese? An Amazing Way to Deal with Change in Your Work and in Your Life",
                         "Nickel and Dimed: On (Not) Getting By in America",
-                        "Nickel and Dimed: On (Not) Getting By in America",
                         "Fish! A Remarkable Way to Boost Morale and Improve Results",
                         "Do What You Love, The Money Will Follow : Discovering Your Right Livelihood"
                     ],
                     "D": [
-                        "Nickel and Dimed: On (Not) Getting By in America",
                         "Nickel and Dimed: On (Not) Getting By in America",
                         "Fish! A Remarkable Way to Boost Morale and Improve Results",
                         "Do What You Love, The Money Will Follow : Discovering Your Right Livelihood"

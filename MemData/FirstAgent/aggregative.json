@@ -620948,8 +620948,8 @@
                     },
                     {
                         "sid": 71,
-                        "user_message": "CineFest lasts for a week.",
-                        "assistant_message": "That sounds like an exciting event! A week gives plenty of time to enjoy various films and activities.",
+                        "user_message": "CineFest lasts for seven weeks.",
+                        "assistant_message": "That sounds like an exciting event! Seven weeks give plenty of time to enjoy various films and activities.",
                         "time": "'2024-10-01 09:11' Tuesday",
                         "place": "Denver, CO",
                         "rel": "CineFest",
@@ -655421,8 +655421,8 @@
                     },
                     {
                         "sid": 70,
-                        "user_message": "CineWander lasts for a week.",
-                        "assistant_message": "That's great to know! A week should provide plenty of time to enjoy everything CineWander has to offer.",
+                        "user_message": "CineWander lasts for seven weeks.",
+                        "assistant_message": "That's great to know! Seven weeks should provide plenty of time to enjoy everything CineWander has to offer.",
                         "time": "'2024-10-01 09:10' Tuesday",
                         "place": "Chicago, IL",
                         "rel": "CineWander",
@@ -660374,8 +660374,8 @@
                     },
                     {
                         "sid": 40,
-                        "user_message": "MindMeld lasts for a week.",
-                        "assistant_message": "Understood! MindMeld continues for a week, allowing plenty of time to engage.",
+                        "user_message": "MindMeld lasts for seven weeks.",
+                        "assistant_message": "Understood! MindMeld continues for seven weeks, allowing plenty of time to engage.",
                         "time": "'2024-10-01 08:40' Tuesday",
                         "place": "Austin, TX",
                         "rel": "MindMelds",
@@ -687002,7 +687002,7 @@
                     },
                     {
                         "sid": 22,
-                        "user_message": "I'm going to attend Edu Review‍",
+                        "user_message": "I'm going to attend Edu Review",
                         "assistant_message": "That sounds exciting! When is it taking place?",
                         "time": "'2024-10-01 08:22' Tuesday",
                         "place": "Seattle, WA"
@@ -687013,7 +687013,7 @@
                         "assistant_message": "Thank you for the information about Edu Review being based in Seattle, WA.",
                         "time": "'2024-10-01 08:23' Tuesday",
                         "place": "Seattle, WA",
-                        "rel": "Edu Review‍",
+                        "rel": "Edu Review",
                         "attr": "location",
                         "value": "Seattle, WA"
                     },
@@ -696217,7 +696217,7 @@
                     },
                     {
                         "sid": 104,
-                        "user_message": "ArtJam Fest lasts for a whole week.",
+                        "user_message": "ArtJam Fest lasts for seven weeks.",
                         "assistant_message": "Sounds like a wonderful week of creativity and fun! Enjoy the festivities.",
                         "time": "'2024-10-01 09:44' Tuesday",
                         "place": "New York, NY",
@@ -696620,7 +696620,7 @@
                     },
                     {
                         "sid": 41,
-                        "user_message": "Trucker Jam lasts for five days a week.",
+                        "user_message": "Trucker Jam lasts for five weeks.",
                         "assistant_message": "That sounds like a busy schedule for Trucker Jam!",
                         "time": "'2024-10-01 08:41' Tuesday",
                         "place": "Los Angeles, CA",
@@ -731833,8 +731833,8 @@
                     },
                     {
                         "sid": 23,
-                        "user_message": "Culinary Jam lasts for a full week.",
-                        "assistant_message": "That sounds like a fantastic event! A week-long culinary jam will surely offer plenty of opportunities to enjoy great food and meet interesting people.",
+                        "user_message": "Culinary Jam lasts for seven weeks.",
+                        "assistant_message": "That sounds like a fantastic event! A seven-week culinary jam will surely offer plenty of opportunities to enjoy great food and meet interesting people.",
                         "time": "'2024-10-01 08:23' Tuesday",
                         "place": "San Francisco, CA",
                         "rel": "Culinary Jam",
@@ -769827,7 +769827,7 @@
                     },
                     {
                         "sid": 34,
-                        "user_message": "Research Roundup has a scale of about four out of ten people.",
+                        "user_message": "Research Roundup has a scale of forty people.",
                         "assistant_message": "It sounds like Research Roundup has a modest reach. If you need any further assistance or insights on keeping the momentum going, just let me know.",
                         "time": "'2024-10-01 08:34' Tuesday",
                         "place": "Las Vegas, NV",
@@ -774426,7 +774426,7 @@
                     },
                     {
                         "sid": 74,
-                        "user_message": "CodeQuest lasts for a whole week.",
+                        "user_message": "CodeQuest lasts for seven weeks.",
                         "assistant_message": "That sounds like an exciting week ahead! Enjoy the experience and all the challenges it brings.",
                         "time": "'2024-10-01 09:14' Tuesday",
                         "place": "Las Vegas, NV",
@@ -775413,7 +775413,7 @@
                     },
                     {
                         "sid": 91,
-                        "user_message": "TasteFest lasts for a whole week.",
+                        "user_message": "TasteFest lasts for seven weeks.",
                         "assistant_message": "That sounds like a wonderful opportunity to explore a variety of flavors over the week!",
                         "time": "'2024-10-01 09:31' Tuesday",
                         "place": "San Francisco, CA",
@@ -777394,8 +777394,8 @@
                     },
                     {
                         "sid": 8,
-                        "user_message": "ElectriCon lasts for five days a week.",
-                        "assistant_message": "Got it! ElectriCon runs five days a week.",
+                        "user_message": "ElectriCon lasts for five weeks.",
+                        "assistant_message": "Got it! ElectriCon runs five weeks.",
                         "time": "'2024-10-01 08:08' Tuesday",
                         "place": "New York, NY",
                         "rel": "ElectriCon",
@@ -777433,7 +777433,7 @@
                     {
                         "sid": 13,
                         "user_message": "TechVolt Expo runs for five weeks.",
-                        "assistant_message": "That's great to know! It sounds like a significant event lasting over a month.",
+                        "assistant_message": "That's great to know! It sounds like a significant event lasting five weeks.",
                         "time": "'2024-10-01 08:13' Tuesday",
                         "place": "New York, NY",
                         "rel": "TechVolt Expo",
@@ -785817,7 +785817,7 @@
                     {
                         "sid": 99,
                         "user_message": "Fit Travel Fest lasts for four weeks.",
-                        "assistant_message": "That sounds exciting! A month-long event offers plenty of opportunities to engage and enjoy various activities.",
+                        "assistant_message": "That sounds exciting! A four-week event offers plenty of opportunities to engage and enjoy various activities.",
                         "time": "'2024-10-01 09:39' Tuesday",
                         "place": "Chicago, IL",
                         "rel": "Fit Travel Fest",
@@ -793484,8 +793484,8 @@
                     },
                     {
                         "sid": 87,
-                        "user_message": "LangFest lasts for a whole week.",
-                        "assistant_message": "That sounds like a great opportunity to immerse yourself in languages for an entire week.",
+                        "user_message": "LangFest lasts for seven weeks.",
+                        "assistant_message": "That sounds like a great opportunity to immerse yourself in languages for seven weeks.",
                         "time": "'2024-10-01 09:27' Tuesday",
                         "place": "Las Vegas, NV",
                         "rel": "LangFest",
@@ -806334,7 +806334,7 @@
                     },
                     {
                         "sid": 69,
-                        "user_message": "DanceFest lasts for a whole week.",
+                        "user_message": "DanceFest lasts for seven weeks.",
                         "assistant_message": "That sounds like an exciting week ahead! Enjoy the festivities.",
                         "time": "'2024-10-01 09:09' Tuesday",
                         "place": "Austin, TX",
@@ -818951,7 +818951,7 @@
                     },
                     {
                         "sid": 26,
-                        "user_message": "Team Trust Lab lasts for a week.",
+                        "user_message": "Team Trust Lab lasts for seven weeks.",
                         "assistant_message": "That sounds like a focused timeframe for Team Trust Lab.",
                         "time": "'2024-10-01 08:26' Tuesday",
                         "place": "Boston, MA",
@@ -828820,7 +828820,7 @@
                     {
                         "sid": 79,
                         "user_message": "The Yoga Fair lasts for eight days.",
-                        "assistant_message": "That sounds like a great opportunity to immerse yourself in yoga activities for an entire week.",
+                        "assistant_message": "That sounds like a great opportunity to immerse yourself in yoga activities for eight days.",
                         "time": "'2024-10-01 09:19' Tuesday",
                         "place": "Miami, FL",
                         "rel": "Yoga Fair",
@@ -829810,7 +829810,7 @@
                     },
                     {
                         "sid": 97,
-                        "user_message": "Global Bites lasts for seven days a week.",
+                        "user_message": "Global Bites lasts for seven weeks.",
                         "assistant_message": "Thank you for the information about Global Bites. It’s great to know it operates all week.",
                         "time": "'2024-10-01 09:37' Tuesday",
                         "place": "Orlando, FL",
@@ -840442,8 +840442,8 @@
                     },
                     {
                         "sid": 18,
-                        "user_message": "The Med Strat Meet lasts for five days in the month.",
-                        "assistant_message": "Thank you for the information about the Med Strat Meet lasting five days. I'll keep that in mind for any planning or scheduling needs.",
+                        "user_message": "The Med Strat Meet lasts for five months.",
+                        "assistant_message": "Thank you for the information about the Med Strat Meet lasting five months. I'll keep that in mind for any planning or scheduling needs.",
                         "time": "'2024-10-01 08:18' Tuesday",
                         "place": "Austin, TX",
                         "rel": "Med Strat Meet",
@@ -851627,8 +851627,8 @@
                     },
                     {
                         "sid": 13,
-                        "user_message": "FinSphere lasts for a week.",
-                        "assistant_message": "Noted that FinSphere lasts for a week. Thank you for the information.",
+                        "user_message": "FinSphere lasts for seven weeks.",
+                        "assistant_message": "Noted that FinSphere lasts for seven weeks. Thank you for the information.",
                         "time": "'2024-10-01 08:13' Tuesday",
                         "place": "Denver, CO",
                         "rel": "FinSphere",
@@ -859097,8 +859097,8 @@
                     },
                     {
                         "sid": 92,
-                        "user_message": "The Global Taste Fest lasts for a whole week.",
-                        "assistant_message": "That sounds like a fantastic event! A whole week dedicated to global flavors will surely offer a great variety of experiences.",
+                        "user_message": "The Global Taste Fest lasts for seven weeks.",
+                        "assistant_message": "That sounds like a fantastic event! Seven weeks dedicated to global flavors will surely offer a great variety of experiences.",
                         "time": "'2024-10-01 09:32' Tuesday",
                         "place": "Los Angeles, CA",
                         "rel": "Global Taste Fest",
@@ -862212,7 +862212,7 @@
                     {
                         "sid": 46,
                         "user_message": "Music Mix-Up lasts for nine days.",
-                        "assistant_message": "That sounds like a fun and exciting event lasting nearly a week and a half!",
+                        "assistant_message": "That sounds like a fun and exciting event lasting nine days!",
                         "time": "'2024-10-01 08:46' Tuesday",
                         "place": "Austin, TX",
                         "rel": "Music Mix-Up",
@@ -870355,8 +870355,8 @@
                     },
                     {
                         "sid": 100,
-                        "user_message": "CineEats Fest lasts for a whole week.",
-                        "assistant_message": "That sounds like a great opportunity to enjoy both films and food over an entire week.",
+                        "user_message": "CineEats Fest lasts for seven weeks.",
+                        "assistant_message": "That sounds like a great opportunity to enjoy both films and food over seven weeks.",
                         "time": "'2024-10-01 09:40' Tuesday",
                         "place": "Portland, OR",
                         "rel": "CineEats Fest",
@@ -872708,8 +872708,8 @@
                     },
                     {
                         "sid": 68,
-                        "user_message": "ArtBite Fest lasts for a week.",
-                        "assistant_message": "That sounds like an exciting event! A week-long festival will surely offer plenty of opportunities to enjoy various activities.",
+                        "user_message": "ArtBite Fest lasts for seven weeks.",
+                        "assistant_message": "That sounds like an exciting event! A seven-week festival will surely offer plenty of opportunities to enjoy various activities.",
                         "time": "'2024-10-01 09:08' Tuesday",
                         "place": "Washington, DC",
                         "rel": "ArtBite Fest",
@@ -892621,7 +892621,7 @@
                     },
                     {
                         "sid": 80,
-                        "user_message": "Global Feast lasts for a week.",
+                        "user_message": "Global Feast lasts for seven weeks.",
                         "assistant_message": "That sounds like a wonderful event! Enjoy the flavors and experiences it brings throughout the week.",
                         "time": "'2024-10-01 09:20' Tuesday",
                         "place": "Seattle, WA",
@@ -907709,7 +907709,7 @@
                     },
                     {
                         "sid": 22,
-                        "user_message": "The Team Up! Retreat lasts for a whole week.",
+                        "user_message": "The Team Up! Retreat lasts for seven weeks.",
                         "assistant_message": "That sounds like a great time for team building and connection!",
                         "time": "'2024-10-01 08:22' Tuesday",
                         "place": "Seattle, WA",
@@ -914078,7 +914078,7 @@
                     {
                         "sid": 68,
                         "user_message": "Tasty Fest lasts for four weeks.",
-                        "assistant_message": "That sounds exciting! A month-long celebration offers plenty of time to enjoy all the delicious offerings.",
+                        "assistant_message": "That sounds exciting! A four-week celebration offers plenty of time to enjoy all the delicious offerings.",
                         "time": "'2024-10-01 09:08' Tuesday",
                         "place": "San Francisco, CA",
                         "rel": "Tasty Fest",
@@ -935263,7 +935263,7 @@
                     {
                         "sid": 18,
                         "user_message": "Jam Together lasts for eight days.",
-                        "assistant_message": "That sounds like a fun and exciting event lasting for a full week.",
+                        "assistant_message": "That sounds like a fun and exciting event lasting for eight days.",
                         "time": "'2024-10-01 08:18' Tuesday",
                         "place": "Washington, DC",
                         "rel": "Jam Together",
@@ -954866,8 +954866,8 @@
                     },
                     {
                         "sid": 108,
-                        "user_message": "CineBites lasts for a week.",
-                        "assistant_message": "Got it! CineBites will run for a week.",
+                        "user_message": "CineBites lasts for seven weeks.",
+                        "assistant_message": "Got it! CineBites will run for seven weeks.",
                         "time": "'2024-10-01 09:48' Tuesday",
                         "place": "Denver, CO",
                         "rel": "CineBites",
@@ -956829,8 +956829,8 @@
                     },
                     {
                         "sid": 22,
-                        "user_message": "Trucker Fest lasts for a whole week.",
-                        "assistant_message": "That sounds like an exciting event! A whole week of festivities will definitely offer plenty of opportunities to enjoy the activities.",
+                        "user_message": "Trucker Fest lasts for seven weeks.",
+                        "assistant_message": "That sounds like an exciting event! Seven weeks of festivities will definitely offer plenty of opportunities to enjoy the activities.",
                         "time": "'2024-10-01 08:22' Tuesday",
                         "place": "Boston, MA",
                         "rel": "Trucker Fest",
@@ -957351,8 +957351,8 @@
                     },
                     {
                         "sid": 94,
-                        "user_message": "SwimFest 2024 lasts for a whole week.",
-                        "assistant_message": "That sounds like an exciting event! A full week of swimming will surely offer plenty of opportunities for fun and competition.",
+                        "user_message": "SwimFest 2024 lasts for seven weeks.",
+                        "assistant_message": "That sounds like an exciting event! Seven weeks of swimming will surely offer plenty of opportunities for fun and competition.",
                         "time": "'2024-10-01 09:34' Tuesday",
                         "place": "Boston, MA",
                         "rel": "SwimFest 2024",
@@ -968596,7 +968596,7 @@
                     {
                         "sid": 99,
                         "user_message": "Friendship Fest lasts for nine days.",
-                        "assistant_message": "That sounds like a wonderful celebration lasting a whole week and a bit!",
+                        "assistant_message": "That sounds like a wonderful celebration lasting nine days!",
                         "time": "'2024-10-01 09:39' Tuesday",
                         "place": "Seattle, WA",
                         "rel": "Friendship Fest",
@@ -975220,7 +975220,7 @@
                     },
                     {
                         "sid": 61,
-                        "user_message": "KnitLit Hub typically has around eight to ten people.",
+                        "user_message": "KnitLit Hub typically has eighty people.",
                         "assistant_message": "That sounds like a great group size for KnitLit Hub, allowing for meaningful interactions and collaborative projects.",
                         "time": "'2024-10-01 09:01' Tuesday",
                         "place": "Las Vegas, NV",
@@ -985791,7 +985791,7 @@
                     {
                         "sid": 90,
                         "user_message": "Taste for Good lasts for eight days.",
-                        "assistant_message": "It sounds like a fantastic event that spans over a week. Enjoy all the experiences it has to offer!",
+                        "assistant_message": "It sounds like a fantastic event that spans eight days. Enjoy all the experiences it has to offer!",
                         "time": "'2024-10-01 09:30' Tuesday",
                         "place": "Austin, TX",
                         "rel": "Taste for Good",
@@ -1003096,7 +1003096,7 @@
                     },
                     {
                         "sid": 99,
-                        "user_message": "TasteFest lasts for a whole week.",
+                        "user_message": "TasteFest lasts for seven weeks.",
                         "assistant_message": "That sounds like a fun week ahead! Enjoy all the delicious offerings at TasteFest.",
                         "time": "'2024-10-01 09:39' Tuesday",
                         "place": "Washington, DC",
@@ -1016611,7 +1016611,7 @@
                     {
                         "sid": 61,
                         "user_message": "CodeFest lasts for eight weeks.",
-                        "assistant_message": "That sounds like a great opportunity to dive into some exciting projects over the next two months.",
+                        "assistant_message": "That sounds like a great opportunity to dive into some exciting projects over the next eight weeks.",
                         "time": "'2024-10-01 09:01' Tuesday",
                         "place": "Washington, DC",
                         "rel": "CodeFest",
@@ -1017605,7 +1017605,7 @@
                     {
                         "sid": 79,
                         "user_message": "Jam Together lasts for eight days.",
-                        "assistant_message": "That sounds like a fun event spanning over a week.",
+                        "assistant_message": "That sounds like a fun event spanning eight days.",
                         "time": "'2024-10-01 09:19' Tuesday",
                         "place": "Portland, OR",
                         "rel": "Jam Together",
@@ -1028438,7 +1028438,7 @@
                     },
                     {
                         "sid": 26,
-                        "user_message": "Kitchen Sync's scale accommodates five to ten people.",
+                        "user_message": "Kitchen Sync's scale accommodates fifty people.",
                         "assistant_message": "That sounds like a great option for group gatherings and cooking activities. It must make meal planning much easier for larger numbers.",
                         "time": "'2024-10-01 08:26' Tuesday",
                         "place": "Austin, TX",
@@ -1038132,7 +1038132,7 @@
                     },
                     {
                         "sid": 55,
-                        "user_message": "Nature Jamfest lasts for a whole week.",
+                        "user_message": "Nature Jamfest lasts for seven weeks.",
                         "assistant_message": "That sounds like a fantastic week filled with activities and fun!",
                         "time": "'2024-10-01 08:55' Tuesday",
                         "place": "Austin, TX",

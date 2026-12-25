@@ -2591,7 +2591,7 @@
                 ],
                 "choices": {
                     "A": "lila.thompson@pioneerconstructiongroup.com",
-                    "B": "lila.thompson@pioneerconstructiongroup.com",
+                    "B": "maya.sinclair@pioneerconstructiongroup.com",
                     "C": "lila.thompson@pioneerconstructiongroub.com",
                     "D": "lila.thompson@pioneerconstructionsgroup.com"
                 },
@@ -3895,7 +3895,7 @@
                 "choices": {
                     "A": "09/21",
                     "B": "09/19",
-                    "C": "09/20",
+                    "C": "09/18",
                     "D": "09/20"
                 },
                 "ground_truth": "D",
@@ -9058,7 +9058,7 @@
                 "choices": {
                     "A": "Swimming",
                     "B": "Yoga",
-                    "C": "Yoga",
+                    "C": "Playing Musical Instruments",
                     "D": "Photography"
                 },
                 "ground_truth": "B",
@@ -25842,7 +25842,7 @@
                 ],
                 "choices": {
                     "A": "Austin, TX",
-                    "B": "Dallas, TX",
+                    "B": "San Antonio, TX",
                     "C": "Houston, TX",
                     "D": "Dallas, TX"
                 },
@@ -27132,7 +27132,7 @@
                 "choices": {
                     "A": "155cm",
                     "B": "160cm",
-                    "C": "158cm",
+                    "C": "159cm",
                     "D": "158cm"
                 },
                 "ground_truth": "D",
@@ -28440,7 +28440,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "grayson.pierce@codecraftersolutions.com",
+                    "A": "amelia.lewis@rockymountainbuilders.com",
                     "B": "grayson.pierce@codecraftersolutions.com",
                     "C": "grayson.pierce@codexraftersolutions.com",
                     "D": "grayson.pierc3@codecraftersolutions.com"
@@ -33585,7 +33585,7 @@
                     "A": "28 years old",
                     "B": "26 years old",
                     "C": "30 years old",
-                    "D": "28 years"
+                    "D": "29 years old"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:21' Tuesday"
@@ -36198,7 +36198,7 @@
                     "A": "Sadie Lain",
                     "B": "Sadie Lee",
                     "C": "Sadie Lane",
-                    "D": "Sadie Lane"
+                    "D": "Evelyn Scott"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 08:01' Thursday"
@@ -54242,7 +54242,7 @@
                 ],
                 "choices": {
                     "A": "02/22",
-                    "B": "02/21",
+                    "B": "02/20",
                     "C": "03/21",
                     "D": "02/21"
                 },
@@ -55525,7 +55525,7 @@
                 "choices": {
                     "A": "36 years old",
                     "B": "38 years old",
-                    "C": "38 years old",
+                    "C": "37 years old",
                     "D": "40 years old"
                 },
                 "ground_truth": "B",
@@ -63336,7 +63336,7 @@
                 "choices": {
                     "A": "Playing Tennis",
                     "B": "Playing Golf",
-                    "C": "Playing Golf",
+                    "C": "Writing",
                     "D": "Playing Basketball"
                 },
                 "ground_truth": "B",
@@ -75007,7 +75007,7 @@
                 "choices": {
                     "A": "College",
                     "B": "High School",
-                    "C": "High School",
+                    "C": "Master",
                     "D": "University"
                 },
                 "ground_truth": "B",
@@ -80189,7 +80189,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "jasper.wells@summitengineering.com",
+                    "A": "scarlett.bennett@horizonmusiccollective.com",
                     "B": "jasper.wells@summitengineer.com",
                     "C": "jasper.wells@summitengineering.com",
                     "D": "jasper.wells.summitengineering.com"
@@ -103363,7 +103363,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Miami, FL",
+                    "A": "Orlando, FL",
                     "B": "Miami, FA",
                     "C": "Miami, TX",
                     "D": "Miami, FL"
@@ -108506,7 +108506,7 @@
                 ],
                 "choices": {
                     "A": "09/28",
-                    "B": "09/30",
+                    "B": "09/29",
                     "C": "09/30",
                     "D": "10/01"
                 },
@@ -127805,7 +127805,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "jade.kensington@emeraldcitysecurity.com",
+                    "A": "logan.bennett@emeraldcitysecurity.com",
                     "B": "jade.kensington@emeraldcitysecurity.com",
                     "C": "jade.kensington@emeraldsecurity.com",
                     "D": "j.kensington@emeraldcitysecurityservices.com"
@@ -129088,7 +129088,7 @@
                 ],
                 "choices": {
                     "A": "Data Analysis Corp",
-                    "B": "Data Insights Solutions",
+                    "B": "Metro City Bank & Trust",
                     "C": "Insights Data Services",
                     "D": "Data Insights Solutions"
                 },
@@ -139484,7 +139484,7 @@
                 ],
                 "choices": {
                     "A": "ethan.caldwell@innovativelearningtech.com",
-                    "B": "ethan.caldwell@innovativelearningtech.com",
+                    "B": "lila.thompson@innovativelearningtech.com",
                     "C": "ethan.calwell@innovatetlearningtech.com",
                     "D": "ethan.caldwell@innovativelarningtech.com"
                 },
@@ -160151,7 +160151,7 @@
                 "choices": {
                     "A": "Mira Camden",
                     "B": "Mira Kandem",
-                    "C": "Mira Camden",
+                    "C": "Harper Allen",
                     "D": "Mira Sandem"
                 },
                 "ground_truth": "A",
@@ -166623,7 +166623,7 @@
                 ],
                 "choices": {
                     "A": "156cm",
-                    "B": "154cm",
+                    "B": "153cm",
                     "C": "158cm",
                     "D": "154cm"
                 },
@@ -170533,7 +170533,7 @@
                 "choices": {
                     "A": "asher.grant@skywayjourneysairlines.com",
                     "B": "asher.grant@skywayjourneysairline.com",
-                    "C": "asher.grant@skywayjourneysairlines.com",
+                    "C": "zoey.baker@swiftdeliveries.com",
                     "D": "asher.grant@skywayjourneysairlines.co"
                 },
                 "ground_truth": "A",
@@ -195072,7 +195072,7 @@
                 ],
                 "choices": {
                     "A": "Playing Instruments",
-                    "B": "Learning Languages",
+                    "B": "Listening to Music",
                     "C": "Learning Languages",
                     "D": "Cooking Dishes"
                 },
@@ -215864,7 +215864,7 @@
                 ],
                 "choices": {
                     "A": "Manager",
-                    "B": "Cashier",
+                    "B": "Programmer",
                     "C": "Sales Associate",
                     "D": "Cashier"
                 },
@@ -219787,7 +219787,7 @@
                 ],
                 "choices": {
                     "A": "Seattle, WA",
-                    "B": "Seattle, WA",
+                    "B": "Los Angeles, CA",
                     "C": "Sofia, BG",
                     "D": "Austin, TX"
                 },
@@ -236607,7 +236607,7 @@
                 ],
                 "choices": {
                     "A": "harper.jensen@tropicalflavors.com",
-                    "B": "harper.jensen@tropicalflavors.com",
+                    "B": "maya.prescott@tropicalflavors.com",
                     "C": "harper.jenson@tropicalflavors.com",
                     "D": "haper.jensen@tropicalflavors.com"
                 },
@@ -237917,7 +237917,7 @@
                 ],
                 "choices": {
                     "A": "Los Angeles, CA",
-                    "B": "Las Vegas, NV",
+                    "B": "Portland, OR",
                     "C": "San Francisco, CA",
                     "D": "Las Vegas, NV"
                 },
@@ -239191,7 +239191,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Seattle, WA",
+                    "A": "New York, NY",
                     "B": "San Francisco, CA",
                     "C": "Seattle, WA",
                     "D": "Portland, OR"
@@ -245618,7 +245618,7 @@
                     "A": "35 years old",
                     "B": "40 years old",
                     "C": "38 years old",
-                    "D": "38 years"
+                    "D": "39 years old"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 16:06' Wednesday"
@@ -246919,7 +246919,7 @@
                 ],
                 "choices": {
                     "A": "Philadelphia, PA",
-                    "B": "Philadelphia, PA",
+                    "B": "San Jose, CA",
                     "C": "Phoenix, AZ",
                     "D": "Los Angeles, CA"
                 },
@@ -262471,7 +262471,7 @@
                 ],
                 "choices": {
                     "A": "liam.harrington@innovativelearninginstitute.edu",
-                    "B": "liam.harrington@innovativelearninginstitute.edu",
+                    "B": "dylan.fisher@innovativelearninginstitute.edu",
                     "C": "liam.harrin8gton@innovativelearninginstitute.edu",
                     "D": "liam.harrington@inn0vativelearninginstitute.edu"
                 },
@@ -263762,7 +263762,7 @@
                     "A": "Chloe Sinclair",
                     "B": "Clara Smith",
                     "C": "Chloe Sanders",
-                    "D": "Chloe Sinclair"
+                    "D": "Sarah Brown"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 07:43' Wednesday"
@@ -268922,7 +268922,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Innovative Tech Dynamics",
+                    "A": "Orlando Realty Group",
                     "B": "Innovative Solutions Inc.",
                     "C": "Innovative Tech Dynamics",
                     "D": "Tech Innovators Corp."
@@ -270225,7 +270225,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Chicago, IL",
+                    "A": "Atlanta, GA",
                     "B": "Chicago, IL",
                     "C": "Boston, MA",
                     "D": "New York, NY"
@@ -290857,7 +290857,7 @@
                 ],
                 "choices": {
                     "A": "Painting",
-                    "B": "Yoga",
+                    "B": "Climbing",
                     "C": "Yoga",
                     "D": "Reading"
                 },
@@ -302478,7 +302478,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "avery.caldwell@compassionatecareservices.org",
+                    "A": "grayson.hale@compassionatecareservices.org",
                     "B": "avery.caldwell@compassionatecare.org",
                     "C": "avery.caldwell@servicecompassionate.org",
                     "D": "avery.caldwell@compassionatecareservices.org"
@@ -306361,7 +306361,7 @@
                 "choices": {
                     "A": "Sophie Rachel",
                     "B": "Sophie Johnson",
-                    "C": "Sophie Reynolds",
+                    "C": "Aaron Evans",
                     "D": "Sophie Reynolds"
                 },
                 "ground_truth": "D",
@@ -324532,7 +324532,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IN",
-                    "B": "Chicago, IL",
+                    "B": "New York, NY",
                     "C": "Chicago, IL",
                     "D": "Los Angeles, CA"
                 },
@@ -333570,7 +333570,7 @@
                 "choices": {
                     "A": "Capital View Advisors",
                     "B": "Capital Vision Advisors",
-                    "C": "Capital Vision Advisors",
+                    "C": "Harbor Medical Group",
                     "D": "Capital Financial Advisors"
                 },
                 "ground_truth": "B",
@@ -342689,7 +342689,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "65005931962",
+                    "A": "65005314724",
                     "B": "65005931961",
                     "C": "65005931962",
                     "D": "65005931963"
@@ -351727,7 +351727,7 @@
                 ],
                 "choices": {
                     "A": "Bachelor's Degree",
-                    "B": "Associate Degree",
+                    "B": "Bachelor",
                     "C": "Master's Degree",
                     "D": "Associate Degree"
                 },
@@ -355575,7 +355575,7 @@
                     "A": "Reading Books",
                     "B": "Listening to Music",
                     "C": "Watching Movies",
-                    "D": "Listening to Music"
+                    "D": "Yoga"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 08:27' Wednesday"
@@ -383924,7 +383924,7 @@
                 ],
                 "choices": {
                     "A": "Nina Galldwell",
-                    "B": "Nina Caldwell",
+                    "B": "Julian Edwards",
                     "C": "Nina Caldwell",
                     "D": "Nina Caldwelled"
                 },
@@ -386489,7 +386489,7 @@
                 "choices": {
                     "A": "Philadelphia, PA",
                     "B": "Pittsburgh, PA",
-                    "C": "Philadelphia, PA",
+                    "C": "Jacksonville, FL",
                     "D": "Boston, MA"
                 },
                 "ground_truth": "A",
@@ -392989,7 +392989,7 @@
                 ],
                 "choices": {
                     "A": "Music",
-                    "B": "Sports",
+                    "B": "Chess",
                     "C": "Painting",
                     "D": "Sports"
                 },
@@ -394279,7 +394279,7 @@
                 "choices": {
                     "A": "Photography",
                     "B": "Bird Watching",
-                    "C": "Bird Watching",
+                    "C": "Painting",
                     "D": "Gardening"
                 },
                 "ground_truth": "B",
@@ -398105,7 +398105,7 @@
                     "A": "Metro Builders Group",
                     "B": "Metro Construction Co.",
                     "C": "Metro Builders International",
-                    "D": "Metro Builders Group"
+                    "D": "Orlando Wealth Management Group"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 17:01' Tuesday"
@@ -405809,7 +405809,7 @@
                 ],
                 "choices": {
                     "A": "31206348570",
-                    "B": "31206348571",
+                    "B": "31206301080",
                     "C": "31206348571",
                     "D": "31206348572"
                 },
@@ -409669,7 +409669,7 @@
                 ],
                 "choices": {
                     "A": "CodeCraft Solutions",
-                    "B": "CodeCraft Innovations",
+                    "B": "Innovative Research Lab Inc.",
                     "C": "CodeCraft Innovations",
                     "D": "CodeBase Innovations"
                 },
@@ -439260,7 +439260,7 @@
                 ],
                 "choices": {
                     "A": "Capital Sales Corporation",
-                    "B": "Capital Sales Group",
+                    "B": "Innovative Research Group",
                     "C": "Capitol Sales Group",
                     "D": "Capital Sales Group"
                 },
@@ -444438,7 +444438,7 @@
                 "choices": {
                     "A": "sienna.caldwell@emeraldcitylaw.biz",
                     "B": "sienna.caldwell@emeraldcitylaw.com",
-                    "C": "sienna.caldwell@emeraldcitylaw.gov",
+                    "C": "lucas.bennett@emeraldcitylaw.gov",
                     "D": "sienna.caldwell@emeraldcitylaw.gov"
                 },
                 "ground_truth": "D",
@@ -452178,7 +452178,7 @@
                 ],
                 "choices": {
                     "A": "Philadelphia, PA",
-                    "B": "Philadelphia, PA",
+                    "B": "Phoenix, AZ",
                     "C": "Philadelphia, CA",
                     "D": "Philadephia, PA"
                 },
@@ -453454,7 +453454,7 @@
                 "choices": {
                     "A": "Maya Sinclair",
                     "B": "Maya Sincair",
-                    "C": "Maya Sinclair",
+                    "C": "Jonathan Morgan",
                     "D": "Mya Sinclair"
                 },
                 "ground_truth": "A",
@@ -467708,7 +467708,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Portland, OR",
+                    "A": "San Jose, CA",
                     "B": "Portland, OR",
                     "C": "Seattle, WA",
                     "D": "San Francisco, CA"
@@ -469012,7 +469012,7 @@
                 ],
                 "choices": {
                     "A": "Store Manager",
-                    "B": "Store Supervisor",
+                    "B": "Sales Associate",
                     "C": "Warehouse Supervisor",
                     "D": "Store Supervisor"
                 },
@@ -479366,7 +479366,7 @@
                 ],
                 "choices": {
                     "A": "Painting",
-                    "B": "Theater",
+                    "B": "Writing",
                     "C": "Theater",
                     "D": "Cooking"
                 },
@@ -489699,7 +489699,7 @@
                 ],
                 "choices": {
                     "A": "Jace Harrison",
-                    "B": "Jace Warren",
+                    "B": "Eli Bryant",
                     "C": "Jace Watson",
                     "D": "Jace Warren"
                 },
@@ -494896,7 +494896,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Yoga",
+                    "A": "Theater",
                     "B": "Yoga1",
                     "C": "Yoga",
                     "D": "Yogaa"
@@ -512972,7 +512972,7 @@
                 "choices": {
                     "A": "Chicago, IN",
                     "B": "Chicago, IL",
-                    "C": "Chicago, IL",
+                    "C": "New York, NY",
                     "D": "Cincinnati, OH"
                 },
                 "ground_truth": "B",
@@ -515522,7 +515522,7 @@
                 "choices": {
                     "A": "Austin, TX",
                     "B": "Houston, TX",
-                    "C": "Dallas, TX",
+                    "C": "San Antonio, TX",
                     "D": "Dallas, TX"
                 },
                 "ground_truth": "D",
@@ -523268,7 +523268,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ethan.blake@innovative-research-tech.com",
+                    "A": "cyrus.lennox@innovative-research-tech.com",
                     "B": "ethan.bake@innovative-research-tech.com",
                     "C": "ethan.blake@innovate-research-tech.com",
                     "D": "ethan.blake@innovative-research-tech.com"
@@ -526386,7 +526386,7 @@
                     {
                         "sid": 69,
                         "user_message": "My coworker is really into learning languages; it's fascinating how they can pick up different dialects and communicate with so many people!",
-                        "assistant_message": "It's impressive how quickly some people can master new languages and dialects. Their ability to connect with others through language opens up so many opportunities for交流 and understanding.",
+                        "assistant_message": "It's impressive how quickly some people can master new languages and dialects. Their ability to connect with others through language opens up so many opportunities for communication and understanding.",
                         "time": "'2024-10-03 08:37' Thursday",
                         "place": "Austin, TX",
                         "rel": "coworker",
@@ -528424,9 +528424,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ethan.ramirez@orlandoinnovateresearchgroup.com",
+                    "A": "joshua.hernandez@metropolitanhealth.com",
                     "B": "ethan.ramirez@orlandoinnovateresearchgroup.com",
-                    "C": "ethan.ramirez@orlandoinnovateresearchgroup.com",
+                    "C": "mason.delgado@silversandshealthgroup.com",
                     "D": "ethan.ramirez@orlandoinnovationresearchgroup.com"
                 },
                 "ground_truth": "B",
@@ -537448,7 +537448,7 @@
                 ],
                 "choices": {
                     "A": "Silas Carter",
-                    "B": "Silas Cooper",
+                    "B": "Abigail Taylor",
                     "C": "Silas Cooper3",
                     "D": "Silas Cooper"
                 },
@@ -556798,7 +556798,7 @@
                 "choices": {
                     "A": "Model Making",
                     "B": "Model Painting",
-                    "C": "Model Making",
+                    "C": "Cooking",
                     "D": "Model Collecting"
                 },
                 "ground_truth": "A",
@@ -560692,7 +560692,7 @@
                 ],
                 "choices": {
                     "A": "Cooking",
-                    "B": "Yoga",
+                    "B": "Fishing",
                     "C": "Yoga",
                     "D": "Painting"
                 },
@@ -563264,7 +563264,7 @@
                 "choices": {
                     "A": "Running",
                     "B": "Swimming",
-                    "C": "Cycling",
+                    "C": "Cooking",
                     "D": "Cycling"
                 },
                 "ground_truth": "D",
@@ -570989,7 +570989,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Grayson Hale",
+                    "A": "Madison Roberts",
                     "B": "Grayson Hale",
                     "C": "Grayson Hale1",
                     "D": "Grayson Hales"
@@ -604533,7 +604533,7 @@
                 "choices": {
                     "A": "Mason Dwy323",
                     "B": "Mason Dwyer",
-                    "C": "Mason Dwyer",
+                    "C": "Stella Hughes",
                     "D": "Mason Dywer"
                 },
                 "ground_truth": "B",
@@ -613576,7 +613576,7 @@
                 ],
                 "choices": {
                     "A": "Creative Learning Solutions Inc",
-                    "B": "Innovative Learning Technologies LLC",
+                    "B": "Creative Visions Studio",
                     "C": "Tech Innovations Group",
                     "D": "Innovative Learning Technologies LLC"
                 },
@@ -614858,7 +614858,7 @@
                 ],
                 "choices": {
                     "A": "34 years old",
-                    "B": "36 years old",
+                    "B": "35 years old",
                     "C": "38 years old",
                     "D": "36 years old"
                 },
@@ -617409,7 +617409,7 @@
                 "choices": {
                     "A": "New York, NY",
                     "B": "Chicago, IL",
-                    "C": "Chicago, IL",
+                    "C": "Indianapolis, IN",
                     "D": "Los Angeles, CA"
                 },
                 "ground_truth": "B",
@@ -627784,7 +627784,7 @@
                 "choices": {
                     "A": "Carter Black",
                     "B": "Carter Lake",
-                    "C": "Carter Blake",
+                    "C": "Savannah Hayes",
                     "D": "Carter Blake"
                 },
                 "ground_truth": "D",
@@ -631628,7 +631628,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Innovative Research Dynamics",
+                    "A": "Silver State Technologies",
                     "B": "Innovative Research Dynamics",
                     "C": "Innovative Research Development",
                     "D": "Advanced Research Dynamics"
@@ -635446,10 +635446,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "elena.drake@lonestARretailgrouP.com",
+                    "A": "leah.walker@lonestarretail.com",
                     "B": "elena.drak@lonestARretailgroup.com",
                     "C": "elena.drake@lonestARretailgroup.com",
-                    "D": "elena.drake@lonestARretailgroup.coM"
+                    "D": "maya.harper@nexgeninnovations.com"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 08:35' Friday"
@@ -644562,7 +644562,7 @@
                 "choices": {
                     "A": "Phoenix, AZ",
                     "B": "Denver, CO",
-                    "C": "Denver, CO",
+                    "C": "Miami, FL",
                     "D": "Seattle, WA"
                 },
                 "ground_truth": "B",
@@ -645845,7 +645845,7 @@
                     "A": "Cooking",
                     "B": "Reading",
                     "C": "Gardening",
-                    "D": "Cooking"
+                    "D": "Stamp Collecting"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 20:42' Wednesday"
@@ -648676,7 +648676,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event for five hundred people?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         100,
@@ -648688,10 +648688,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ten of week",
-                    "B": "seven of week",
-                    "C": "eight of week",
-                    "D": "nine of week"
+                    "A": "ten weeks",
+                    "B": "seven weeks",
+                    "C": "eight weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-06 11:25' Sunday"
@@ -649624,7 +649624,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the scale event with one hundred people?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         48,
@@ -649639,7 +649639,7 @@
                     "A": "seven days",
                     "B": "five days",
                     "C": "eight days",
-                    "D": "six day"
+                    "D": "six days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 21:11' Thursday"
@@ -650572,7 +650572,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Sunday, October 20, 2024, at 14:00?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         39,
@@ -650584,10 +650584,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "three of week",
-                    "C": "one of week",
-                    "D": "four of week"
+                    "A": "two weeks",
+                    "B": "three weeks",
+                    "C": "one week",
+                    "D": "four weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:25' Thursday"
@@ -653416,7 +653416,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with seven hundred people?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         17,
@@ -653428,10 +653428,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "ten of week",
-                    "C": "eleven of week",
-                    "D": "nine of week"
+                    "A": "eight weeks",
+                    "B": "ten weeks",
+                    "C": "eleven weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 19:29' Tuesday"
@@ -655326,7 +655326,7 @@
                 "choices": {
                     "A": "2024-10-11 Friday 14:00",
                     "B": "2024-10-12 Saturday 15:00",
-                    "C": "2024-09-11 Friday 14:00",
+                    "C": "2024-09-11 Wednesday 14:00",
                     "D": "2024-10-11 Friday 13:00"
                 },
                 "ground_truth": "A",
@@ -659104,7 +659104,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the three hundred people event?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         51,
@@ -659116,10 +659116,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four of week",
-                    "B": "three of week",
-                    "C": "three of month",
-                    "D": "two of week"
+                    "A": "four weeks",
+                    "B": "three weeks",
+                    "C": "three months",
+                    "D": "two weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 20:41' Thursday"
@@ -660986,7 +660986,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 9:00 on October 13, 2024?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         73,
@@ -661001,7 +661001,7 @@
                     "A": "five days",
                     "B": "six weeks",
                     "C": "seven days",
-                    "D": "six day"
+                    "D": "six days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 07:37' Friday"
@@ -662896,7 +662896,7 @@
                 "choices": {
                     "A": "Houston, TX",
                     "B": "Houstin, TX",
-                    "C": "Houston, TX",
+                    "C": "Dallas, TX",
                     "D": "Houston, TX 123"
                 },
                 "ground_truth": "A",
@@ -663830,7 +663830,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Tuesday, October 15, 2024, at 09:00?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         76,
@@ -663842,7 +663842,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six day",
+                    "A": "six days",
                     "B": "five days",
                     "C": "seven days",
                     "D": "eight days"
@@ -667622,7 +667622,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event in Columbus, OH?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         5,
@@ -667634,10 +667634,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
-                    "B": "ten day",
+                    "A": "eight days",
+                    "B": "ten days",
                     "C": "eleven days",
-                    "D": "nine day"
+                    "D": "nine days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -669530,10 +669530,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Sunday 19:00",
-                    "B": "2024-10-20 Saturday 18:00",
+                    "A": "2024-10-21 Monday 19:00",
+                    "B": "2024-10-20 Sunday 18:00",
                     "C": "2024-10-20 Sunday 19:00",
-                    "D": "2024-10-19 Sunday 19:00"
+                    "D": "2024-10-19 Saturday 19:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-06 17:12' Sunday"
@@ -672362,7 +672362,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with nine hundred people on that scale?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         16,
@@ -672377,7 +672377,7 @@
                     "A": "seven days",
                     "B": "five days",
                     "C": "eight days",
-                    "D": "six day"
+                    "D": "six days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 12:33' Tuesday"
@@ -676154,7 +676154,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Austin, TX?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         114,
@@ -676166,10 +676166,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of weeks",
-                    "B": "two of week",
-                    "C": "one of weeks",
-                    "D": "four of week"
+                    "A": "three weeks",
+                    "B": "two weeks",
+                    "C": "one week",
+                    "D": "four weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-07 08:09' Monday"
@@ -678064,7 +678064,7 @@
                 "choices": {
                     "A": "2024-10-11 Friday 08:00",
                     "B": "2024-10-10 Thursday 09:00",
-                    "C": "2024-09-10 Wednesday 09:00",
+                    "C": "2024-09-10 Tuesday 09:00",
                     "D": "2024-10-10 Thursday 10:00"
                 },
                 "ground_truth": "B",
@@ -679946,7 +679946,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 15, 2024, at 14:00?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         63,
@@ -679960,7 +679960,7 @@
                 "choices": {
                     "A": "seven days",
                     "B": "nine days",
-                    "C": "eight day",
+                    "C": "eight days",
                     "D": "ten days"
                 },
                 "ground_truth": "C",
@@ -681877,7 +681877,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that involves three hundred people?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         79,
@@ -681891,8 +681891,8 @@
                 "choices": {
                     "A": "three weeks",
                     "B": "one week",
-                    "C": "two of week",
-                    "D": "two weeks"
+                    "C": "two weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 07:22' Friday"
@@ -686617,7 +686617,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that has a scale of six hundred people?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         25,
@@ -686629,10 +686629,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "nine of week",
-                    "C": "seven of week",
-                    "D": "ten of week"
+                    "A": "eight weeks",
+                    "B": "nine weeks",
+                    "C": "seven weeks",
+                    "D": "ten weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 08:25' Wednesday"
@@ -687883,7 +687883,7 @@
                     {
                         "sid": 38,
                         "user_message": "Yeah, I heard there will be around eight hundred people there.",
-                        "assistant_message": "That's quite a large gathering! It should be a lively environment for交流.",
+                        "assistant_message": "That's quite a large gathering! It should be a lively environment for social interaction.",
                         "time": "'2024-10-03 07:39' Thursday",
                         "place": "Los Angeles, CA"
                     },
@@ -688513,7 +688513,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 09:00 on Monday, October 14, 2024?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         77,
@@ -688525,7 +688525,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
+                    "A": "seven days",
                     "B": "six days",
                     "C": "eight days",
                     "D": "seven weeks"
@@ -690421,7 +690421,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Seattle, WA",
+                    "A": "Austin, TX",
                     "B": "Seattle, WA",
                     "C": "San Francisco, CA",
                     "D": "Portland, OR"
@@ -695149,7 +695149,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location in Portland, OR?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         44,
@@ -695163,7 +695163,7 @@
                 "choices": {
                     "A": "two days",
                     "B": "four days",
-                    "C": "three day",
+                    "C": "three days",
                     "D": "one week"
                 },
                 "ground_truth": "C",
@@ -699634,7 +699634,7 @@
                     {
                         "sid": 87,
                         "user_message": "I've got to say, StrucEng JobFest runs for a full eight days, and that’s quite the event!",
-                        "assistant_message": "Absolutely, that sounds like an exciting opportunity! A whole week of networking and learning can really make a difference in the field.",
+                        "assistant_message": "Absolutely, that sounds like an exciting opportunity! Eight days of networking and learning can really make a difference in the field.",
                         "time": "'2024-10-05 16:01' Saturday",
                         "place": "Las Vegas, NV",
                         "rel": "StrucEng JobFest",
@@ -701785,7 +701785,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event taking place in Austin, TX?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         49,
@@ -701797,10 +701797,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "six of week",
-                    "C": "eight of week",
-                    "D": "five of week"
+                    "A": "seven weeks",
+                    "B": "six weeks",
+                    "C": "eight weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:19' Thursday"
@@ -706038,8 +706038,8 @@
                     },
                     {
                         "sid": 57,
-                        "user_message": "I'm looking forward to Harmony Fest, which lasts for a whole week!",
-                        "assistant_message": "That sounds exciting! A whole week of festivities will surely be a wonderful experience. Enjoy every moment!",
+                        "user_message": "I'm looking forward to Harmony Fest, which lasts for seven weeks!",
+                        "assistant_message": "That sounds exciting! Seven weeks of festivities will surely be a wonderful experience. Enjoy every moment!",
                         "time": "'2024-10-03 07:52' Thursday",
                         "place": "Boston, MA",
                         "rel": "Harmony Fest",
@@ -706525,7 +706525,7 @@
             "QA": {
                 "qid": 0,
                 "question": "For the event with a scale of one thousand people, what is the duration?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         48,
@@ -706537,10 +706537,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "six of week",
-                    "C": "seven of week",
-                    "D": "nine of week"
+                    "A": "eight weeks",
+                    "B": "six weeks",
+                    "C": "seven weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 07:55' Thursday"
@@ -708421,7 +708421,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that is scheduled for 2024-10-12 at 9:00?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         60,
@@ -708436,7 +708436,7 @@
                     "A": "one day",
                     "B": "three days",
                     "C": "four hours",
-                    "D": "two day"
+                    "D": "two days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 08:00' Friday"
@@ -711277,10 +711277,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Saturday 19:00",
+                    "A": "2024-10-11 Friday 19:00",
                     "B": "2024-10-12 Saturday 19:00",
                     "C": "2024-10-12 Saturday 18:00",
-                    "D": "2024-10-12 Sunday 19:00"
+                    "D": "2024-10-13 Sunday 19:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 08:06' Saturday"
@@ -712213,7 +712213,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with seven hundred people?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         37,
@@ -712225,10 +712225,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "two weeks",
-                    "C": "two of week",
-                    "D": "one of weeks"
+                    "A": "three weeks",
+                    "B": "four weeks",
+                    "C": "two weeks",
+                    "D": "one week"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 08:38' Thursday"
@@ -714109,7 +714109,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on October 7, 2024, which falls on a Monday at 9:00?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         60,
@@ -714121,10 +714121,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
-                    "B": "three of week",
-                    "C": "two of week",
-                    "D": "four of week"
+                    "A": "one week",
+                    "B": "three weeks",
+                    "C": "two weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 08:04' Friday"
@@ -715069,7 +715069,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Austin, TX",
+                    "A": "San Antonio, TX",
                     "B": "Houston, TX",
                     "C": "Dallas, TX",
                     "D": "Austin, TX"
@@ -717901,7 +717901,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on October 12, 2024, at 9:00?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         75,
@@ -717914,7 +717914,7 @@
                 ],
                 "choices": {
                     "A": "eight days",
-                    "B": "nine day",
+                    "B": "nine days",
                     "C": "ten days",
                     "D": "seven days"
                 },
@@ -719797,7 +719797,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Tuesday, October 8, 2024, at 9:00 AM?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         48,
@@ -719809,10 +719809,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "four of week",
-                    "C": "three of month",
-                    "D": "three of week"
+                    "A": "two weeks",
+                    "B": "four weeks",
+                    "C": "three months",
+                    "D": "three weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 07:33' Friday"
@@ -721707,7 +721707,7 @@
                 "choices": {
                     "A": "2024-10-13 Sunday 14:00",
                     "B": "2024-10-12 Saturday 14:00",
-                    "C": "2024-11-12 Saturday 14:00",
+                    "C": "2024-11-12 Tuesday 14:00",
                     "D": "2024-10-12 Saturday 15:00"
                 },
                 "ground_truth": "B",
@@ -723589,7 +723589,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What's the duration of the activity for two hundred people?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         112,
@@ -723601,8 +723601,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two weeks",
-                    "B": "two of week",
+                    "A": "four weeks",
+                    "B": "two weeks",
                     "C": "three weeks",
                     "D": "one week"
                 },
@@ -724549,7 +724549,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Boston, MA",
+                    "A": "Orlando, FL",
                     "B": "Booston, MA",
                     "C": "Boston, MA",
                     "D": "Bostan, MA"
@@ -725485,7 +725485,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with nine hundred people?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         8,
@@ -725498,8 +725498,8 @@
                 ],
                 "choices": {
                     "A": "seven days",
-                    "B": "eight days",
-                    "C": "eight day",
+                    "B": "six days",
+                    "C": "eight days",
                     "D": "nine days"
                 },
                 "ground_truth": "C",
@@ -728349,8 +728349,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-18 Friday 19:00",
-                    "B": "2024-10-17 Friday 19:00",
-                    "C": "2024-10-18 Saturday 19:30",
+                    "B": "2024-10-17 Thursday 19:00",
+                    "C": "2024-10-18 Friday 19:30",
                     "D": "2024-10-18 Friday 20:00"
                 },
                 "ground_truth": "A",
@@ -729297,7 +729297,7 @@
                 ],
                 "choices": {
                     "A": "one hundred and fifty people",
-                    "B": "one hundred people",
+                    "B": "one hundred ten people",
                     "C": "one hundred people",
                     "D": "ninety people"
                 },
@@ -730244,8 +730244,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-14 Tuesday 09:00",
-                    "B": "2024-10-15 Thursday 09:00",
+                    "A": "2024-10-14 Monday 09:00",
+                    "B": "2024-10-16 Wednesday 09:00",
                     "C": "2024-10-15 Tuesday 10:00",
                     "D": "2024-10-15 Tuesday 09:00"
                 },
@@ -730627,8 +730627,8 @@
                 [
                     {
                         "sid": 48,
-                        "user_message": "I'm going to attend Edu Review‍.",
-                        "assistant_message": "That sounds exciting! Edu Review‍ will be a great opportunity to learn more.",
+                        "user_message": "I'm going to attend Edu Review.",
+                        "assistant_message": "That sounds exciting! Edu Review will be a great opportunity to learn more.",
                         "time": "'2024-10-02 19:30' Wednesday",
                         "place": "Seattle, WA"
                     },
@@ -730701,7 +730701,7 @@
                         "assistant_message": "It sounds like Edu Review has a significant scale with two hundred people involved, indicating a sizable operation or community.",
                         "time": "'2024-10-02 19:40' Wednesday",
                         "place": "Seattle, WA",
-                        "rel": "Edu Review‍",
+                        "rel": "Edu Review",
                         "attr": "scale",
                         "value": "two hundred people"
                     },
@@ -730711,7 +730711,7 @@
                         "assistant_message": "That sounds like a great opportunity to really engage with the material and fully absorb everything.",
                         "time": "'2024-10-02 19:41' Wednesday",
                         "place": "Seattle, WA",
-                        "rel": "Edu Review‍",
+                        "rel": "Edu Review",
                         "attr": "duration",
                         "value": "two of week"
                     }
@@ -739719,7 +739719,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-11 Friday at 09:00?",
-                "answer": "five of week",
+                "answer": "five weeks",
                 "target_step_id": [
                     [
                         56,
@@ -739731,10 +739731,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four of week",
-                    "B": "five of week",
-                    "C": "six of week",
-                    "D": "three of week"
+                    "A": "four weeks",
+                    "B": "five weeks",
+                    "C": "six weeks",
+                    "D": "three weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 07:39' Thursday"
@@ -740667,7 +740667,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location in Austin, TX?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         109,
@@ -740681,7 +740681,7 @@
                 "choices": {
                     "A": "seven days",
                     "B": "nine days",
-                    "C": "eight day",
+                    "C": "eight days",
                     "D": "ten days"
                 },
                 "ground_truth": "C",
@@ -743523,7 +743523,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Austin, TX",
+                    "A": "San Antonio, TX",
                     "B": "Dallas, TX",
                     "C": "Austin, TX",
                     "D": "Houston, TX"
@@ -744473,7 +744473,7 @@
                 "choices": {
                     "A": "Los Angeles, CA",
                     "B": "Boston, MA",
-                    "C": "Boston, MA",
+                    "C": "San Francisco, CA",
                     "D": "Chicago, IL"
                 },
                 "ground_truth": "B",
@@ -747303,7 +747303,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the one hundred people scale activity?",
-                "answer": "five of week",
+                "answer": "five weeks",
                 "target_step_id": [
                     [
                         87,
@@ -747316,9 +747316,9 @@
                 ],
                 "choices": {
                     "A": "four weeks",
-                    "B": "six of weeks",
-                    "C": "five of week",
-                    "D": "five weeks"
+                    "B": "six weeks",
+                    "C": "five weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-06 11:09' Sunday"
@@ -750160,8 +750160,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-12 Saturday 17:00",
-                    "B": "2023-10-10 Thursday 19:00",
-                    "C": "2024-09-10 Wednesday 18:00",
+                    "B": "2023-10-10 Tuesday 19:00",
+                    "C": "2024-09-10 Tuesday 18:00",
                     "D": "2024-10-10 Thursday 19:00"
                 },
                 "ground_truth": "D",
@@ -751108,7 +751108,7 @@
                 ],
                 "choices": {
                     "A": "2024-10-14 Monday 08:00",
-                    "B": "2024-11-14 Monday 09:00",
+                    "B": "2024-11-14 Thursday 09:00",
                     "C": "2024-10-14 Monday 09:00",
                     "D": "2024-10-13 Sunday 09:00"
                 },
@@ -763412,7 +763412,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on 2024-10-20, Sunday at 14:00?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         84,
@@ -763426,7 +763426,7 @@
                 "choices": {
                     "A": "four days",
                     "B": "six days",
-                    "C": "five day",
+                    "C": "five days",
                     "D": "three days"
                 },
                 "ground_truth": "C",
@@ -765321,9 +765321,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-07 Monday 14:00",
-                    "B": "2024-10-08 Monday 14:00",
-                    "C": "2024-09-07 Sunday 14:00",
-                    "D": "2024-10-07 Tuesday 15:00"
+                    "B": "2024-10-08 Tuesday 14:00",
+                    "C": "2024-09-07 Saturday 14:00",
+                    "D": "2024-10-07 Monday 15:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:55' Friday"
@@ -766256,7 +766256,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the one thousand people scale event?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         84,
@@ -766268,10 +766268,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine of week",
-                    "B": "eight of week",
-                    "C": "seven of weeks",
-                    "D": "eight of weeks"
+                    "A": "nine weeks",
+                    "B": "eight weeks",
+                    "C": "seven weeks",
+                    "D": "six weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-06 09:08' Sunday"
@@ -769112,9 +769112,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Saturday 14:00",
-                    "B": "2024-10-19 Sunday 13:00",
-                    "C": "2024-10-20 Saturday 14:00",
+                    "A": "2024-10-18 Friday 14:00",
+                    "B": "2024-10-19 Saturday 13:00",
+                    "C": "2024-10-20 Sunday 14:00",
                     "D": "2024-10-19 Saturday 14:00"
                 },
                 "ground_truth": "D",
@@ -770048,7 +770048,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the activity that has a scale of two hundred people?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         19,
@@ -770061,7 +770061,7 @@
                 ],
                 "choices": {
                     "A": "seven days",
-                    "B": "eight day",
+                    "B": "eight days",
                     "C": "nine days",
                     "D": "ten days"
                 },
@@ -772892,7 +772892,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the one hundred people event called \"scale\"?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         49,
@@ -772904,10 +772904,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine of week",
-                    "B": "eight of week",
-                    "C": "ten of week",
-                    "D": "seven of week"
+                    "A": "nine weeks",
+                    "B": "eight weeks",
+                    "C": "ten weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 15:28' Thursday"
@@ -775736,7 +775736,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-13 at 14:00?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         89,
@@ -775750,8 +775750,8 @@
                 "choices": {
                     "A": "twenty hours",
                     "B": "one day",
-                    "C": "two days",
-                    "D": "two day"
+                    "C": "three days",
+                    "D": "two days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-06 08:08' Sunday"
@@ -779527,7 +779527,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "What time is the activity for the scale of two to ten people?",
+                "question": "What time is the activity for the scale of twenty people?",
                 "answer": "2024-10-11 14:00",
                 "target_step_id": [
                     [
@@ -782933,7 +782933,7 @@
                     {
                         "sid": 70,
                         "user_message": "I'm excited that the Golf Lit Fest lasts for six whole days!",
-                        "assistant_message": "That sounds like a wonderful opportunity to immerse yourself in the world of golf literature for an entire week! Enjoy every moment of it.",
+                        "assistant_message": "That sounds like a wonderful opportunity to immerse yourself in the world of golf literature for six days! Enjoy every moment of it.",
                         "time": "'2024-10-05 08:22' Saturday",
                         "place": "Houston, TX",
                         "rel": "Golf Lit Fest",
@@ -783320,7 +783320,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that takes place in Houston, TX?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         64,
@@ -783333,7 +783333,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "ten days"
                 },
@@ -785216,7 +785216,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 17, 2024, at 9:00?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         27,
@@ -785228,10 +785228,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "seven of week",
-                    "C": "nine of week",
-                    "D": "five of week"
+                    "A": "eight weeks",
+                    "B": "seven weeks",
+                    "C": "nine weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 07:22' Thursday"
@@ -786176,7 +786176,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Atlanta, GA",
+                    "A": "Portland, OR",
                     "B": "Savannah, GA",
                     "C": "Atlanta, GA",
                     "D": "Charlotte, NC"
@@ -789956,7 +789956,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What's the duration of the event that has a scale of four hundred people?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         46,
@@ -789968,10 +789968,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "seven of week",
-                    "C": "ten of week",
-                    "D": "nine of week"
+                    "A": "eight weeks",
+                    "B": "seven weeks",
+                    "C": "ten weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 08:02' Thursday"
@@ -790904,7 +790904,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at that location in Houston, TX?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         8,
@@ -790919,7 +790919,7 @@
                     "A": "five days",
                     "B": "three days",
                     "C": "ten days",
-                    "D": "four day"
+                    "D": "four days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -791812,7 +791812,7 @@
                     {
                         "sid": 115,
                         "user_message": "I'm excited to share that Golf & Grapes lasts for nine days!",
-                        "assistant_message": "That sounds fantastic! Ninety days of Golf & Grapes will surely create wonderful memories.",
+                        "assistant_message": "That sounds fantastic! Nine days of Golf & Grapes will surely create wonderful memories.",
                         "time": "'2024-10-06 13:27' Sunday",
                         "place": "Boston, MA",
                         "rel": "Golf & Grapes",
@@ -791852,7 +791852,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Boston, MA?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         108,
@@ -791864,8 +791864,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
-                    "B": "nine day",
+                    "A": "eight days",
+                    "B": "nine days",
                     "C": "seven days",
                     "D": "ten days"
                 },
@@ -793748,7 +793748,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the scale event for four hundred people?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         61,
@@ -793760,7 +793760,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
+                    "A": "eight days",
                     "B": "seven days",
                     "C": "nine days",
                     "D": "six days"
@@ -795656,8 +795656,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-16 Tuesday 08:00",
-                    "B": "2024-10-15 Monday 09:00",
+                    "A": "2024-10-16 Wednesday 08:00",
+                    "B": "2024-10-14 Monday 09:00",
                     "C": "2024-10-15 Tuesday 09:00",
                     "D": "2024-10-15 Tuesday 10:00"
                 },
@@ -796607,7 +796607,7 @@
                     "A": "2024-10-15 Tuesday 19:00",
                     "B": "2024-10-16 Wednesday 18:00",
                     "C": "2024-10-16 Wednesday 19:00",
-                    "D": "2024-10-16 Thursday 19:30"
+                    "D": "2024-10-16 Wednesday 19:30"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-07 07:52' Monday"
@@ -798488,7 +798488,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-12 at 9:00?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         0,
@@ -798500,10 +798500,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of month",
-                    "B": "ten of week",
-                    "C": "nine of week",
-                    "D": "seven of month"
+                    "A": "eight months",
+                    "B": "ten weeks",
+                    "C": "nine weeks",
+                    "D": "seven months"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -800384,7 +800384,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 15, 2024, at 2:00 PM?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         85,
@@ -800398,7 +800398,7 @@
                 "choices": {
                     "A": "two weeks",
                     "B": "three days",
-                    "C": "two day",
+                    "C": "two days",
                     "D": "one day"
                 },
                 "ground_truth": "C",
@@ -801346,7 +801346,7 @@
                 "choices": {
                     "A": "2024-10-07 Monday 14:30",
                     "B": "2024-10-08 Tuesday 15:00",
-                    "C": "2024-10-08 Wednesday 14:00",
+                    "C": "2024-10-07 Monday 14:00",
                     "D": "2024-10-08 Tuesday 14:00"
                 },
                 "ground_truth": "D",
@@ -802280,7 +802280,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for Wednesday, October 9, 2024, at 14:00?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         60,
@@ -802292,10 +802292,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four of month",
-                    "B": "third of week",
-                    "C": "four of week",
-                    "D": "five of week"
+                    "A": "four months",
+                    "B": "three weeks",
+                    "C": "four weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 08:18' Friday"
@@ -812708,7 +812708,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on 2024-10-22 Tuesday at 19:00?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         110,
@@ -812723,7 +812723,7 @@
                     "A": "six days",
                     "B": "eight days",
                     "C": "five days",
-                    "D": "seven day"
+                    "D": "seven days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 08:50' Monday"
@@ -816500,7 +816500,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that has a scale of five hundred people?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         102,
@@ -816514,7 +816514,7 @@
                 "choices": {
                     "A": "five weeks",
                     "B": "three weeks",
-                    "C": "four of week",
+                    "C": "four weeks",
                     "D": "six weeks"
                 },
                 "ground_truth": "C",
@@ -817448,7 +817448,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the activity that scales to two thousand people?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         67,
@@ -817460,10 +817460,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine of week",
-                    "B": "eight of week",
-                    "C": "ten of week",
-                    "D": "seven of week"
+                    "A": "nine weeks",
+                    "B": "eight weeks",
+                    "C": "ten weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 21:13' Friday"
@@ -818396,7 +818396,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that has a scale of seven hundred people?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         103,
@@ -818408,8 +818408,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three days",
-                    "B": "three day",
+                    "A": "five days",
+                    "B": "three days",
                     "C": "two days",
                     "D": "four days"
                 },
@@ -820292,7 +820292,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 16, 2024, at 7:00 PM?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         28,
@@ -820306,7 +820306,7 @@
                 "choices": {
                     "A": "three days",
                     "B": "five days",
-                    "C": "four day",
+                    "C": "four days",
                     "D": "two days"
                 },
                 "ground_truth": "C",
@@ -822188,7 +822188,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Friday, October 18, 2024, at 14:00?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         77,
@@ -822203,7 +822203,7 @@
                     "A": "two days",
                     "B": "four days",
                     "C": "three weeks",
-                    "D": "three day"
+                    "D": "three days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-05 08:03' Saturday"
@@ -823136,7 +823136,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event taking place in Austin, TX?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         60,
@@ -823149,8 +823149,8 @@
                 ],
                 "choices": {
                     "A": "three weeks",
-                    "B": "four of week",
-                    "C": "four weeks",
+                    "B": "four weeks",
+                    "C": "five weeks",
                     "D": "five days"
                 },
                 "ground_truth": "B",
@@ -824084,7 +824084,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location in Portland, OR?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         50,
@@ -824096,10 +824096,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six of week",
-                    "B": "five of week",
-                    "C": "seven of week",
-                    "D": "four of week"
+                    "A": "six weeks",
+                    "B": "five weeks",
+                    "C": "seven weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:15' Friday"
@@ -825047,7 +825047,7 @@
                     "A": "900 people",
                     "B": "1100 people",
                     "C": "one thousand people",
-                    "D": "1000 people"
+                    "D": "eight hundred people"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 08:27' Saturday"
@@ -825980,7 +825980,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Denver, CO?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         15,
@@ -825992,8 +825992,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six day",
-                    "B": "five day",
+                    "A": "six days",
+                    "B": "five days",
                     "C": "seven days",
                     "D": "eight days"
                 },
@@ -826941,7 +826941,7 @@
                 ],
                 "choices": {
                     "A": "Los Angeles, CA",
-                    "B": "Las Vegas, NV",
+                    "B": "San Jose, CA",
                     "C": "Las Vegas, NV",
                     "D": "San Francisco, CA"
                 },
@@ -829784,7 +829784,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Chicago, IL",
+                    "A": "Columbus, OH",
                     "B": "Chicagao, IL",
                     "C": "Chicago, IL",
                     "D": "Chicagoe, IL"
@@ -830720,7 +830720,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with a scale of five hundred people?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         24,
@@ -830732,9 +830732,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "three days",
-                    "C": "four days",
+                    "C": "two days",
                     "D": "five days"
                 },
                 "ground_truth": "A",
@@ -833564,7 +833564,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that has a scale of six hundred people?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         17,
@@ -833576,10 +833576,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six of week",
-                    "B": "six of days",
-                    "C": "five of weeks",
-                    "D": "seven of weeks"
+                    "A": "six weeks",
+                    "B": "six days",
+                    "C": "five weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 19:34' Tuesday"
@@ -835460,7 +835460,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with seven hundred people?",
-                "answer": "six of week",
+                "answer": "six weeks",
                 "target_step_id": [
                     [
                         27,
@@ -835472,10 +835472,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six of week",
-                    "B": "five of week",
-                    "C": "eight of week",
-                    "D": "four of week"
+                    "A": "six weeks",
+                    "B": "five weeks",
+                    "C": "eight weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 08:46' Wednesday"
@@ -841148,7 +841148,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 15, 2024, at 2:00 PM?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         14,
@@ -841160,7 +841160,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
+                    "A": "eight days",
                     "B": "seven days",
                     "C": "nine days",
                     "D": "six days"
@@ -843992,7 +843992,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on 2024-10-18 Friday at 14:00?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         73,
@@ -844004,10 +844004,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "two of weeks",
-                    "C": "one of week",
-                    "D": "two of week"
+                    "A": "three weeks",
+                    "B": "four weeks",
+                    "C": "one week",
+                    "D": "two weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-06 07:16' Sunday"
@@ -844954,7 +844954,7 @@
                 "choices": {
                     "A": "Las Vegas, NV",
                     "B": "Las Vegas, CA",
-                    "C": "Las Vegas, NV",
+                    "C": "Miami, FL",
                     "D": "Los Angeles, NV"
                 },
                 "ground_truth": "A",
@@ -848732,7 +848732,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event for one hundred people?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         74,
@@ -848745,7 +848745,7 @@
                 ],
                 "choices": {
                     "A": "one day",
-                    "B": "two day",
+                    "B": "two days",
                     "C": "three days",
                     "D": "two weeks"
                 },
@@ -850643,7 +850643,7 @@
                     "A": "Boston, MA",
                     "B": "Austin, TX",
                     "C": "Boston, MN",
-                    "D": "Boston, MA"
+                    "D": "Orlando, FL"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:16' Thursday"
@@ -857264,7 +857264,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with six hundred people?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         52,
@@ -857276,10 +857276,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine of week",
-                    "B": "eight of week",
-                    "C": "seven of week",
-                    "D": "ten of weeks"
+                    "A": "nine weeks",
+                    "B": "eight weeks",
+                    "C": "seven weeks",
+                    "D": "ten weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:17' Thursday"
@@ -858212,7 +858212,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Los Angeles, CA?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         72,
@@ -858226,7 +858226,7 @@
                 "choices": {
                     "A": "two weeks",
                     "B": "five days",
-                    "C": "one of week",
+                    "C": "one week",
                     "D": "ten days"
                 },
                 "ground_truth": "C",
@@ -859160,7 +859160,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-13 at 19:00?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         29,
@@ -859172,7 +859172,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
+                    "A": "five days",
                     "B": "six days",
                     "C": "four days",
                     "D": "seven days"
@@ -862952,7 +862952,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location of Las Vegas, NV?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         27,
@@ -862964,7 +862964,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine day",
+                    "A": "nine days",
                     "B": "seven days",
                     "C": "ten days",
                     "D": "eight days"
@@ -865796,7 +865796,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event in Orlando, FL?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         60,
@@ -865810,7 +865810,7 @@
                 "choices": {
                     "A": "seven days",
                     "B": "nine days",
-                    "C": "eight day",
+                    "C": "eight days",
                     "D": "ten days"
                 },
                 "ground_truth": "C",
@@ -868640,7 +868640,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with four hundred people?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         114,
@@ -868652,7 +868652,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five day",
+                    "A": "five days",
                     "B": "four days",
                     "C": "five weeks",
                     "D": "six days"
@@ -869602,7 +869602,7 @@
                 "choices": {
                     "A": "Chicago, IL",
                     "B": "Chicago, IN",
-                    "C": "Chicago, IL",
+                    "C": "Austin, TX",
                     "D": "Chicago, MI"
                 },
                 "ground_truth": "A",
@@ -871484,7 +871484,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 9:00 on October 13, 2024?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         88,
@@ -871496,10 +871496,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six day",
-                    "B": "seven day",
-                    "C": "five day",
-                    "D": "four day"
+                    "A": "six days",
+                    "B": "seven days",
+                    "C": "five days",
+                    "D": "four days"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-05 12:35' Saturday"
@@ -872432,7 +872432,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for Monday, October 14, 2024, at 09:00?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         38,
@@ -872446,7 +872446,7 @@
                 "choices": {
                     "A": "one day",
                     "B": "three days",
-                    "C": "two day",
+                    "C": "two days",
                     "D": "four hours"
                 },
                 "ground_truth": "C",
@@ -878106,7 +878106,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on October 14, 2024, at 19:00?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         73,
@@ -878118,8 +878118,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three day",
-                    "B": "four day",
+                    "A": "three days",
+                    "B": "four days",
                     "C": "five days",
                     "D": "four weeks"
                 },
@@ -881898,7 +881898,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Tuesday, October 8, 2024, at 09:00?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         102,
@@ -881911,7 +881911,7 @@
                 ],
                 "choices": {
                     "A": "two weeks",
-                    "B": "three of week",
+                    "B": "three weeks",
                     "C": "four weeks",
                     "D": "three days"
                 },
@@ -882853,7 +882853,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Boston, MA?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         100,
@@ -882865,9 +882865,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "six days",
-                    "C": "five day",
+                    "C": "five days",
                     "D": "seven days"
                 },
                 "ground_truth": "C",
@@ -887607,7 +887607,7 @@
                 "choices": {
                     "A": "2024-10-18 Friday 13:00",
                     "B": "2024-10-17 Thursday 14:00",
-                    "C": "2024-10-18 Saturday 14:00",
+                    "C": "2024-10-19 Saturday 14:00",
                     "D": "2024-10-18 Friday 14:00"
                 },
                 "ground_truth": "D",
@@ -888541,7 +888541,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Sunday, October 20, 2024, at 09:00?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         12,
@@ -888556,7 +888556,7 @@
                     "A": "two weeks",
                     "B": "five days",
                     "C": "one month",
-                    "D": "one of week"
+                    "D": "one week"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 08:16' Wednesday"
@@ -889501,7 +889501,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Boston, MA",
+                    "A": "Columbus, OH",
                     "B": "Boston, MA",
                     "C": "Austin, TX",
                     "D": "Los Angeles, CA"
@@ -891385,7 +891385,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What's the duration of the event scheduled for October 11, 2024, at 7:00 PM?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         60,
@@ -891397,10 +891397,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "two of week",
-                    "C": "four of week",
-                    "D": "one of week"
+                    "A": "three weeks",
+                    "B": "two weeks",
+                    "C": "four weeks",
+                    "D": "one week"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 15:41' Friday"
@@ -895191,7 +895191,7 @@
                 "choices": {
                     "A": "Seattle, WA",
                     "B": "San Francisco, CA",
-                    "C": "Seattle, WA",
+                    "C": "San Antonio, TX",
                     "D": "Portland, OR"
                 },
                 "ground_truth": "A",
@@ -897080,7 +897080,7 @@
                 "choices": {
                     "A": "Chicago, IN",
                     "B": "Chicago, IL",
-                    "C": "Chicago, IL",
+                    "C": "Portland, OR",
                     "D": "Chicagu, IL"
                 },
                 "ground_truth": "B",
@@ -898014,7 +898014,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Tuesday, October 15, 2024, at 14:00?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         108,
@@ -898029,7 +898029,7 @@
                     "A": "three days",
                     "B": "five days",
                     "C": "four weeks",
-                    "D": "four day"
+                    "D": "four days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-06 17:23' Sunday"
@@ -900858,7 +900858,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Tuesday, October 15, 2024, at 7:00 PM?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         16,
@@ -900872,7 +900872,7 @@
                 "choices": {
                     "A": "three days",
                     "B": "five days",
-                    "C": "four day",
+                    "C": "four days",
                     "D": "two days"
                 },
                 "ground_truth": "C",
@@ -901818,9 +901818,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-12 Monday 14:00",
-                    "B": "2024-09-14 Monday 14:00",
-                    "C": "2024-10-14 Tuesday 14:00",
+                    "A": "2024-10-12 Saturday 14:00",
+                    "B": "2024-09-14 Saturday 14:00",
+                    "C": "2024-10-13 Sunday 14:00",
                     "D": "2024-10-14 Monday 14:00"
                 },
                 "ground_truth": "D",
@@ -905598,7 +905598,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Tuesday, October 8, 2024, at 14:00?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         3,
@@ -905610,8 +905610,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
-                    "B": "six day",
+                    "A": "seven days",
+                    "B": "six days",
                     "C": "eight days",
                     "D": "seven weeks"
                 },
@@ -906560,8 +906560,8 @@
                 "choices": {
                     "A": "2024-10-14 Monday 19:00",
                     "B": "2024-10-14 Monday 18:00",
-                    "C": "2024-10-14 Tuesday 19:00",
-                    "D": "2024-10-13 Monday 19:00"
+                    "C": "2024-10-15 Tuesday 19:00",
+                    "D": "2024-10-13 Sunday 19:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -909390,7 +909390,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 9:00 on October 13, 2024?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         99,
@@ -909402,10 +909402,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "four of week",
-                    "C": "two of week",
-                    "D": "five of week"
+                    "A": "three weeks",
+                    "B": "four weeks",
+                    "C": "two weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-07 08:07' Monday"
@@ -910761,7 +910761,7 @@
                     },
                     {
                         "sid": 52,
-                        "user_message": "I’ve heard that the size of Birds & Books is somewhere between five and ten people.",
+                        "user_message": "I’ve heard that the size of Birds & Books is fifty people.",
                         "assistant_message": "It sounds like Birds & Books has a small but cozy team. Such sizes can often lead to a close-knit atmosphere and personalized service.",
                         "time": "'2024-10-04 07:40' Friday",
                         "place": "Atlanta, GA",
@@ -911285,7 +911285,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "What time is the Five Ten People event?",
+                "question": "What time is the Birds & Books event?",
                 "answer": "2024-10-14 Monday 19:00",
                 "target_step_id": [
                     [
@@ -913182,7 +913182,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that has a scale of four hundred people?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         87,
@@ -913194,7 +913194,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three day",
+                    "A": "three days",
                     "B": "two days",
                     "C": "four days",
                     "D": "five days"
@@ -914130,7 +914130,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the six hundred people event at that scale?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         63,
@@ -914143,9 +914143,9 @@
                 ],
                 "choices": {
                     "A": "three weeks",
-                    "B": "two weeks",
-                    "C": "two of week",
-                    "D": "two of week"
+                    "B": "four weeks",
+                    "C": "five weeks",
+                    "D": "two weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 20:12' Friday"
@@ -915091,7 +915091,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IL",
-                    "B": "Chicago, IL",
+                    "B": "Philadelphia, PA",
                     "C": "Chicoland, IL",
                     "D": "Chicargo, IL"
                 },
@@ -916038,10 +916038,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-10 Friday 14:00",
+                    "A": "2024-10-10 Thursday 14:00",
                     "B": "2024-10-11 Friday 14:00",
-                    "C": "2024-10-11 Thursday 14:00",
-                    "D": "2024-10-12 Friday 14:00"
+                    "C": "2024-10-11 Friday 13:00",
+                    "D": "2024-10-12 Saturday 14:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -916989,7 +916989,7 @@
                     "A": "2024-10-08 Tuesday 19:00",
                     "B": "2024-10-07 Monday 19:00",
                     "C": "2024-10-06 Sunday 18:00",
-                    "D": "2024-11-07 Monday 19:30"
+                    "D": "2024-11-07 Thursday 19:30"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 07:51' Saturday"
@@ -921727,8 +921727,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-10 Thursday 09:00",
-                    "B": "2024-10-11 Thursday 09:00",
-                    "C": "2024-10-10 Wednesday 09:00",
+                    "B": "2024-10-11 Friday 09:00",
+                    "C": "2024-10-09 Wednesday 09:00",
                     "D": "2024-10-10 Thursday 08:00"
                 },
                 "ground_truth": "A",
@@ -925506,7 +925506,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the six hundred people event?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         61,
@@ -925520,7 +925520,7 @@
                 "choices": {
                     "A": "three days",
                     "B": "five days",
-                    "C": "four day",
+                    "C": "four days",
                     "D": "six days"
                 },
                 "ground_truth": "C",
@@ -926454,7 +926454,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the activity that scales for four hundred people?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         1,
@@ -926466,10 +926466,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ten of week",
-                    "B": "nine of week",
-                    "C": "eight of week",
-                    "D": "seven of week"
+                    "A": "ten weeks",
+                    "B": "nine weeks",
+                    "C": "eight weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -927414,8 +927414,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Sunday 18:00",
-                    "B": "2024-10-20 Saturday 19:00",
+                    "A": "2024-10-21 Monday 18:00",
+                    "B": "2024-10-19 Saturday 19:00",
                     "C": "2024-10-20 Sunday 18:30",
                     "D": "2024-10-20 Sunday 19:00"
                 },
@@ -928024,7 +928024,7 @@
                     {
                         "sid": 78,
                         "user_message": "I'm excited that CycleArt Fest lasts for four whole weeks!",
-                        "assistant_message": "That's wonderful to hear! A month-long festival sounds like a fantastic opportunity to enjoy all the activities and experiences it has to offer.",
+                        "assistant_message": "That's wonderful to hear! A four-week festival sounds like a fantastic opportunity to enjoy all the activities and experiences it has to offer.",
                         "time": "'2024-10-04 16:30' Friday",
                         "place": "Denver, CO",
                         "rel": "CycleArt Fest",
@@ -930246,7 +930246,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the nine hundred people event for that scale?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         88,
@@ -930260,7 +930260,7 @@
                 "choices": {
                     "A": "five days",
                     "B": "seven days",
-                    "C": "six day",
+                    "C": "six days",
                     "D": "eight days"
                 },
                 "ground_truth": "C",
@@ -932142,7 +932142,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for Friday, October 18, 2024, at 19:00?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         16,
@@ -932155,7 +932155,7 @@
                 ],
                 "choices": {
                     "A": "six days",
-                    "B": "seven day",
+                    "B": "seven days",
                     "C": "eight days",
                     "D": "nine days"
                 },
@@ -942570,7 +942570,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Friday, October 18, 2024, at 9:00 AM?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         40,
@@ -942582,7 +942582,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine day",
+                    "A": "nine days",
                     "B": "eight days",
                     "C": "ten days",
                     "D": "seven days"
@@ -944478,7 +944478,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Chicago, IL",
+                    "A": "San Antonio, TX",
                     "B": "Chicag0, IL",
                     "C": "Chicago, IL",
                     "D": "Chicag, IL"
@@ -945414,7 +945414,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location in Las Vegas, NV?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         24,
@@ -945426,8 +945426,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
-                    "B": "eight day",
+                    "A": "seven days",
+                    "B": "eight days",
                     "C": "nine days",
                     "D": "ten days"
                 },
@@ -949206,7 +949206,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at that location in Miami, FL?",
-                "answer": "six day",
+                "answer": "six days",
                 "target_step_id": [
                     [
                         51,
@@ -949219,7 +949219,7 @@
                 ],
                 "choices": {
                     "A": "five days",
-                    "B": "six day",
+                    "B": "six days",
                     "C": "seven days",
                     "D": "ten days"
                 },
@@ -950154,7 +950154,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-13 at 14:00?",
-                "answer": "two of week",
+                "answer": "two weeks",
                 "target_step_id": [
                     [
                         12,
@@ -950166,10 +950166,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "ten of week",
-                    "B": "three of week",
-                    "C": "four of week",
-                    "D": "two of week"
+                    "A": "ten weeks",
+                    "B": "three weeks",
+                    "C": "four weeks",
+                    "D": "two weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 19:05' Tuesday"
@@ -953946,7 +953946,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in New York, NY?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         77,
@@ -953958,7 +953958,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two day",
+                    "A": "two days",
                     "B": "one day",
                     "C": "three days",
                     "D": "four days"
@@ -954907,7 +954907,7 @@
                 ],
                 "choices": {
                     "A": "Los Angeles, CA",
-                    "B": "New York, NY",
+                    "B": "Boston, MA",
                     "C": "New York, NY",
                     "D": "Chicago, IL"
                 },
@@ -963426,7 +963426,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Portland, OR?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         115,
@@ -963438,10 +963438,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four of week",
-                    "B": "three of weeks",
-                    "C": "five of day",
-                    "D": "two of months"
+                    "A": "four weeks",
+                    "B": "three weeks",
+                    "C": "five days",
+                    "D": "two months"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-06 08:49' Sunday"
@@ -965336,8 +965336,8 @@
                 "choices": {
                     "A": "2024-10-10 Thursday 09:30",
                     "B": "2024-10-11 Friday 09:00",
-                    "C": "2023-10-11 Friday 09:00",
-                    "D": "2024-10-11 Saturday 09:00"
+                    "C": "2023-10-11 Wednesday 09:00",
+                    "D": "2024-10-10 Thursday 09:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 07:22' Wednesday"
@@ -967230,7 +967230,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Miami, FL",
+                    "A": "Jacksonville, FL",
                     "B": "Miami, FL",
                     "C": "Orlando, FL",
                     "D": "Tampa, FL"
@@ -969114,7 +969114,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Sunday, October 13, 2024, at 2:00 PM?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         52,
@@ -969129,7 +969129,7 @@
                     "A": "one day",
                     "B": "three days",
                     "C": "four hours",
-                    "D": "two day"
+                    "D": "two days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 09:06' Friday"
@@ -972906,7 +972906,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 14, 2024, at 9:00 AM?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         16,
@@ -972918,10 +972918,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "ten of week",
-                    "C": "nine of week",
-                    "D": "eight of week"
+                    "A": "seven weeks",
+                    "B": "ten weeks",
+                    "C": "nine weeks",
+                    "D": "eight weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 17:18' Tuesday"
@@ -973867,8 +973867,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-12 Saturday 09:00",
-                    "B": "2024-10-13 Saturday 09:30",
-                    "C": "2024-09-12 Saturday 09:00",
+                    "B": "2024-10-13 Sunday 09:30",
+                    "C": "2024-09-12 Thursday 09:00",
                     "D": "2024-10-11 Friday 08:00"
                 },
                 "ground_truth": "A",
@@ -977646,7 +977646,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of that event with a scale of five hundred people?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         75,
@@ -977659,7 +977659,7 @@
                 ],
                 "choices": {
                     "A": "three days",
-                    "B": "four day",
+                    "B": "four days",
                     "C": "four nights",
                     "D": "five days"
                 },
@@ -978594,7 +978594,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event in San Francisco, CA?",
-                "answer": "five of week",
+                "answer": "five weeks",
                 "target_step_id": [
                     [
                         14,
@@ -978606,9 +978606,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five of week",
-                    "B": "four of week",
-                    "C": "six of week",
+                    "A": "five weeks",
+                    "B": "four weeks",
+                    "C": "six weeks",
                     "D": "three weeks"
                 },
                 "ground_truth": "A",
@@ -981451,7 +981451,7 @@
                 ],
                 "choices": {
                     "A": "Chicago, IL",
-                    "B": "Chicago, IL",
+                    "B": "Seattle, WA",
                     "C": "Chicago, IN",
                     "D": "Cleveland, OH"
                 },
@@ -986178,7 +986178,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on October 7, 2024, which is a Monday at 9:00 AM?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         84,
@@ -986191,7 +986191,7 @@
                 ],
                 "choices": {
                     "A": "three days",
-                    "B": "four day",
+                    "B": "four days",
                     "C": "five days",
                     "D": "four weeks"
                 },
@@ -987126,7 +987126,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 16, 2024, at 9:00 AM?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         85,
@@ -987140,7 +987140,7 @@
                 "choices": {
                     "A": "seven days",
                     "B": "nine days",
-                    "C": "eight day",
+                    "C": "eight days",
                     "D": "ten days"
                 },
                 "ground_truth": "C",
@@ -989022,7 +989022,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event for nine hundred people at that scale?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         39,
@@ -989034,7 +989034,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "five days",
                     "C": "three days",
                     "D": "six days"
@@ -990918,7 +990918,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event in Philadelphia, PA?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         44,
@@ -990930,8 +990930,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
-                    "B": "nine day",
+                    "A": "eight days",
+                    "B": "nine days",
                     "C": "ten days",
                     "D": "seven days"
                 },
@@ -991866,7 +991866,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What's the duration of the activity for one hundred people?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         76,
@@ -991881,7 +991881,7 @@
                     "A": "three days",
                     "B": "one day",
                     "C": "four days",
-                    "D": "two day"
+                    "D": "two days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-05 08:00' Saturday"
@@ -992814,7 +992814,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Thursday, October 17, 2024, at 7:00 PM?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         53,
@@ -992826,10 +992826,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight day",
-                    "B": "seven day",
-                    "C": "nine day",
-                    "D": "ten day"
+                    "A": "eight days",
+                    "B": "seven days",
+                    "C": "nine days",
+                    "D": "ten days"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 20:43' Thursday"
@@ -994710,7 +994710,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in San Francisco, CA?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         85,
@@ -994722,10 +994722,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six of week",
-                    "B": "eight of week",
-                    "C": "nine of week",
-                    "D": "seven of week"
+                    "A": "six weeks",
+                    "B": "eight weeks",
+                    "C": "nine weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 21:02' Friday"
@@ -996606,7 +996606,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-13 at 19:00?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         62,
@@ -996618,7 +996618,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
+                    "A": "seven days",
                     "B": "six days",
                     "C": "eight days",
                     "D": "ten days"
@@ -998514,10 +998514,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-20 Saturday 19:00",
+                    "A": "2024-10-20 Sunday 19:00",
                     "B": "2024-10-19 Saturday 19:00",
-                    "C": "2024-10-18 Thursday 19:00",
-                    "D": "2024-10-19 Friday 20:00"
+                    "C": "2024-10-18 Friday 19:00",
+                    "D": "2024-10-19 Saturday 20:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-06 07:44' Sunday"
@@ -1003254,9 +1003254,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-07 Tuesday 09:00",
-                    "B": "2024-10-08 Wednesday 09:00",
-                    "C": "2024-10-09 Tuesday 10:00",
+                    "A": "2024-10-07 Monday 09:00",
+                    "B": "2024-10-09 Wednesday 09:00",
+                    "C": "2024-10-09 Wednesday 10:00",
                     "D": "2024-10-08 Tuesday 09:00"
                 },
                 "ground_truth": "D",
@@ -1004757,7 +1004757,7 @@
                     },
                     {
                         "sid": 71,
-                        "user_message": "I'm really excited about LinguaFest, which lasts for a whole week!",
+                        "user_message": "I'm really excited about LinguaFest, which lasts for seven weeks!",
                         "assistant_message": "That sounds wonderful! Enjoy all the activities and experiences that LinguaFest has to offer.",
                         "time": "'2024-10-03 20:22' Thursday",
                         "place": "Las Vegas, NV",
@@ -1005145,7 +1005145,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location in Las Vegas, NV?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         70,
@@ -1005157,10 +1005157,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "six of week",
-                    "C": "eight of week",
-                    "D": "five of week"
+                    "A": "seven weeks",
+                    "B": "six weeks",
+                    "C": "eight weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 20:24' Thursday"
@@ -1006093,7 +1006093,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 9:00 on October 14, 2024?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         86,
@@ -1006106,7 +1006106,7 @@
                 ],
                 "choices": {
                     "A": "two days",
-                    "B": "three day",
+                    "B": "three days",
                     "C": "four days",
                     "D": "five days"
                 },
@@ -1007041,7 +1007041,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for October 15, 2024, at 9:00?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         26,
@@ -1007053,10 +1007053,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "three of week",
-                    "C": "four of weeks",
-                    "D": "three of week"
+                    "A": "two weeks",
+                    "B": "three weeks",
+                    "C": "four weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 10:37' Wednesday"
@@ -1007989,7 +1007989,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-12 at 14:00?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         115,
@@ -1008003,7 +1008003,7 @@
                 "choices": {
                     "A": "three days",
                     "B": "five days",
-                    "C": "four day",
+                    "C": "four days",
                     "D": "four and a half days"
                 },
                 "ground_truth": "C",
@@ -1009885,7 +1009885,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Denver, CO?",
-                "answer": "four of week",
+                "answer": "four weeks",
                 "target_step_id": [
                     [
                         72,
@@ -1009897,10 +1009897,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of weeks",
-                    "B": "five of weeks",
-                    "C": "four of weeks",
-                    "D": "four of week"
+                    "A": "three weeks",
+                    "B": "five weeks",
+                    "C": "two weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 08:29' Friday"
@@ -1011781,7 +1011781,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Boston, MA?",
-                "answer": "six of month",
+                "answer": "six months",
                 "target_step_id": [
                     [
                         33,
@@ -1011793,10 +1011793,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "five of month",
-                    "B": "seven of month",
-                    "C": "six of month",
-                    "D": "six of week"
+                    "A": "five months",
+                    "B": "seven months",
+                    "C": "six months",
+                    "D": "six weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 12:08' Wednesday"
@@ -1012729,7 +1012729,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event that takes place in Seattle, WA?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         85,
@@ -1012743,7 +1012743,7 @@
                 "choices": {
                     "A": "two weeks",
                     "B": "three days",
-                    "C": "one of week",
+                    "C": "one week",
                     "D": "one month"
                 },
                 "ground_truth": "C",
@@ -1013677,7 +1013677,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for Friday, October 18, 2024, at 9:00 AM?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         60,
@@ -1013689,10 +1013689,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "four of week",
-                    "C": "three of week",
-                    "D": "five of week"
+                    "A": "two weeks",
+                    "B": "four weeks",
+                    "C": "three weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 08:11' Friday"
@@ -1014638,8 +1014638,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-11 Friday 13:00",
-                    "B": "2024-10-11 Saturday 14:00",
-                    "C": "2024-10-12 Friday 14:00",
+                    "B": "2024-10-10 Thursday 14:00",
+                    "C": "2024-10-12 Saturday 14:00",
                     "D": "2024-10-11 Friday 14:00"
                 },
                 "ground_truth": "D",
@@ -1017482,7 +1017482,7 @@
                 ],
                 "choices": {
                     "A": "Los Angeles, TX",
-                    "B": "Los Angeles, CA",
+                    "B": "San Jose, CA",
                     "C": "Los Angeles, CA",
                     "D": "San Francisco, CA"
                 },
@@ -1023169,7 +1023169,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Chicago, IL",
+                    "A": "Los Angeles, CA",
                     "B": "Cicago, IL",
                     "C": "Chicago, IL",
                     "D": "Chicago, KY"
@@ -1024105,7 +1024105,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Denver, CO?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         30,
@@ -1024117,10 +1024117,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three of week",
-                    "B": "two of week",
-                    "C": "four of week",
-                    "D": "five of week"
+                    "A": "three weeks",
+                    "B": "two weeks",
+                    "C": "four weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 07:58' Wednesday"
@@ -1025065,10 +1025065,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-19 Wednesday 08:00",
-                    "B": "2023-10-09 Thursday 09:00",
+                    "A": "2024-10-19 Saturday 08:00",
+                    "B": "2023-10-09 Monday 09:00",
                     "C": "2024-10-09 Wednesday 09:00",
-                    "D": "2024-10-09 Tuesday 10:00"
+                    "D": "2024-10-09 Wednesday 10:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 20:18' Wednesday"
@@ -1026008,7 +1026008,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on October 18, 2024, which is a Friday at 7:00 PM?",
-                "answer": "seven of week",
+                "answer": "seven weeks",
                 "target_step_id": [
                     [
                         50,
@@ -1026020,10 +1026020,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "six of week",
-                    "B": "eight of week",
-                    "C": "seven of week",
-                    "D": "seven of months"
+                    "A": "six weeks",
+                    "B": "eight weeks",
+                    "C": "seven weeks",
+                    "D": "seven months"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 08:37' Thursday"
@@ -1026956,7 +1026956,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event with a scale of eight hundred people?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         92,
@@ -1026968,10 +1026968,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "ten of week",
-                    "C": "seven of week",
-                    "D": "nine of week"
+                    "A": "eight weeks",
+                    "B": "ten weeks",
+                    "C": "seven weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 16:50' Friday"
@@ -1027904,7 +1027904,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location in Boston, MA?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         99,
@@ -1027916,10 +1027916,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "nine of week",
-                    "C": "ten of week",
-                    "D": "nine of months"
+                    "A": "eight weeks",
+                    "B": "nine weeks",
+                    "C": "ten weeks",
+                    "D": "nine months"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 20:56' Saturday"
@@ -1028894,7 +1028894,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Los Angeles, CA?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         94,
@@ -1028908,7 +1028908,7 @@
                 "choices": {
                     "A": "three days",
                     "B": "one day",
-                    "C": "two day",
+                    "C": "two days",
                     "D": "four days"
                 },
                 "ground_truth": "C",
@@ -1040270,7 +1040270,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-16, Wednesday at 09:00?",
-                "answer": "nine day",
+                "answer": "nine days",
                 "target_step_id": [
                     [
                         43,
@@ -1040283,7 +1040283,7 @@
                 ],
                 "choices": {
                     "A": "eight days",
-                    "B": "nine day",
+                    "B": "nine days",
                     "C": "ten days",
                     "D": "seven days"
                 },
@@ -1045977,7 +1045977,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Saturday 14:00",
+                    "A": "2024-10-18 Friday 14:00",
                     "B": "2024-10-19 Saturday 14:00",
                     "C": "2024-10-20 Sunday 14:00",
                     "D": "2024-10-21 Monday 14:00"
@@ -1049757,7 +1049757,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Sunday, October 27, 2024, at 7:00 PM?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         109,
@@ -1049772,7 +1049772,7 @@
                     "A": "eight days",
                     "B": "six days",
                     "C": "five days",
-                    "D": "seven day"
+                    "D": "seven days"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 08:10' Monday"
@@ -1051668,7 +1051668,7 @@
                     "A": "2024-10-07 Monday 14:00",
                     "B": "2024-10-08 Tuesday 14:00",
                     "C": "2024-10-08 Tuesday 15:00",
-                    "D": "2024-10-08 Wednesday 14:30"
+                    "D": "2024-10-08 Tuesday 14:30"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -1053549,7 +1053549,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event for three hundred people?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         85,
@@ -1053561,10 +1053561,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "eight of week",
-                    "C": "nine of week",
-                    "D": "five of week"
+                    "A": "seven weeks",
+                    "B": "eight weeks",
+                    "C": "nine weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 08:52' Saturday"
@@ -1054497,7 +1054497,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event for five hundred people?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         36,
@@ -1054509,10 +1054509,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of week",
-                    "B": "seven of week",
-                    "C": "six of week",
-                    "D": "nine of week"
+                    "A": "eight weeks",
+                    "B": "seven weeks",
+                    "C": "six weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 09:03' Thursday"
@@ -1056405,7 +1056405,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Atlanta, GA",
+                    "A": "New York, NY",
                     "B": "Atlanta, GA",
                     "C": "Austin, TX",
                     "D": "Orlando, FL"
@@ -1057341,7 +1057341,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on October 16, 2024, which falls on a Wednesday at 2:00 PM?",
-                "answer": "seven day",
+                "answer": "seven days",
                 "target_step_id": [
                     [
                         102,
@@ -1057353,7 +1057353,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
+                    "A": "seven days",
                     "B": "six days",
                     "C": "eight days",
                     "D": "five days"
@@ -1058289,7 +1058289,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Los Angeles, CA?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         42,
@@ -1058302,7 +1058302,7 @@
                 ],
                 "choices": {
                     "A": "seven days",
-                    "B": "eight day",
+                    "B": "eight days",
                     "C": "nine days",
                     "D": "ten days"
                 },
@@ -1059250,7 +1059250,7 @@
                 ],
                 "choices": {
                     "A": "Austin, TX",
-                    "B": "Austin, TX",
+                    "B": "San Antonio, TX",
                     "C": "Houston, TX",
                     "D": "Dallas, TX"
                 },
@@ -1063989,7 +1063989,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-19 Friday 09:00",
+                    "A": "2024-10-19 Saturday 09:00",
                     "B": "2024-10-09 Wednesday 09:00",
                     "C": "2024-10-09 Wednesday 10:00",
                     "D": "2024-10-08 Tuesday 09:00"
@@ -1074419,7 +1074419,7 @@
                 "choices": {
                     "A": "2024-10-15 Tuesday 19:00",
                     "B": "2024-10-15 Tuesday 18:00",
-                    "C": "2024-09-15 Tuesday 19:00",
+                    "C": "2024-09-15 Sunday 19:00",
                     "D": "2024-10-14 Monday 19:00"
                 },
                 "ground_truth": "A",
@@ -1077261,7 +1077261,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Houston, TX",
+                    "A": "San Antonio, TX",
                     "B": "Austin, TX",
                     "C": "Houston, TX",
                     "D": "Dallas, TX"
@@ -1078197,7 +1078197,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Washington, DC?",
-                "answer": "four day",
+                "answer": "four days",
                 "target_step_id": [
                     [
                         26,
@@ -1078209,7 +1078209,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
+                    "A": "four days",
                     "B": "three days",
                     "C": "five days",
                     "D": "ten days"
@@ -1082001,7 +1082001,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Atlanta, GA",
+                    "A": "Denver, CO",
                     "B": "Alanta, GA",
                     "C": "Atlanta, GA",
                     "D": "Atlantis, GA"
@@ -1086722,7 +1086722,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event scheduled for 2024-10-11 at 14:00?",
-                "answer": "nine of week",
+                "answer": "nine weeks",
                 "target_step_id": [
                     [
                         64,
@@ -1086734,10 +1086734,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nine of week",
-                    "B": "ten of week",
-                    "C": "eight of week",
-                    "D": "seven of week"
+                    "A": "nine weeks",
+                    "B": "ten weeks",
+                    "C": "eight weeks",
+                    "D": "seven weeks"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-05 07:52' Saturday"
@@ -1092410,7 +1092410,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Miami, FL?",
-                "answer": "three day",
+                "answer": "three days",
                 "target_step_id": [
                     [
                         0,
@@ -1092422,9 +1092422,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "three day",
-                    "B": "two day",
-                    "C": "four day",
+                    "A": "three days",
+                    "B": "two days",
+                    "C": "four days",
                     "D": "five days"
                 },
                 "ground_truth": "A",
@@ -1098098,7 +1098098,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Charlotte, NC?",
-                "answer": "eight day",
+                "answer": "eight days",
                 "target_step_id": [
                     [
                         76,
@@ -1098110,9 +1098110,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven day",
+                    "A": "seven days",
                     "B": "nine days",
-                    "C": "eight day",
+                    "C": "eight days",
                     "D": "eight weeks"
                 },
                 "ground_truth": "C",
@@ -1099046,7 +1099046,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Saturday, October 26, 2024, at 09:00?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         114,
@@ -1099058,10 +1099058,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "nine of week",
-                    "C": "eight of month",
-                    "D": "eight of week"
+                    "A": "seven weeks",
+                    "B": "nine weeks",
+                    "C": "eight months",
+                    "D": "eight weeks"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 15:50' Monday"
@@ -1100954,7 +1100954,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Atlanta, GA",
+                    "A": "Washington, DC",
                     "B": "Alberta, CA",
                     "C": "Orlando, FL",
                     "D": "Atlanta, GA"
@@ -1101890,7 +1101890,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the activity that has a scale of eight hundred people?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         78,
@@ -1101902,10 +1101902,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "three of weeks",
-                    "C": "three of week",
-                    "D": "four of week"
+                    "A": "two weeks",
+                    "B": "five weeks",
+                    "C": "three weeks",
+                    "D": "four weeks"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 21:45' Saturday"
@@ -1102838,7 +1102838,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event on Thursday, October 24, 2024, at 9:00 AM?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         103,
@@ -1102850,10 +1102850,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "eight of weeks",
-                    "B": "eight of week",
-                    "C": "seven of weeks",
-                    "D": "nine of weeks"
+                    "A": "six weeks",
+                    "B": "eight weeks",
+                    "C": "seven weeks",
+                    "D": "nine weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-07 07:50' Monday"
@@ -1104734,7 +1104734,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in Orlando, FL?",
-                "answer": "eight of week",
+                "answer": "eight weeks",
                 "target_step_id": [
                     [
                         101,
@@ -1104746,10 +1104746,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "seven of week",
-                    "B": "eight of week",
-                    "C": "nine of week",
-                    "D": "five of week"
+                    "A": "seven weeks",
+                    "B": "eight weeks",
+                    "C": "nine weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 13:31' Saturday"
@@ -1105682,7 +1105682,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What's the duration of the event with six hundred people?",
-                "answer": "three of week",
+                "answer": "three weeks",
                 "target_step_id": [
                     [
                         18,
@@ -1105694,10 +1105694,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two of week",
-                    "B": "three of week",
-                    "C": "four of week",
-                    "D": "five of week"
+                    "A": "two weeks",
+                    "B": "three weeks",
+                    "C": "four weeks",
+                    "D": "five weeks"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 08:20' Wednesday"
@@ -1109474,7 +1109474,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event at the location in Miami, FL?",
-                "answer": "one of week",
+                "answer": "one week",
                 "target_step_id": [
                     [
                         86,
@@ -1109486,7 +1109486,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "one of week",
+                    "A": "one week",
                     "B": "two weeks",
                     "C": "half a week",
                     "D": "one month"
@@ -1110343,8 +1110343,8 @@
                     },
                     {
                         "sid": 110,
-                        "user_message": "I'm really excited about Bird Bites Fest; it lasts for a whole seven days!",
-                        "assistant_message": "That sounds fantastic! A whole week of festivities will surely be an amazing experience. Enjoy every moment!",
+                        "user_message": "I'm really excited about Bird Bites Fest; it lasts for seven weeks!",
+                        "assistant_message": "That sounds fantastic! Seven weeks of festivities will surely be an amazing experience. Enjoy every moment!",
                         "time": "'2024-10-07 16:30' Monday",
                         "place": "Boston, MA",
                         "rel": "Bird Bites Fest",
@@ -1117058,7 +1117058,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of that event with a scale of two thousand people?",
-                "answer": "five day",
+                "answer": "five days",
                 "target_step_id": [
                     [
                         51,
@@ -1117070,9 +1117070,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "four day",
-                    "B": "five day",
-                    "C": "six day",
+                    "A": "four days",
+                    "B": "five days",
+                    "C": "six days",
                     "D": "three days"
                 },
                 "ground_truth": "B",
@@ -1119902,7 +1119902,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the duration of the event located in New York, NY?",
-                "answer": "two day",
+                "answer": "two days",
                 "target_step_id": [
                     [
                         14,
@@ -1119914,8 +1119914,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "two day",
-                    "B": "three day",
+                    "A": "two days",
+                    "B": "three days",
                     "C": "one day",
                     "D": "four days"
                 },

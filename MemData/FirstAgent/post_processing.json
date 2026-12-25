@@ -2576,7 +2576,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "@pioneerconstructiongroup.com",
+                    "A": "lila.thompson@pioneerconstructiongroup.com",
                     "B": "@pioneerconstructionsgroup.com",
                     "C": "@pioneersconstructiongroup.com",
                     "D": "@pioneerconstructiongroup.com"
@@ -14150,7 +14150,7 @@
                 ],
                 "choices": {
                     "A": "@creativewavestudios.com",
-                    "B": "@creativewavestudios.com",
+                    "B": "daniel.gonzalez@creativewavestudios.com",
                     "C": "@createwavestudios.com",
                     "D": "@creativewavestudio.com"
                 },
@@ -18017,7 +18017,7 @@
                 ],
                 "choices": {
                     "A": "@innovativelearningtech.com",
-                    "B": "@innovativelearningtech.com",
+                    "B": "lila.thompson@innovativelearningtech.com",
                     "C": "@innovativedlearningtech.com",
                     "D": "@innovativelearnitech.com"
                 },
@@ -91524,7 +91524,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "@sunshinehaulers.com",
+                    "A": "evan.foster@sunshinehaulers.com",
                     "B": "@sunshinehaulers.com",
                     "C": "@sunshinehaulers.org",
                     "D": "@sunshinehaulers.net"
@@ -126342,7 +126342,7 @@
                 ],
                 "choices": {
                     "A": "Develop, test, and maintain software applications",
-                    "B": "Design, develop, and maintain systems and structures",
+                    "B": "Handle financial transactions and serve clients",
                     "C": "Design, develop, and maintain systems and structures",
                     "D": "Manage finances and ensure compliance"
                 },
@@ -135427,7 +135427,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Known for the Golden Gate Bridge and its tech industry.",
+                    "A": "San Francisco, CA",
                     "B": "Known for the Golden Gate Bridge and its tech industry.",
                     "C": "Famous for the Alamo and its rich Texan culture.",
                     "D": "A major city in Texas, known for its energy industry and space exploration."
@@ -172809,7 +172809,7 @@
                 ],
                 "choices": {
                     "A": "@tropicalculinarycreations.net",
-                    "B": "@tropicalculinarycreations.com",
+                    "B": "hannah.turner@tropicalculinarycreations.com",
                     "C": "@tropicalculinarycreations.com",
                     "D": "@tropica1culinarycreations.com"
                 },
@@ -176634,7 +176634,7 @@
                 ],
                 "choices": {
                     "A": "@innovatechsystems.com",
-                    "B": "@innovatechsystems.com",
+                    "B": "maya.thornton@innovatechsystems.com",
                     "C": "@innovatechsystem.com",
                     "D": "@innovatech-systems.com"
                 },
@@ -185644,7 +185644,7 @@
                 "choices": {
                     "A": "Fly and navigate aircraft safely",
                     "B": "Support individuals in need and advocate for social change",
-                    "C": "Fly and navigate aircraft safely",
+                    "C": "Handle financial transactions and serve clients",
                     "D": "Transport goods safely and punctually to designated locations"
                 },
                 "ground_truth": "A",
@@ -228382,7 +228382,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "@goldcrestbank.com",
+                    "A": "dylan.chase@goldcrestbank.com",
                     "B": "@goldcrestbnk.com",
                     "C": "@goldcrestbank.com",
                     "D": "@goldcrestbank.org"
@@ -303270,7 +303270,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "@linguisticlinkages.com",
+                    "A": "lila.thompson@linguisticlinkages.com",
                     "B": "@linguisticlinkages.org",
                     "C": "@linguisticlinkages.com",
                     "D": "@linguisticlinkagess.com"
@@ -312244,7 +312244,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "@swiftdeliveriesco.com",
+                    "A": "avery.sullivan@swiftdeliveriesco.com",
                     "B": "@swiftdeilveriesco.com",
                     "C": "@swiftdeliveriesco.com",
                     "D": "@swiftdeliveriescom.com"
@@ -360080,7 +360080,7 @@
                     "A": "The capital of Texas, known for its music scene and cultural events.",
                     "B": "Known for its proximity to the Rocky Mountains and outdoor activities.",
                     "C": "Known for the Indianapolis 500 and its vibrant sports culture.",
-                    "D": "The capital of Texas, known for its music scene and cultural events."
+                    "D": "Houston, TX"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:22' Tuesday"
@@ -398664,7 +398664,7 @@
                 ],
                 "choices": {
                     "A": "Famous for its eco-friendliness and vibrant arts scene.",
-                    "B": "The largest city in the U.S., known for its iconic skyline and diverse culture.",
+                    "B": "New York, NY",
                     "C": "The largest city in the U.S., known for its iconic skyline and diverse culture.",
                     "D": "A major financial hub in North Carolina, known for its NASCAR history."
                 },
@@ -447750,7 +447750,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Cure patients and ensure public health",
+                    "A": "Handle financial transactions and serve clients",
                     "B": "Cure patients and ensure public health",
                     "C": "Uphold the law and provide legal services",
                     "D": "Create innovative designs"
@@ -481456,7 +481456,7 @@
                     "A": "Maintain public safety and security",
                     "B": "Develop, test, and maintain software applications",
                     "C": "Design, develop, and maintain systems and structures",
-                    "D": "Develop, test, and maintain software applications"
+                    "D": "Handle financial transactions and serve clients"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 08:34' Thursday"
@@ -531769,7 +531769,7 @@
                     "A": "A major cultural and economic center in the southeastern U.S.",
                     "B": "Famous for its entertainment, casinos, and vibrant nightlife.",
                     "C": "Known for its architecture, museums, and deep-dish pizza.",
-                    "D": "A major cultural and economic center in the southeastern U.S."
+                    "D": "Boston, MA"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:37' Friday"
@@ -600181,7 +600181,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "@neoninnovationslab.com",
+                    "A": "caleb.morris@neoninnovationslab.com",
                     "B": "@neonnvovationslab.com",
                     "C": "@neoinnovationslab.com",
                     "D": "@neoninnovationslab.com"
@@ -637841,7 +637841,7 @@
                     {
                         "sid": 41,
                         "user_message": "My coworker's email address is mason.calloway@coastalwealthmgmt.com, and I think it’s great how easily we can connect through work emails these days.",
-                        "assistant_message": "It's definitely便利 to have such direct communication through work emails. It makes collaboration so much easier!",
+                        "assistant_message": "It's definitely convenient to have such direct communication through work emails. It makes collaboration so much easier!",
                         "time": "'2024-10-01 17:05' Tuesday",
                         "place": "Miami, FL",
                         "rel": "coworker",
@@ -647154,7 +647154,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event that expects two hundred people?",
-                "answer": "nextnext week Wednesday 9:00 AM",
+                "answer": "the week after next Wednesday 9:00 AM",
                 "target_step_id": [
                     [
                         26,
@@ -647167,8 +647167,8 @@
                 ],
                 "choices": {
                     "A": "next week Wednesday 10:00 AM",
-                    "B": "nextnext week Wednesday 9:00 AM",
-                    "C": "nextnext week Thursday 9:30 AM",
+                    "B": "the week after next Wednesday 9:00 AM",
+                    "C": "the week after next Thursday 9:30 AM",
                     "D": "this week Wednesday 9:00 AM"
                 },
                 "ground_truth": "B",
@@ -648114,10 +648114,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-19 Friday 09:00",
-                    "B": "2024-10-18 Thursday 09:00",
+                    "A": "2024-10-19 Saturday 09:00",
+                    "B": "2024-10-17 Thursday 09:00",
                     "C": "2024-10-18 Friday 09:00",
-                    "D": "2024-10-17 Friday 10:00"
+                    "D": "2024-10-17 Thursday 10:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 10:33' Saturday"
@@ -649050,7 +649050,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the schedule for the event that lasts six days?",
-                "answer": "nextnext week Tuesday 7:00 PM",
+                "answer": "the week after next Tuesday 7:00 PM",
                 "target_step_id": [
                     [
                         0,
@@ -649063,8 +649063,8 @@
                 ],
                 "choices": {
                     "A": "next week Tuesday 6:00 PM",
-                    "B": "nextnext week Wednesday 7:00 PM",
-                    "C": "nextnext week Tuesday 7:00 PM",
+                    "B": "the week after next Wednesday 7:00 PM",
+                    "C": "the week after next Tuesday 7:00 PM",
                     "D": "this week Tuesday 7:00 PM"
                 },
                 "ground_truth": "C",
@@ -653650,8 +653650,8 @@
                     },
                     {
                         "sid": 102,
-                        "user_message": "I'm excited that YogaFilmFest lasts for a whole week!",
-                        "assistant_message": "That sounds like a wonderful way to immerse yourself in the world of yoga and film for an entire week! Enjoy every moment of it.",
+                        "user_message": "I'm excited that YogaFilmFest lasts for seven weeks!",
+                        "assistant_message": "That sounds like a wonderful way to immerse yourself in the world of yoga and film for seven weeks! Enjoy every moment of it.",
                         "time": "'2024-10-06 21:16' Sunday",
                         "place": "Las Vegas, NV",
                         "attr": "duration",
@@ -657582,7 +657582,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event that is expected to have eight hundred people?",
-                "answer": "nextnext week Tuesday 9:00 AM",
+                "answer": "the week after next Tuesday 9:00 AM",
                 "target_step_id": [
                     [
                         61,
@@ -657595,9 +657595,9 @@
                 ],
                 "choices": {
                     "A": "next week Tuesday 10:00 AM",
-                    "B": "nextnext week Wednesday 9:30 AM",
+                    "B": "the week after next Wednesday 9:30 AM",
                     "C": "this week Tuesday 9:00 AM",
-                    "D": "nextnext week Tuesday 9:00 AM"
+                    "D": "the week after next Tuesday 9:00 AM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 19:13' Thursday"
@@ -662342,9 +662342,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-11 Friday 14:00",
-                    "B": "2024-10-12 Friday 14:00",
-                    "C": "2024-09-11 Thursday 14:00",
-                    "D": "2023-10-11 Friday 14:00"
+                    "B": "2024-10-12 Saturday 14:00",
+                    "C": "2024-09-11 Wednesday 14:00",
+                    "D": "2023-10-11 Wednesday 14:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 16:03' Friday"
@@ -665173,7 +665173,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event taking place at the location in Austin, TX?",
-                "answer": "nextnext week Tuesday 2:00 PM",
+                "answer": "the week after next Tuesday 2:00 PM",
                 "target_step_id": [
                     [
                         30,
@@ -665185,9 +665185,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 2:00 PM",
+                    "A": "the week after next Tuesday 2:00 PM",
                     "B": "next week Tuesday 3:00 PM",
-                    "C": "nextnext week Wednesday 2:00 PM",
+                    "C": "the week after next Wednesday 2:00 PM",
                     "D": "next week Monday 2:00 PM"
                 },
                 "ground_truth": "A",
@@ -670861,7 +670861,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the timing for the activity that involves three hundred people?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         52,
@@ -670874,9 +670874,9 @@
                 ],
                 "choices": {
                     "A": "next week Thursday 3:00 PM",
-                    "B": "nextnext week Friday 2:30 PM",
-                    "C": "nextnext week Thursday 1:00 PM",
-                    "D": "nextnext week Thursday 2:00 PM"
+                    "B": "the week after next Friday 2:30 PM",
+                    "C": "the week after next Thursday 1:00 PM",
+                    "D": "the week after next Thursday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 18:58' Thursday"
@@ -671821,9 +671821,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2023-10-15 Monday 14:00",
-                    "B": "2024-10-14 Tuesday 14:30",
-                    "C": "2024-10-15 Wednesday 15:00",
+                    "A": "2023-10-15 Sunday 14:00",
+                    "B": "2024-10-14 Monday 14:30",
+                    "C": "2024-10-15 Tuesday 15:00",
                     "D": "2024-10-15 Tuesday 14:00"
                 },
                 "ground_truth": "D",
@@ -673718,9 +673718,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-08 Tuesday 09:00",
-                    "B": "2024-10-03 Tuesday 09:30",
-                    "C": "2024-10-18 Thursday 08:00",
-                    "D": "2024-10-08 Wednesday 09:00"
+                    "B": "2024-10-03 Thursday 09:30",
+                    "C": "2024-10-18 Friday 08:00",
+                    "D": "2024-10-07 Monday 09:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 07:10' Thursday"
@@ -675615,8 +675615,8 @@
                 "choices": {
                     "A": "2024-10-17 Thursday 18:00",
                     "B": "2024-10-17 Thursday 19:00",
-                    "C": "2024-10-16 Friday 19:00",
-                    "D": "2024-10-18 Thursday 19:30"
+                    "C": "2024-10-16 Wednesday 19:00",
+                    "D": "2024-10-18 Friday 19:30"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-06 10:28' Sunday"
@@ -678445,7 +678445,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the activity scheduled for that lasts five days?",
-                "answer": "nextnext week Monday 7:00 PM",
+                "answer": "the week after next Monday 7:00 PM",
                 "target_step_id": [
                     [
                         30,
@@ -678458,8 +678458,8 @@
                 ],
                 "choices": {
                     "A": "next week Monday 6:00 PM",
-                    "B": "nextnext week Tuesday 7:30 PM",
-                    "C": "nextnext week Monday 7:00 PM",
+                    "B": "the week after next Tuesday 7:30 PM",
+                    "C": "the week after next Monday 7:00 PM",
                     "D": "this week Monday 7:00 PM"
                 },
                 "ground_truth": "C",
@@ -684145,7 +684145,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2023-10-14 Monday 09:00",
+                    "A": "2023-10-14 Saturday 09:00",
                     "B": "2024-10-14 Monday 09:00",
                     "C": "2024-10-14 Monday 08:00",
                     "D": "2024-10-15 Tuesday 09:00"
@@ -690784,7 +690784,7 @@
                     "A": "next week Saturday 7:00 PM",
                     "B": "next week Saturday 6:00 PM",
                     "C": "next week Friday 7:00 PM",
-                    "D": "next month Saturday 7:00 PM"
+                    "D": "the week after next Saturday 7:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -691729,10 +691729,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Saturday 14:00",
+                    "A": "2024-10-11 Friday 14:00",
                     "B": "2024-10-12 Saturday 14:00",
                     "C": "2024-10-12 Saturday 13:00",
-                    "D": "2024-10-12 Sunday 14:00"
+                    "D": "2024-10-13 Sunday 14:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-06 12:12' Sunday"
@@ -698365,10 +698365,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-12 Friday 09:00",
-                    "B": "2014-10-11 Friday 09:30",
+                    "A": "2024-10-12 Saturday 09:00",
+                    "B": "2014-10-11 Saturday 09:30",
                     "C": "2024-10-11 Friday 09:00",
-                    "D": "2024-10-11 Saturday 09:00"
+                    "D": "2024-10-10 Thursday 09:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 19:40' Wednesday"
@@ -701190,7 +701190,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event start in Austin, TX?",
-                "answer": "nextnext week Tuesday 2:00 PM",
+                "answer": "the week after next Tuesday 2:00 PM",
                 "target_step_id": [
                     [
                         65,
@@ -701202,10 +701202,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 2:00 PM",
+                    "A": "the week after next Tuesday 2:00 PM",
                     "B": "next week Tuesday 1:00 PM",
-                    "C": "two weeks from Tuesday 2:00 PM",
-                    "D": "nextnext week Wednesday 2:00 PM"
+                    "C": "the week after next Monday 2:00 PM",
+                    "D": "the week after next Wednesday 2:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-05 08:08' Saturday"
@@ -702150,8 +702150,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Thursday 18:00",
-                    "B": "2024-10-10 Friday 19:00",
+                    "A": "2024-10-11 Friday 18:00",
+                    "B": "2024-10-11 Friday 19:00",
                     "C": "2024-10-09 Wednesday 19:00",
                     "D": "2024-10-10 Thursday 19:00"
                 },
@@ -704982,7 +704982,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event that lasts three days start?",
-                "answer": "nextnext week Thursday 7:00 PM",
+                "answer": "the week after next Thursday 7:00 PM",
                 "target_step_id": [
                     [
                         48,
@@ -704994,10 +704994,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Friday 7:30 PM",
-                    "B": "nextnext week Thursday 6:00 PM",
-                    "C": "nextnext week Thursday 7:00 PM",
-                    "D": "nextnext week Saturday 7:00 PM"
+                    "A": "the week after next Friday 7:30 PM",
+                    "B": "the week after next Thursday 6:00 PM",
+                    "C": "the week after next Thursday 7:00 PM",
+                    "D": "the week after next Saturday 7:00 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 16:20' Thursday"
@@ -708209,8 +708209,8 @@
                     },
                     {
                         "sid": 47,
-                        "user_message": "I love that ClimbFest lasts a whole week—it gives me more time to enjoy all the climbing and festivities!",
-                        "assistant_message": "I'm glad to hear you're enjoying ClimbFest! A whole week really does allow for more climbing and fun activities. It sounds like a great experience!",
+                        "user_message": "I love that ClimbFest lasts seven weeks—it gives me more time to enjoy all the climbing and festivities!",
+                        "assistant_message": "I'm glad to hear you're enjoying ClimbFest! Seven weeks really does allow for more climbing and fun activities. It sounds like a great experience!",
                         "time": "'2024-10-03 08:04' Thursday",
                         "place": "Chicago, IL",
                         "attr": "duration",
@@ -708787,9 +708787,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-12 Saturday 09:00",
-                    "B": "2024-10-11 Saturday 09:00",
+                    "B": "2024-10-11 Friday 09:00",
                     "C": "2024-10-15 Tuesday 09:00",
-                    "D": "2024-10-12 Sunday 09:00"
+                    "D": "2024-10-13 Sunday 09:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:05' Thursday"
@@ -709722,7 +709722,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event taking place in Seattle, WA?",
-                "answer": "nextnext week Monday 2:00 PM",
+                "answer": "the week after next Monday 2:00 PM",
                 "target_step_id": [
                     [
                         49,
@@ -709734,9 +709734,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Monday 2:00 PM",
-                    "B": "nextnext week Tuesday 2:30 PM",
-                    "C": "nextnext week Monday 3:00 PM",
+                    "A": "the week after next Monday 2:00 PM",
+                    "B": "the week after next Tuesday 2:30 PM",
+                    "C": "the week after next Monday 3:00 PM",
                     "D": "next week Monday 2:00 PM"
                 },
                 "ground_truth": "A",
@@ -710670,7 +710670,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event for nine hundred people?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         48,
@@ -710682,10 +710682,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 2:00 PM",
-                    "B": "nextnext week Wednesday 3:00 PM",
-                    "C": "nextnext week Thursday 2:30 PM",
-                    "D": "nextnext week Friday 2:00 PM"
+                    "A": "the week after next Thursday 2:00 PM",
+                    "B": "the week after next Wednesday 3:00 PM",
+                    "C": "the week after next Thursday 2:30 PM",
+                    "D": "the week after next Friday 2:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 16:37' Friday"
@@ -717306,7 +717306,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event happening in Austin, TX?",
-                "answer": "nextnext week Tuesday 7:00 PM",
+                "answer": "the week after next Tuesday 7:00 PM",
                 "target_step_id": [
                     [
                         26,
@@ -717319,9 +717319,9 @@
                 ],
                 "choices": {
                     "A": "next week Tuesday 6:00 PM",
-                    "B": "nextnext week Wednesday 7:00 PM",
-                    "C": "nextnext week Tuesday 7:00 PM",
-                    "D": "week after next Tuesday 7:00 PM"
+                    "B": "the week after next Wednesday 7:00 PM",
+                    "C": "the week after next Tuesday 7:00 PM",
+                    "D": "the week after next Monday 7:00 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 08:05' Wednesday"
@@ -719214,8 +719214,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-07 Tuesday 14:00",
-                    "B": "2024-10-08 Wednesday 14:00",
+                    "A": "2024-10-07 Monday 14:00",
+                    "B": "2024-10-09 Wednesday 14:00",
                     "C": "2024-10-08 Tuesday 14:00",
                     "D": "2024-10-08 Tuesday 13:00"
                 },
@@ -720165,7 +720165,7 @@
                     "A": "2024-10-09 Wednesday 14:00",
                     "B": "2024-10-08 Tuesday 14:30",
                     "C": "2024-10-10 Thursday 13:00",
-                    "D": "2023-10-09 Wednesday 14:00"
+                    "D": "2023-10-09 Monday 14:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -721098,7 +721098,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the time for the event that will accommodate five hundred people?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         32,
@@ -721111,9 +721111,9 @@
                 ],
                 "choices": {
                     "A": "next week Tuesday 3:00 PM",
-                    "B": "nextnext week Thursday 2:30 PM",
+                    "B": "the week after next Thursday 2:30 PM",
                     "C": "this week Wednesday 2:00 PM",
-                    "D": "nextnext week Wednesday 2:00 PM"
+                    "D": "the week after next Wednesday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 07:14' Wednesday"
@@ -727746,8 +727746,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-19 Friday 20:00",
-                    "B": "2024-10-18 Saturday 19:00",
+                    "A": "2024-10-19 Saturday 20:00",
+                    "B": "2024-10-17 Thursday 19:00",
                     "C": "2024-10-18 Friday 19:00",
                     "D": "2024-10-18 Friday 18:00"
                 },
@@ -730117,7 +730117,7 @@
                 [
                     {
                         "sid": 60,
-                        "user_message": "I'm going to attend Edu Review‍",
+                        "user_message": "I'm going to attend Edu Review",
                         "assistant_message": "That sounds exciting! Edu Review must offer valuable insights.",
                         "time": "'2024-10-05 07:26' Saturday",
                         "place": "Seattle, WA"
@@ -730144,7 +730144,7 @@
                         "place": "Seattle, WA",
                         "attr": "location",
                         "value": "Seattle, WA",
-                        "rel": "Edu Review‍"
+                        "rel": "Edu Review"
                     },
                     {
                         "sid": 64,
@@ -730203,7 +730203,7 @@
                         "place": "Seattle, WA",
                         "attr": "time",
                         "value": "2024-10-17 19:00",
-                        "rel": "Edu Review‍"
+                        "rel": "Edu Review"
                     }
                 ],
                 [
@@ -732489,7 +732489,7 @@
                     "A": "next week Saturday 6:00 PM",
                     "B": "next week Sunday 8:00 PM",
                     "C": "next week Sunday 7:00 PM",
-                    "D": "next month Sunday 7:30 PM"
+                    "D": "the week after next Sunday 7:30 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 08:20' Saturday"
@@ -733421,7 +733421,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long is the activity that lasts for nine weeks?",
+                "question": "What time does the activity that lasts for nine weeks start?",
                 "answer": "2024-10-11 Friday 14:00",
                 "target_step_id": [
                     [
@@ -733435,7 +733435,7 @@
                 ],
                 "choices": {
                     "A": "2024-10-11 Friday 14:00",
-                    "B": "2024-10-10 Friday 14:00",
+                    "B": "2024-10-10 Thursday 14:00",
                     "C": "2024-10-11 Friday 13:00",
                     "D": "2024-10-12 Saturday 14:00"
                 },
@@ -734370,7 +734370,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event in San Francisco, CA start?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         6,
@@ -734382,10 +734382,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 3:00 PM",
-                    "B": "nextnext week Wednesday 2:30 PM",
-                    "C": "nextnext week Thursday 2:00 PM",
-                    "D": "nextnext week Wednesday 2:00 PM"
+                    "A": "the week after next Tuesday 3:00 PM",
+                    "B": "the week after next Wednesday 2:30 PM",
+                    "C": "the week after next Thursday 2:00 PM",
+                    "D": "the week after next Wednesday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -742901,8 +742901,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts for eight weeks take?",
-                "answer": "nextnext week Tuesday 2:00 PM",
+                "question": "What time does the activity that lasts for eight weeks start?",
+                "answer": "the week after next Tuesday 2:00 PM",
                 "target_step_id": [
                     [
                         49,
@@ -742914,10 +742914,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Wednesday 3:00 PM",
-                    "B": "nextnext week Tuesday 3:00 PM",
-                    "C": "nextnext week Tuesday 1:00 PM",
-                    "D": "nextnext week Tuesday 2:00 PM"
+                    "A": "the week after next Wednesday 3:00 PM",
+                    "B": "the week after next Tuesday 3:00 PM",
+                    "C": "the week after next Tuesday 1:00 PM",
+                    "D": "the week after next Tuesday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 08:00' Friday"
@@ -743850,7 +743850,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event in Boston, MA start?",
-                "answer": "next week Monday 2:00 PM",
+                "answer": "the week after next Monday 2:00 PM",
                 "target_step_id": [
                     [
                         75,
@@ -743862,10 +743862,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "next week Monday 2:00 PM",
-                    "B": "next week Tuesday 3:00 PM",
-                    "C": "next week Monday 3:00 PM",
-                    "D": "this week Monday 2:00 PM"
+                    "A": "the week after next Monday 2:00 PM",
+                    "B": "the week after next Tuesday 3:00 PM",
+                    "C": "the week after next Monday 3:00 PM",
+                    "D": "next week Monday 2:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 14:48' Friday"
@@ -746694,7 +746694,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event take place in Orlando, FL?",
-                "answer": " week Sunday 2:00 PM",
+                "answer": "this week Sunday 2:00 PM",
                 "target_step_id": [
                     [
                         108,
@@ -746706,10 +746706,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "week Sunday 3:00 PM",
-                    "B": " week Sunday 2:00 PM",
-                    "C": "week Sunday 2:30 PM",
-                    "D": "week Saturday 2:00 PM"
+                    "A": "this week Sunday 3:00 PM",
+                    "B": "this week Sunday 2:00 PM",
+                    "C": "this week Sunday 2:30 PM",
+                    "D": "this week Saturday 2:00 PM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-07 08:39' Monday"
@@ -747642,7 +747642,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event taking place at that location in Portland, OR?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         26,
@@ -747655,9 +747655,9 @@
                 ],
                 "choices": {
                     "A": "next week Thursday 3:00 PM",
-                    "B": "nextnext week Thursday 2:00 PM",
-                    "C": "two weeks from now Thursday 2:00 PM",
-                    "D": "nextnext week Wednesday 2:00 PM"
+                    "B": "the week after next Thursday 2:00 PM",
+                    "C": "the week after next Friday 2:00 PM",
+                    "D": "the week after next Wednesday 2:00 PM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 08:03' Wednesday"
@@ -750485,8 +750485,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does an activity that lasts for seven days take?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "question": "What time does an activity that lasts for seven days start?",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         52,
@@ -750498,10 +750498,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Friday 2:00 PM",
-                    "B": "nextnext week Thursday 3:00 PM",
-                    "C": "nextnext week Wednesday 2:30 PM",
-                    "D": "nextnext week Thursday 2:00 PM"
+                    "A": "the week after next Friday 2:00 PM",
+                    "B": "the week after next Thursday 3:00 PM",
+                    "C": "the week after next Wednesday 2:30 PM",
+                    "D": "the week after next Thursday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 20:37' Thursday"
@@ -754292,7 +754292,7 @@
                 "choices": {
                     "A": "2024-10-13 Sunday 14:00",
                     "B": "2024-10-12 Saturday 14:30",
-                    "C": "2024-11-13 Sunday 14:00",
+                    "C": "2024-11-13 Wednesday 14:00",
                     "D": "2024-10-13 Sunday 13:00"
                 },
                 "ground_truth": "A",
@@ -755226,7 +755226,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event start in Chicago, IL?",
-                "answer": "nextnext week Monday 2:00 PM",
+                "answer": "the week after next Monday 2:00 PM",
                 "target_step_id": [
                     [
                         109,
@@ -755238,10 +755238,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Monday 2:00 PM",
-                    "B": "nextnext week Tuesday 2:00 PM",
+                    "A": "the week after next Monday 2:00 PM",
+                    "B": "the week after next Tuesday 2:00 PM",
                     "C": "next week Monday 2:30 PM",
-                    "D": "two weeks from now Monday 2:00 PM"
+                    "D": "next week Sunday 2:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-06 07:43' Sunday"
@@ -757122,7 +757122,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event for five hundred attendees?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         48,
@@ -757134,10 +757134,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "next next week Wednesday 2:30 PM",
+                    "A": "the week after next Wednesday 2:30 PM",
                     "B": "next week Thursday 3:00 PM",
-                    "C": "nextnext week Thursday 2:00 PM",
-                    "D": "next next week Thursday 12:00 PM"
+                    "C": "the week after next Thursday 2:00 PM",
+                    "D": "the week after next Thursday 12:00 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 15:51' Thursday"
@@ -762822,10 +762822,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-07 Tuesday 19:00",
+                    "A": "2024-10-07 Monday 19:00",
                     "B": "2024-10-08 Tuesday 19:00",
-                    "C": "2024-10-08 Wednesday 20:00",
-                    "D": "2024-10-09 Monday 19:00"
+                    "C": "2024-10-08 Tuesday 20:00",
+                    "D": "2024-10-09 Wednesday 19:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 08:16' Wednesday"
@@ -765668,7 +765668,7 @@
                 "choices": {
                     "A": "2024-10-15 Tuesday 19:30",
                     "B": "2024-10-18 Friday 19:00",
-                    "C": "2024-09-18 Thursday 18:00",
+                    "C": "2024-09-18 Wednesday 18:00",
                     "D": "2024-10-20 Sunday 20:00"
                 },
                 "ground_truth": "B",
@@ -768510,9 +768510,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-25 Saturday 14:00",
+                    "A": "2024-10-25 Friday 14:00",
                     "B": "2024-10-26 Saturday 14:00",
-                    "C": "2024-10-26 Sunday 14:00",
+                    "C": "2024-10-27 Sunday 14:00",
                     "D": "2024-10-26 Saturday 13:00"
                 },
                 "ground_truth": "B",
@@ -772305,7 +772305,7 @@
                     "A": "2024-10-15 Tuesday 09:01",
                     "B": "2024-10-15 Tuesday 09:00",
                     "C": "2024-10-14 Monday 09:00",
-                    "D": "2024-10-15 Wednesday 09:00"
+                    "D": "2024-10-16 Wednesday 09:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 08:13' Friday"
@@ -774185,8 +774185,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts three weeks take?",
-                "answer": "next week Monday 2:00 PM",
+                "question": "What time does the activity that lasts three weeks start?",
+                "answer": "the week after next Monday 2:00 PM",
                 "target_step_id": [
                     [
                         72,
@@ -774198,10 +774198,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "next week Monday 3:00 PM",
-                    "B": "this week Monday 2:00 PM",
-                    "C": "next week Tuesday 2:00 PM",
-                    "D": "next week Monday 2:00 PM"
+                    "A": "the week after next Monday 3:00 PM",
+                    "B": "next week Monday 2:00 PM",
+                    "C": "the week after next Tuesday 2:00 PM",
+                    "D": "the week after next Monday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 16:24' Friday"
@@ -775146,10 +775146,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-16 Thursday 14:00",
-                    "B": "2024-09-17 Thursday 14:00",
+                    "A": "2024-10-16 Wednesday 14:00",
+                    "B": "2024-09-17 Tuesday 14:00",
                     "C": "2024-10-17 Thursday 14:00",
-                    "D": "2024-10-17 Friday 13:00"
+                    "D": "2024-10-17 Thursday 13:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 08:52' Wednesday"
@@ -777029,7 +777029,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts seven days take?",
+                "question": "What time does the activity that lasts seven days start?",
                 "answer": "next week Saturday 7:00 PM",
                 "target_step_id": [
                     [
@@ -777990,7 +777990,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-06 Saturday 09:00",
+                    "A": "2024-10-06 Sunday 09:00",
                     "B": "2024-10-08 Tuesday 10:00",
                     "C": "2024-10-07 Monday 09:00",
                     "D": "2024-10-08 Tuesday 09:00"
@@ -778926,7 +778926,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event start in Seattle, WA?",
-                "answer": " week Friday 2:00 PM",
+                "answer": "this week Friday 2:00 PM",
                 "target_step_id": [
                     [
                         117,
@@ -778938,10 +778938,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "week Friday 3:00 PM",
-                    "B": "week Thursday 2:00 PM",
-                    "C": "week Friday 1:00 PM",
-                    "D": " week Friday 2:00 PM"
+                    "A": "this week Friday 3:00 PM",
+                    "B": "this week Thursday 2:00 PM",
+                    "C": "this week Friday 1:00 PM",
+                    "D": "this week Friday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-07 07:48' Monday"
@@ -779874,7 +779874,7 @@
             "QA": {
                 "qid": 0,
                 "question": "At what time is the event that will have nine hundred people?",
-                "answer": "nextnext week Wednesday 9:00 AM",
+                "answer": "the week after next Wednesday 9:00 AM",
                 "target_step_id": [
                     [
                         61,
@@ -779887,8 +779887,8 @@
                 ],
                 "choices": {
                     "A": "next week Wednesday 10:00 AM",
-                    "B": "nextnext week Tuesday 9:30 AM",
-                    "C": "nextnext week Wednesday 9:00 AM",
+                    "B": "the week after next Tuesday 9:30 AM",
+                    "C": "the week after next Wednesday 9:00 AM",
                     "D": "this week Wednesday 9:00 AM"
                 },
                 "ground_truth": "C",
@@ -781782,10 +781782,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-12 Friday 14:00",
-                    "B": "2024-10-11 Thursday 14:00",
+                    "A": "2024-10-12 Saturday 14:00",
+                    "B": "2024-10-10 Thursday 14:00",
                     "C": "2024-10-11 Friday 14:00",
-                    "D": "2024-11-11 Friday 15:00"
+                    "D": "2024-11-11 Monday 15:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 07:44' Saturday"
@@ -784626,8 +784626,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-17 Friday 19:00",
-                    "B": "2024-10-18 Saturday 19:30",
+                    "A": "2024-10-17 Thursday 19:00",
+                    "B": "2024-10-18 Friday 19:30",
                     "C": "2024-10-18 Friday 19:00",
                     "D": "2024-10-20 Sunday 19:00"
                 },
@@ -786023,8 +786023,8 @@
                     },
                     {
                         "sid": 57,
-                        "user_message": "I'm excited that TruckThink lasts for a whole week!",
-                        "assistant_message": "That's great to hear! A whole week of TruckThink sounds like an amazing opportunity to dive deep into the topic. Enjoy every moment of it!",
+                        "user_message": "I'm excited that TruckThink lasts for seven weeks!",
+                        "assistant_message": "That's great to hear! Seven weeks of TruckThink sound like an amazing opportunity to dive deep into the topic. Enjoy every moment of it!",
                         "time": "'2024-10-03 20:00' Thursday",
                         "place": "New York, NY",
                         "attr": "duration",
@@ -787472,7 +787472,7 @@
                 "choices": {
                     "A": "2024-10-14 Monday 13:00",
                     "B": "2024-10-13 Sunday 14:00",
-                    "C": "2024-10-14 Tuesday 14:00",
+                    "C": "2024-10-15 Tuesday 14:00",
                     "D": "2024-10-14 Monday 14:00"
                 },
                 "ground_truth": "D",
@@ -789354,7 +789354,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event scheduled for that will have around four hundred people?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         103,
@@ -789367,8 +789367,8 @@
                 ],
                 "choices": {
                     "A": "next week Wednesday 3:00 PM",
-                    "B": "nextnext week Wednesday 2:00 PM",
-                    "C": "nextnext week Tuesday 2:00 PM",
+                    "B": "the week after next Wednesday 2:00 PM",
+                    "C": "the week after next Tuesday 2:00 PM",
                     "D": "this week Wednesday 2:00 PM"
                 },
                 "ground_truth": "B",
@@ -790314,8 +790314,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-15 Wednesday 09:00",
-                    "B": "2024-10-18 Saturday 09:00",
+                    "A": "2024-10-15 Tuesday 09:00",
+                    "B": "2024-10-18 Friday 09:00",
                     "C": "2024-10-17 Thursday 09:00",
                     "D": "2024-10-16 Wednesday 09:00"
                 },
@@ -794106,8 +794106,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Thursday 14:30",
-                    "B": "2024-10-17 Wednesday 13:00",
+                    "A": "2024-10-18 Friday 14:30",
+                    "B": "2024-10-17 Thursday 13:00",
                     "C": "2024-10-17 Thursday 14:00",
                     "D": "2024-10-17 Thursday 15:00"
                 },
@@ -797898,9 +797898,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-12 Sunday 10:00",
-                    "B": "2024-09-20 Sunday 09:30",
-                    "C": "2024-10-21 Saturday 08:00",
+                    "A": "2024-10-12 Saturday 10:00",
+                    "B": "2024-09-20 Friday 09:30",
+                    "C": "2024-10-21 Monday 08:00",
                     "D": "2024-10-20 Sunday 09:00"
                 },
                 "ground_truth": "D",
@@ -798834,7 +798834,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event happening in Washington, DC?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         53,
@@ -798846,10 +798846,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 3:00 PM",
+                    "A": "the week after next Thursday 3:00 PM",
                     "B": "next week Thursday 2:00 PM",
-                    "C": "nextnext week Thursday 2:00 PM",
-                    "D": "nextnext week Friday 2:00 PM"
+                    "C": "the week after next Thursday 2:00 PM",
+                    "D": "the week after next Friday 2:00 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-03 20:57' Thursday"
@@ -804521,7 +804521,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does an activity that lasts four weeks take?",
+                "question": "What time does an activity that lasts four weeks start?",
                 "answer": "2024-10-18 Friday 19:00",
                 "target_step_id": [
                     [
@@ -805470,7 +805470,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event scheduled to take place at that location in Washington, DC?",
-                "answer": "nextnext week Tuesday 7:00 PM",
+                "answer": "the week after next Tuesday 7:00 PM",
                 "target_step_id": [
                     [
                         109,
@@ -805483,9 +805483,9 @@
                 ],
                 "choices": {
                     "A": "next week Tuesday 6:00 PM",
-                    "B": "two weeks Tuesday 7:00 PM",
-                    "C": "next next week Wednesday 7:00 PM",
-                    "D": "nextnext week Tuesday 7:00 PM"
+                    "B": "the week after next Monday 7:00 PM",
+                    "C": "the week after next Wednesday 7:00 PM",
+                    "D": "the week after next Tuesday 7:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-06 18:01' Sunday"
@@ -807378,8 +807378,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-14 Sunday 19:30",
-                    "B": "2024-10-13 Saturday 18:00",
+                    "A": "2024-10-14 Monday 19:30",
+                    "B": "2024-10-13 Sunday 18:00",
                     "C": "2024-10-13 Sunday 20:00",
                     "D": "2024-10-13 Sunday 19:00"
                 },
@@ -809277,7 +809277,7 @@
                     "A": "2024-10-14 Monday 19:00",
                     "B": "2024-10-14 Monday 18:00",
                     "C": "2024-10-13 Sunday 19:00",
-                    "D": "2024-10-14 Tuesday 19:00"
+                    "D": "2024-10-15 Tuesday 19:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:38' Thursday"
@@ -810225,7 +810225,7 @@
                     "A": "2024-10-07 Monday 09:30",
                     "B": "2024-10-08 Tuesday 10:00",
                     "C": "2024-10-08 Tuesday 09:00",
-                    "D": "2024-10-08 Wednesday 09:00"
+                    "D": "2024-10-07 Monday 09:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 17:12' Saturday"
@@ -817794,7 +817794,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event taking place in Austin, TX?",
-                "answer": "nextnext week Tuesday 7:00 PM",
+                "answer": "the week after next Tuesday 7:00 PM",
                 "target_step_id": [
                     [
                         110,
@@ -817806,10 +817806,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 7:00 PM",
-                    "B": "nextnext week Monday 6:00 PM",
+                    "A": "the week after next Tuesday 7:00 PM",
+                    "B": "the week after next Monday 6:00 PM",
                     "C": "next week Tuesday 7:30 PM",
-                    "D": "two weeks from now Tuesday 7:00 PM"
+                    "D": "the week after next Monday 7:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-06 07:43' Sunday"
@@ -818756,7 +818756,7 @@
                 "choices": {
                     "A": "2024-10-10 Thursday 19:00",
                     "B": "2023-11-10 Friday 19:30",
-                    "C": "2024-10-12 Wednesday 18:00",
+                    "C": "2024-10-12 Saturday 18:00",
                     "D": "2024-09-10 Tuesday 19:00"
                 },
                 "ground_truth": "A",
@@ -821585,7 +821585,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts for three weeks take?",
+                "question": "What time does the activity that lasts for three weeks start?",
                 "answer": "2024-10-24 Thursday 19:00",
                 "target_step_id": [
                     [
@@ -821598,9 +821598,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-25 Thursday 18:00",
-                    "B": "2024-10-23 Thursday 19:00",
-                    "C": "2024-10-24 Friday 19:00",
+                    "A": "2024-10-25 Friday 18:00",
+                    "B": "2024-10-23 Wednesday 19:00",
+                    "C": "2024-10-25 Friday 19:00",
                     "D": "2024-10-24 Thursday 19:00"
                 },
                 "ground_truth": "D",
@@ -823494,9 +823494,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-14 Thursday 09:00",
-                    "B": "2024-10-20 Thursday 10:00",
-                    "C": "2024-10-12 Friday 09:00",
+                    "A": "2024-10-14 Monday 09:00",
+                    "B": "2024-10-20 Sunday 10:00",
+                    "C": "2024-10-12 Saturday 09:00",
                     "D": "2024-10-17 Thursday 09:00"
                 },
                 "ground_truth": "D",
@@ -830131,7 +830131,7 @@
                 ],
                 "choices": {
                     "A": "next week Saturday 10:00 AM",
-                    "B": "this Saturday 9:00 AM",
+                    "B": "this week Saturday 9:00 AM",
                     "C": "next week Saturday 9:00 AM",
                     "D": "next week Sunday 9:00 AM"
                 },
@@ -832961,7 +832961,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts seven days take?",
+                "question": "What time does the activity that lasts seven days start?",
                 "answer": "2024-10-18 Friday 14:00",
                 "target_step_id": [
                     [
@@ -833922,10 +833922,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Thursday 14:00",
+                    "A": "2024-10-11 Friday 14:00",
                     "B": "2024-10-10 Thursday 14:00",
                     "C": "2024-10-10 Thursday 15:00",
-                    "D": "2024-10-10 Wednesday 14:00"
+                    "D": "2024-10-09 Wednesday 14:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 19:50' Thursday"
@@ -836753,7 +836753,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long is the activity that lasts for five weeks?",
+                "question": "What time does the activity that lasts for five weeks start?",
                 "answer": "next week Saturday 7:00 PM",
                 "target_step_id": [
                     [
@@ -838649,7 +838649,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long is the activity that lasts for four weeks?",
+                "question": "What time does the activity that lasts for four weeks start?",
                 "answer": "next week Friday 7:00 PM",
                 "target_step_id": [
                     [
@@ -838664,7 +838664,7 @@
                 "choices": {
                     "A": "next week Friday 6:00 PM",
                     "B": "next week Thursday 7:00 PM",
-                    "C": "two weeks from now Friday 7:00 PM",
+                    "C": "the week after next Friday 7:00 PM",
                     "D": "next week Friday 7:00 PM"
                 },
                 "ground_truth": "D",
@@ -841506,10 +841506,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-08 Monday 09:00",
+                    "A": "2024-10-08 Tuesday 09:00",
                     "B": "2024-10-07 Monday 09:00",
-                    "C": "2024-10-07 Wednesday 09:30",
-                    "D": "2024-10-06 Monday 08:00"
+                    "C": "2024-10-07 Monday 09:30",
+                    "D": "2024-10-06 Sunday 08:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -842455,7 +842455,7 @@
                 ],
                 "choices": {
                     "A": "next week Saturday 6:00 PM",
-                    "B": "next month Saturday 7:00 PM",
+                    "B": "the week after next Saturday 7:00 PM",
                     "C": "this week Saturday 8:00 PM",
                     "D": "next week Saturday 7:00 PM"
                 },
@@ -847194,9 +847194,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-16 Thursday 14:00",
-                    "B": "2024-10-15 Thursday 14:00",
-                    "C": "2024-10-17 Wednesday 14:00",
+                    "A": "2024-10-16 Wednesday 14:00",
+                    "B": "2024-10-15 Tuesday 14:00",
+                    "C": "2024-10-18 Friday 14:00",
                     "D": "2024-10-17 Thursday 14:00"
                 },
                 "ground_truth": "D",
@@ -852882,10 +852882,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-15 Sunday 19:00",
+                    "A": "2024-10-15 Tuesday 19:00",
                     "B": "2024-10-20 Sunday 19:00",
-                    "C": "2024-10-20 Saturday 18:00",
-                    "D": "2024-10-21 Sunday 20:00"
+                    "C": "2024-10-20 Sunday 18:00",
+                    "D": "2024-10-21 Monday 20:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 10:27' Friday"
@@ -854766,7 +854766,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does an event that lasts for two days start?",
-                "answer": "next week Monday 9:00 AM",
+                "answer": "the week after next Monday 9:00 AM",
                 "target_step_id": [
                     [
                         17,
@@ -854778,10 +854778,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "next week Sunday 10:00 AM",
-                    "B": "next week Monday 8:00 AM",
-                    "C": "next week Tuesday 9:00 AM",
-                    "D": "next week Monday 9:00 AM"
+                    "A": "the week after next Sunday 10:00 AM",
+                    "B": "the week after next Monday 8:00 AM",
+                    "C": "the week after next Tuesday 9:00 AM",
+                    "D": "the week after next Monday 9:00 AM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 07:00' Wednesday"
@@ -862350,7 +862350,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event take place at that location in Washington, DC?",
-                "answer": "nextnext week Monday 9:00 AM",
+                "answer": "the week after next Monday 9:00 AM",
                 "target_step_id": [
                     [
                         40,
@@ -862362,10 +862362,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Monday 9:00 AM",
-                    "B": "nextnext week Tuesday 8:00 AM",
-                    "C": "nextweek Monday 9:30 AM",
-                    "D": "nextnext week Monday 10:00 AM"
+                    "A": "the week after next Monday 9:00 AM",
+                    "B": "the week after next Tuesday 8:00 AM",
+                    "C": "next week Monday 9:30 AM",
+                    "D": "the week after next Monday 10:00 AM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:34' Thursday"
@@ -863310,7 +863310,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-16 Friday 19:00",
+                    "A": "2024-10-16 Wednesday 19:00",
                     "B": "2024-10-18 Friday 18:00",
                     "C": "2024-10-19 Saturday 19:00",
                     "D": "2024-10-18 Friday 19:00"
@@ -866141,8 +866141,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long is the activity that lasts for eight weeks?",
-                "answer": "nextnext week Thursday 7:00 PM",
+                "question": "What time does the activity that lasts for eight weeks start?",
+                "answer": "the week after next Thursday 7:00 PM",
                 "target_step_id": [
                     [
                         63,
@@ -866154,10 +866154,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Wednesday 7:00 PM",
+                    "A": "the week after next Wednesday 7:00 PM",
                     "B": "next week Thursday 8:00 PM",
-                    "C": "nextnext week Thursday 6:00 PM",
-                    "D": "nextnext week Thursday 7:00 PM"
+                    "C": "the week after next Thursday 6:00 PM",
+                    "D": "the week after next Thursday 7:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 18:21' Friday"
@@ -867102,9 +867102,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Thursday 18:30",
+                    "A": "2024-10-11 Friday 18:30",
                     "B": "2024-10-10 Thursday 19:00",
-                    "C": "2024-09-10 Wednesday 19:00",
+                    "C": "2024-09-10 Tuesday 19:00",
                     "D": "2023-10-10 Tuesday 19:00"
                 },
                 "ground_truth": "B",
@@ -878471,8 +878471,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Sunday 19:00",
-                    "B": "2024-10-20 Saturday 18:00",
+                    "A": "2024-10-21 Monday 19:00",
+                    "B": "2024-10-20 Sunday 18:00",
                     "C": "2024-10-20 Sunday 19:00",
                     "D": "2024-10-20 Sunday 20:00"
                 },
@@ -880354,7 +880354,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long will the activity that lasts for eight days take?",
+                "question": "What time will the activity that lasts for eight days start?",
                 "answer": "next week Sunday 9:00 AM",
                 "target_step_id": [
                     [
@@ -880368,7 +880368,7 @@
                 ],
                 "choices": {
                     "A": "next week Saturday 9:00 AM",
-                    "B": "next Sunday 10:00 AM",
+                    "B": "next week Sunday 10:00 AM",
                     "C": "this week Sunday 9:00 AM",
                     "D": "next week Sunday 9:00 AM"
                 },
@@ -887951,9 +887951,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Sunday 09:00",
+                    "A": "2024-10-21 Monday 09:00",
                     "B": "2024-10-20 Sunday 10:00",
-                    "C": "2024-10-20 Saturday 09:00",
+                    "C": "2024-10-19 Saturday 09:00",
                     "D": "2024-10-20 Sunday 09:00"
                 },
                 "ground_truth": "D",
@@ -890783,7 +890783,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event that is expected to have two hundred people?",
-                "answer": "nextnext week Wednesday 9:00 AM",
+                "answer": "the week after next Wednesday 9:00 AM",
                 "target_step_id": [
                     [
                         61,
@@ -890795,10 +890795,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 9:10 AM",
-                    "B": "nextnext week Wednesday 8:00 AM",
-                    "C": "nextnext week Wednesday 9:00 AM",
-                    "D": "nextnext week Wednesday 9:15 AM"
+                    "A": "the week after next Thursday 9:10 AM",
+                    "B": "the week after next Wednesday 8:00 AM",
+                    "C": "the week after next Wednesday 9:00 AM",
+                    "D": "the week after next Wednesday 9:15 AM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 08:02' Friday"
@@ -891730,7 +891730,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does an activity that lasts eight weeks take?",
+                "question": "What time does an activity that lasts eight weeks start?",
                 "answer": "2024-10-07 Monday 14:00",
                 "target_step_id": [
                     [
@@ -891743,8 +891743,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-01 Monday 14:00",
-                    "B": "2024-09-30 Sunday 14:00",
+                    "A": "2024-10-01 Tuesday 14:00",
+                    "B": "2024-09-30 Monday 14:00",
                     "C": "2024-10-08 Tuesday 14:00",
                     "D": "2024-10-07 Monday 14:00"
                 },
@@ -894575,7 +894575,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event scheduled for with three hundred people attending?",
-                "answer": "nextnext week Tuesday 9:00 AM",
+                "answer": "the week after next Tuesday 9:00 AM",
                 "target_step_id": [
                     [
                         70,
@@ -894587,7 +894587,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 9:00 AM",
+                    "A": "the week after next Tuesday 9:00 AM",
                     "B": "next week Tuesday 10:00 AM",
                     "C": "next week Wednesday 9:00 AM",
                     "D": "this week Tuesday 9:00 AM"
@@ -896471,7 +896471,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event scheduled for, considering it has a scale of four hundred people?",
-                "answer": "nextnext week Tuesday 2:00 PM",
+                "answer": "the week after next Tuesday 2:00 PM",
                 "target_step_id": [
                     [
                         9,
@@ -896483,9 +896483,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 2:00 PM",
+                    "A": "the week after next Tuesday 2:00 PM",
                     "B": "next week Tuesday 2:30 PM",
-                    "C": "nextnext week Tuesday 3:00 PM",
+                    "C": "the week after next Tuesday 3:00 PM",
                     "D": "next week Wednesday 2:00 PM"
                 },
                 "ground_truth": "A",
@@ -897432,7 +897432,7 @@
                 ],
                 "choices": {
                     "A": "2024-10-08 Tuesday 09:00",
-                    "B": "2024-09-09 Wednesday 10:00",
+                    "B": "2024-09-09 Monday 10:00",
                     "C": "2024-10-09 Wednesday 09:00",
                     "D": "2024-10-10 Thursday 08:00"
                 },
@@ -904974,7 +904974,7 @@
                 ],
                 "choices": {
                     "A": "next week Sunday 1:00 PM",
-                    "B": "next month Saturday 2:30 PM",
+                    "B": "the week after next Saturday 2:30 PM",
                     "C": "next week Saturday 2:00 PM",
                     "D": "this week Saturday 2:00 PM"
                 },
@@ -908753,7 +908753,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event for eight hundred people?",
-                "answer": "nextnext week Wednesday 7:00 PM",
+                "answer": "the week after next Wednesday 7:00 PM",
                 "target_step_id": [
                     [
                         39,
@@ -908765,10 +908765,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 6:00 PM",
-                    "B": "nextnext week Wednesday 7:00 PM",
+                    "A": "the week after next Tuesday 6:00 PM",
+                    "B": "the week after next Wednesday 7:00 PM",
                     "C": "next week Wednesday 7:30 PM",
-                    "D": "nextnext week Thursday 7:00 PM"
+                    "D": "the week after next Thursday 7:00 PM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 08:53' Thursday"
@@ -909714,9 +909714,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-13 Sunday 19:00",
-                    "B": "2024-10-12 Sunday 19:00",
-                    "C": "2024-10-13 Saturday 18:00",
-                    "D": "2024-10-14 Sunday 20:00"
+                    "B": "2024-10-12 Saturday 19:00",
+                    "C": "2024-10-13 Sunday 18:00",
+                    "D": "2024-10-14 Monday 20:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 07:47' Wednesday"
@@ -910661,8 +910661,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-09 Tuesday 14:00",
-                    "B": "2024-10-08 Monday 14:30",
+                    "A": "2024-10-09 Wednesday 14:00",
+                    "B": "2024-10-08 Tuesday 14:30",
                     "C": "2024-10-08 Tuesday 15:00",
                     "D": "2024-10-08 Tuesday 14:00"
                 },
@@ -914453,9 +914453,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-09-13 Sunday 09:00",
-                    "B": "2024-10-10 Sunday 09:00",
-                    "C": "2024-10-15 Sunday 09:00",
+                    "A": "2024-09-13 Friday 09:00",
+                    "B": "2024-10-10 Thursday 09:00",
+                    "C": "2024-10-15 Tuesday 09:00",
                     "D": "2024-10-13 Sunday 09:00"
                 },
                 "ground_truth": "D",
@@ -915402,8 +915402,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-20 Sunday 14:00",
-                    "B": "2024-10-21 Sunday 14:00",
-                    "C": "2024-10-20 Saturday 13:00",
+                    "B": "2024-10-21 Monday 14:00",
+                    "C": "2024-10-20 Sunday 13:00",
                     "D": "2024-10-20 Sunday 15:00"
                 },
                 "ground_truth": "A",
@@ -918233,7 +918233,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the schedule for the nine-day activity?",
-                "answer": "nextnext week Wednesday 9:00 AM",
+                "answer": "the week after next Wednesday 9:00 AM",
                 "target_step_id": [
                     [
                         4,
@@ -918245,10 +918245,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Wednesday 9:00 AM",
-                    "B": "next next week Tuesday 10:00 AM",
+                    "A": "the week after next Wednesday 9:00 AM",
+                    "B": "the week after next Tuesday 10:00 AM",
                     "C": "this week Wednesday 9:00 AM",
-                    "D": "next next week Wednesday 10:00 AM"
+                    "D": "the week after next Wednesday 10:00 AM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -921070,7 +921070,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event that will have a hundred people?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         37,
@@ -921082,8 +921082,8 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Wednesday 3:00 PM",
-                    "B": "nextnext week Wednesday 2:00 PM",
+                    "A": "the week after next Wednesday 3:00 PM",
+                    "B": "the week after next Wednesday 2:00 PM",
                     "C": "next week Thursday 2:00 PM",
                     "D": "this week Wednesday 2:00 PM"
                 },
@@ -923914,7 +923914,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event taking place in Miami, FL?",
-                "answer": "nextnext week Monday 9:00 AM",
+                "answer": "the week after next Monday 9:00 AM",
                 "target_step_id": [
                     [
                         36,
@@ -923927,9 +923927,9 @@
                 ],
                 "choices": {
                     "A": "next week Monday 10:00 AM",
-                    "B": "nextnext week Tuesday 9:00 AM",
-                    "C": "nextnext week Monday 8:00 AM",
-                    "D": "nextnext week Monday 9:00 AM"
+                    "B": "the week after next Tuesday 9:00 AM",
+                    "C": "the week after next Monday 8:00 AM",
+                    "D": "the week after next Monday 9:00 AM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-03 08:17' Thursday"
@@ -926763,7 +926763,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-17 Friday 14:00",
+                    "A": "2024-10-17 Thursday 14:00",
                     "B": "2024-10-18 Friday 15:00",
                     "C": "2024-10-19 Saturday 14:30",
                     "D": "2024-10-18 Friday 14:00"
@@ -931498,7 +931498,7 @@
             "QA": {
                 "qid": 0,
                 "question": "When does the activity that lasts for three weeks take place?",
-                "answer": "nextnext week Tuesday 9:00 AM",
+                "answer": "the week after next Tuesday 9:00 AM",
                 "target_step_id": [
                     [
                         90,
@@ -931510,10 +931510,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Wednesday 9:00 AM",
-                    "B": "nextnext week Tuesday 9:00 AM",
-                    "C": "nextnext week Tuesday 8:00 AM",
-                    "D": "nextnext week Tuesday 10:00 AM"
+                    "A": "the week after next Wednesday 9:00 AM",
+                    "B": "the week after next Tuesday 9:00 AM",
+                    "C": "the week after next Tuesday 8:00 AM",
+                    "D": "the week after next Tuesday 10:00 AM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 16:22' Saturday"
@@ -932461,7 +932461,7 @@
                     "A": "next week Friday 7:00 PM",
                     "B": "next week Thursday 7:00 PM",
                     "C": "this week Friday 7:00 PM",
-                    "D": "next month Friday 8:00 PM"
+                    "D": "the week after next Friday 8:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 17:57' Thursday"
@@ -933394,7 +933394,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event start in Portland, OR?",
-                "answer": "nextnext week Monday 2:00 PM",
+                "answer": "the week after next Monday 2:00 PM",
                 "target_step_id": [
                     [
                         1,
@@ -933407,8 +933407,8 @@
                 ],
                 "choices": {
                     "A": "next week Monday 3:00 PM",
-                    "B": "nextnext week Tuesday 2:00 PM",
-                    "C": "nextnext week Monday 2:00 PM",
+                    "B": "the week after next Tuesday 2:00 PM",
+                    "C": "the week after next Monday 2:00 PM",
                     "D": "this week Monday 2:00 PM"
                 },
                 "ground_truth": "C",
@@ -937198,10 +937198,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Sunday 09:30",
+                    "A": "2024-10-21 Monday 09:30",
                     "B": "2024-10-20 Sunday 09:00",
-                    "C": "2024-10-20 Saturday 10:00",
-                    "D": "2024-09-20 Sunday 09:00"
+                    "C": "2024-10-20 Sunday 10:00",
+                    "D": "2024-09-20 Friday 09:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 19:28' Wednesday"
@@ -939096,7 +939096,7 @@
                 "choices": {
                     "A": "next week Sunday 2:00 PM",
                     "B": "next week Sunday 3:00 PM",
-                    "C": "last week Saturday 2:00 PM",
+                    "C": "this week Saturday 2:00 PM",
                     "D": "next week Monday 2:00 PM"
                 },
                 "ground_truth": "A",
@@ -945718,7 +945718,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event start at that location in Denver, CO?",
-                "answer": "nextnext week Monday 9:00 AM",
+                "answer": "the week after next Monday 9:00 AM",
                 "target_step_id": [
                     [
                         37,
@@ -945731,9 +945731,9 @@
                 ],
                 "choices": {
                     "A": "next week Monday 8:00 AM",
-                    "B": "nextnext week Monday 9:00 AM",
-                    "C": "two weeks from Monday 9:30 AM",
-                    "D": "nextnext week Tuesday 9:00 AM"
+                    "B": "the week after next Monday 9:00 AM",
+                    "C": "the week after next Monday 9:30 AM",
+                    "D": "the week after next Tuesday 9:00 AM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 08:18' Friday"
@@ -946666,7 +946666,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event expected to start that will have nine hundred people attending?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         91,
@@ -946678,10 +946678,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 2:30 PM",
-                    "B": "nextnext week Wednesday 2:00 PM",
-                    "C": "nextnext week Wednesday 3:00 PM",
-                    "D": "nextnext week Wednesday 1:00 PM"
+                    "A": "the week after next Thursday 2:30 PM",
+                    "B": "the week after next Wednesday 2:00 PM",
+                    "C": "the week after next Wednesday 3:00 PM",
+                    "D": "the week after next Wednesday 1:00 PM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-06 17:40' Sunday"
@@ -949523,9 +949523,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-16 Wednesday 09:00",
-                    "B": "2024-10-17 Wednesday 09:00",
-                    "C": "2024-10-16 Thursday 09:30",
-                    "D": "2024-10-15 Wednesday 10:00"
+                    "B": "2024-10-17 Thursday 09:00",
+                    "C": "2024-10-16 Wednesday 09:30",
+                    "D": "2024-10-15 Tuesday 10:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 11:45' Thursday"
@@ -956146,7 +956146,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event expected to take place that will have around four thousand attendees?",
-                "answer": "nextnext week Monday 2:00 PM",
+                "answer": "the week after next Monday 2:00 PM",
                 "target_step_id": [
                     [
                         87,
@@ -956158,10 +956158,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Monday 1:00 PM",
-                    "B": "nextnext week Tuesday 2:00 PM",
-                    "C": "nextnext week Monday 2:00 PM",
-                    "D": "nextweek Monday 2:00 PM"
+                    "A": "the week after next Monday 1:00 PM",
+                    "B": "the week after next Tuesday 2:00 PM",
+                    "C": "the week after next Monday 2:00 PM",
+                    "D": "next week Monday 2:00 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-06 07:56' Sunday"
@@ -959938,7 +959938,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What are the scheduled times for the event that lasts two days?",
-                "answer": "nextnext week Tuesday 9:00 AM",
+                "answer": "the week after next Tuesday 9:00 AM",
                 "target_step_id": [
                     [
                         0,
@@ -959950,10 +959950,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 9:00 AM",
-                    "B": "nextnext week Wednesday 9:00 AM",
-                    "C": "nextweek Tuesday 10:00 AM",
-                    "D": "nextnext week Tuesday 8:00 AM"
+                    "A": "the week after next Tuesday 9:00 AM",
+                    "B": "the week after next Wednesday 9:00 AM",
+                    "C": "next week Tuesday 10:00 AM",
+                    "D": "the week after next Tuesday 8:00 AM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -961846,10 +961846,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Thursday 09:00",
+                    "A": "2024-10-18 Friday 09:00",
                     "B": "2024-10-17 Thursday 09:00",
                     "C": "2024-10-16 Wednesday 09:00",
-                    "D": "2024-10-17 Friday 09:00"
+                    "D": "2024-10-17 Thursday 08:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-05 20:00' Saturday"
@@ -962782,7 +962782,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event that will have three hundred people attending?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         26,
@@ -962794,10 +962794,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Monday 2:00 PM",
-                    "B": "nextnext week Wednesday 1:00 PM",
-                    "C": "nextnext week Wednesday 4:00 PM",
-                    "D": "nextnext week Wednesday 2:00 PM"
+                    "A": "the week after next Monday 2:00 PM",
+                    "B": "the week after next Wednesday 1:00 PM",
+                    "C": "the week after next Wednesday 4:00 PM",
+                    "D": "the week after next Wednesday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-02 19:41' Wednesday"
@@ -963744,8 +963744,8 @@
                 "choices": {
                     "A": "2024-10-20 Sunday 09:00",
                     "B": "2024-10-20 Sunday 08:00",
-                    "C": "2024-10-20 Saturday 09:00",
-                    "D": "2024-10-21 Sunday 09:00"
+                    "C": "2024-10-19 Saturday 09:00",
+                    "D": "2024-10-21 Monday 09:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 08:04' Wednesday"
@@ -964690,10 +964690,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-13 Saturday 09:30",
+                    "A": "2024-10-13 Sunday 09:30",
                     "B": "2024-10-12 Saturday 09:00",
-                    "C": "2024-10-12 Sunday 10:00",
-                    "D": "2023-10-12 Saturday 09:00"
+                    "C": "2024-10-12 Saturday 10:00",
+                    "D": "2023-10-12 Thursday 09:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -971327,9 +971327,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-18 Friday 14:00",
-                    "B": "2024-10-17 Friday 14:00",
+                    "B": "2024-10-17 Thursday 14:00",
                     "C": "2024-10-18 Friday 15:00",
-                    "D": "2024-10-18 Saturday 14:00"
+                    "D": "2024-10-19 Saturday 14:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-05 08:17' Saturday"
@@ -973225,7 +973225,7 @@
                     "A": "2024-10-10 Thursday 09:00",
                     "B": "2024-10-11 Friday 08:00",
                     "C": "2024-10-11 Friday 09:00",
-                    "D": "2024-10-11 Saturday 09:30"
+                    "D": "2024-10-11 Friday 09:30"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 07:59' Wednesday"
@@ -977949,8 +977949,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts four weeks take?",
-                "answer": "next week Monday 9:00 AM",
+                "question": "What time does the activity that lasts four weeks start?",
+                "answer": "the week after next Monday 9:00 AM",
                 "target_step_id": [
                     [
                         13,
@@ -977962,9 +977962,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "next week Tuesday 9:00 AM",
-                    "B": "next week Monday 10:00 AM",
-                    "C": "next week Monday 9:00 AM",
+                    "A": "the week after next Tuesday 9:00 AM",
+                    "B": "the week after next Monday 10:00 AM",
+                    "C": "the week after next Monday 9:00 AM",
                     "D": "in four weeks Monday 9:00 AM"
                 },
                 "ground_truth": "C",
@@ -978898,7 +978898,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time will the event take place in Washington, DC?",
-                "answer": "nextnext week Thursday 9:00 AM",
+                "answer": "the week after next Thursday 9:00 AM",
                 "target_step_id": [
                     [
                         18,
@@ -978911,8 +978911,8 @@
                 ],
                 "choices": {
                     "A": "next week Thursday 8:00 AM",
-                    "B": "two weeks from now Friday 9:00 AM",
-                    "C": "nextnext week Thursday 9:00 AM",
+                    "B": "the week after next Friday 9:00 AM",
+                    "C": "the week after next Thursday 9:00 AM",
                     "D": "next week Wednesday 9:00 AM"
                 },
                 "ground_truth": "C",
@@ -984598,9 +984598,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Saturday 09:30",
+                    "A": "2024-10-18 Friday 09:30",
                     "B": "2024-10-19 Saturday 09:00",
-                    "C": "2024-11-19 Sunday 09:00",
+                    "C": "2024-11-19 Tuesday 09:00",
                     "D": "2024-10-19 Saturday 10:00"
                 },
                 "ground_truth": "B",
@@ -987429,8 +987429,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long is an activity that lasts for one day?",
-                "answer": "nextnext week Thursday 7:00 PM",
+                "question": "What time does an activity that lasts for one day start?",
+                "answer": "the week after next Thursday 7:00 PM",
                 "target_step_id": [
                     [
                         14,
@@ -987442,7 +987442,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 7:00 PM",
+                    "A": "the week after next Thursday 7:00 PM",
                     "B": "next week Thursday 6:00 PM",
                     "C": "next week Friday 7:00 PM",
                     "D": "this week Thursday 7:00 PM"
@@ -988378,7 +988378,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the four-day activity scheduled to start?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         68,
@@ -988391,9 +988391,9 @@
                 ],
                 "choices": {
                     "A": "next week Thursday 3:00 PM",
-                    "B": "nextnext week Friday 2:00 PM",
+                    "B": "the week after next Friday 2:00 PM",
                     "C": "this week Thursday 2:00 PM",
-                    "D": "nextnext week Thursday 2:00 PM"
+                    "D": "the week after next Thursday 2:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-04 07:43' Friday"
@@ -990274,7 +990274,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event in Boston, MA?",
-                "answer": "nextnext week Monday 9:00 AM",
+                "answer": "the week after next Monday 9:00 AM",
                 "target_step_id": [
                     [
                         45,
@@ -990286,9 +990286,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Monday 9:00 AM",
-                    "B": "nextweek Monday 10:00 AM",
-                    "C": "nextnext week Tuesday 9:00 AM",
+                    "A": "the week after next Monday 9:00 AM",
+                    "B": "next week Monday 10:00 AM",
+                    "C": "the week after next Tuesday 9:00 AM",
                     "D": "this week Monday 9:30 AM"
                 },
                 "ground_truth": "A",
@@ -993118,7 +993118,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event that has nine hundred people?",
-                "answer": "nextnext week Wednesday 9:00 AM",
+                "answer": "the week after next Wednesday 9:00 AM",
                 "target_step_id": [
                     [
                         110,
@@ -993130,10 +993130,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 9:30 AM",
-                    "B": "nextnext week Wednesday 9:00 AM",
-                    "C": "nextnext week Wednesday 10:00 AM",
-                    "D": "nextweek Wednesday 9:00 AM"
+                    "A": "the week after next Thursday 9:30 AM",
+                    "B": "the week after next Wednesday 9:00 AM",
+                    "C": "the week after next Wednesday 10:00 AM",
+                    "D": "next week Wednesday 9:00 AM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-06 12:06' Sunday"
@@ -995976,8 +995976,8 @@
                 "choices": {
                     "A": "2024-10-16 Wednesday 13:00",
                     "B": "2024-10-16 Wednesday 14:00",
-                    "C": "2023-10-16 Thursday 14:00",
-                    "D": "2024-10-15 Wednesday 14:00"
+                    "C": "2023-10-16 Monday 14:00",
+                    "D": "2024-10-15 Tuesday 14:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-04 18:00' Friday"
@@ -997873,7 +997873,7 @@
                     "A": "2024-10-14 Monday 09:00",
                     "B": "2024-10-14 Monday 10:00",
                     "C": "2024-10-15 Tuesday 09:00",
-                    "D": "2024-10-14 Sunday 09:00"
+                    "D": "2024-10-13 Sunday 09:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 08:41' Thursday"
@@ -999754,7 +999754,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event lasting nine days start?",
-                "answer": "nextnext week Thursday 9:00 AM",
+                "answer": "the week after next Thursday 9:00 AM",
                 "target_step_id": [
                     [
                         40,
@@ -999767,8 +999767,8 @@
                 ],
                 "choices": {
                     "A": "next week Friday 10:00 AM",
-                    "B": "nextnext week Thursday 9:00 AM",
-                    "C": "nextnext week Wednesday 9:00 AM",
+                    "B": "the week after next Thursday 9:00 AM",
+                    "C": "the week after next Wednesday 9:00 AM",
                     "D": "this week Thursday 9:00 AM"
                 },
                 "ground_truth": "B",
@@ -1002610,7 +1002610,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Saturday 19:00",
+                    "A": "2024-10-18 Friday 19:00",
                     "B": "2024-10-20 Sunday 18:00",
                     "C": "2024-10-20 Sunday 19:00",
                     "D": "2024-10-25 Friday 19:00"
@@ -1004494,7 +1004494,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event taking place at that location in Las Vegas, NV?",
-                "answer": "nextnext week Tuesday 2:00 PM",
+                "answer": "the week after next Tuesday 2:00 PM",
                 "target_step_id": [
                     [
                         77,
@@ -1004506,9 +1004506,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Tuesday 2:00 PM",
+                    "A": "the week after next Tuesday 2:00 PM",
                     "B": "next week Tuesday 1:00 PM",
-                    "C": "nextnext week Wednesday 2:00 PM",
+                    "C": "the week after next Wednesday 2:00 PM",
                     "D": "this week Tuesday 2:00 PM"
                 },
                 "ground_truth": "A",
@@ -1005454,9 +1005454,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Thursday 14:30",
+                    "A": "2024-10-11 Friday 14:30",
                     "B": "2024-10-10 Thursday 14:00",
-                    "C": "2024-10-10 Wednesday 15:00",
+                    "C": "2024-10-10 Thursday 15:00",
                     "D": "2024-10-10 Thursday 13:00"
                 },
                 "ground_truth": "B",
@@ -1007351,8 +1007351,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-11 Friday 19:00",
-                    "B": "2024-10-12 Friday 18:00",
-                    "C": "2024-10-11 Saturday 19:00",
+                    "B": "2024-10-12 Saturday 18:00",
+                    "C": "2024-10-10 Thursday 19:00",
                     "D": "2024-10-11 Friday 18:30"
                 },
                 "ground_truth": "A",
@@ -1011135,10 +1011135,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-15 Monday 19:00",
+                    "A": "2024-10-15 Tuesday 19:00",
                     "B": "2024-10-14 Monday 19:00",
                     "C": "2024-10-13 Sunday 19:00",
-                    "D": "2024-10-14 Tuesday 19:00"
+                    "D": "2024-10-14 Monday 18:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-07 08:21' Monday"
@@ -1012083,10 +1012083,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-09 Thursday 09:00",
-                    "B": "2024-10-10 Wednesday 09:00",
+                    "A": "2024-10-09 Wednesday 09:00",
+                    "B": "2024-10-10 Thursday 08:00",
                     "C": "2024-10-10 Thursday 09:00",
-                    "D": "2024-10-11 Thursday 09:00"
+                    "D": "2024-10-11 Friday 09:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 21:04' Friday"
@@ -1013019,7 +1013019,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event expected to have around five thousand people?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         2,
@@ -1013031,10 +1013031,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Wednesday 2:00 PM",
-                    "B": "nextweek Tuesday 3:00 PM",
-                    "C": "nextnext week Thursday 2:15 PM",
-                    "D": "nextnext week Wednesday 1:00 PM"
+                    "A": "the week after next Wednesday 2:00 PM",
+                    "B": "next week Tuesday 3:00 PM",
+                    "C": "the week after next Thursday 2:15 PM",
+                    "D": "the week after next Wednesday 1:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:12' Tuesday"
@@ -1016810,7 +1016810,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long is the activity that lasts for nine days?",
+                "question": "What time does the activity that lasts for nine days start?",
                 "answer": "next week Saturday 7:00 PM",
                 "target_step_id": [
                     [
@@ -1016824,7 +1016824,7 @@
                 ],
                 "choices": {
                     "A": "next week Saturday 7:00 PM",
-                    "B": "next weekSunday 8:00 PM",
+                    "B": "next week Sunday 8:00 PM",
                     "C": "next week Saturday 6:00 PM",
                     "D": "next week Saturday 7:30 PM"
                 },
@@ -1018707,7 +1018707,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event happening at the location in Miami, FL?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         63,
@@ -1018720,8 +1018720,8 @@
                 ],
                 "choices": {
                     "A": "next week Tuesday 3:00 PM",
-                    "B": "nextnext week Wednesday 2:00 PM",
-                    "C": "two weeks from now Thursday 2:30 PM",
+                    "B": "the week after next Wednesday 2:00 PM",
+                    "C": "the week after next Thursday 2:30 PM",
                     "D": "next week Wednesday 4:00 PM"
                 },
                 "ground_truth": "B",
@@ -1023446,7 +1023446,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts eight weeks take?",
+                "question": "What time does the activity that lasts eight weeks start?",
                 "answer": "next week Sunday 7:00 PM",
                 "target_step_id": [
                     [
@@ -1023461,7 +1023461,7 @@
                 "choices": {
                     "A": "next week Sunday 7:00 PM",
                     "B": "next week Saturday 6:00 PM",
-                    "C": "two weeks from now Sunday 7:00 PM",
+                    "C": "the week after next Sunday 7:00 PM",
                     "D": "next week Sunday 8:00 PM"
                 },
                 "ground_truth": "A",
@@ -1024394,8 +1024394,8 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long will an activity that lasts nine weeks take?",
-                "answer": "nextnext week Wednesday 7:00 PM",
+                "question": "What time will an activity that lasts nine weeks start?",
+                "answer": "the week after next Wednesday 7:00 PM",
                 "target_step_id": [
                     [
                         37,
@@ -1024407,10 +1024407,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Friday 7:00 PM",
-                    "B": "nextnext week Wednesday 7:00 PM",
-                    "C": "nextnext week Wednesday 6:00 PM",
-                    "D": "nextweek Wednesday 7:00 PM"
+                    "A": "the week after next Friday 7:00 PM",
+                    "B": "the week after next Wednesday 7:00 PM",
+                    "C": "the week after next Wednesday 6:00 PM",
+                    "D": "next week Wednesday 7:00 PM"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 20:55' Wednesday"
@@ -1027247,7 +1027247,7 @@
                     "A": "2024-10-08 Tuesday 13:00",
                     "B": "2024-10-09 Wednesday 14:00",
                     "C": "2024-10-08 Tuesday 14:00",
-                    "D": "2023-10-08 Monday 14:00"
+                    "D": "2023-10-08 Sunday 14:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-05 12:18' Saturday"
@@ -1030076,7 +1030076,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event in Washington, DC start?",
-                "answer": "nextnext week Thursday 7:00 PM",
+                "answer": "the week after next Thursday 7:00 PM",
                 "target_step_id": [
                     [
                         56,
@@ -1030088,10 +1030088,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 7:00 PM",
+                    "A": "the week after next Thursday 7:00 PM",
                     "B": "next week Thursday 6:00 PM",
-                    "C": "next next week Friday 7:00 PM",
-                    "D": "next next week Thursday 8:00 PM"
+                    "C": "the week after next Friday 7:00 PM",
+                    "D": "the week after next Thursday 8:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:16' Friday"
@@ -1031023,7 +1031023,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long will the activity that lasts seven days take?",
+                "question": "What time will the activity that lasts seven days start?",
                 "answer": "2024-10-07 Monday 09:00",
                 "target_step_id": [
                     [
@@ -1032934,7 +1032934,7 @@
                 "choices": {
                     "A": "next week Saturday 3:00 PM",
                     "B": "next week Saturday 2:00 PM",
-                    "C": "next month Saturday 2:00 PM",
+                    "C": "the week after next Saturday 2:00 PM",
                     "D": "this week Saturday 2:00 PM"
                 },
                 "ground_truth": "B",
@@ -1038629,7 +1038629,7 @@
                 "choices": {
                     "A": "next week Saturday 8:00 AM",
                     "B": "next week Sunday 9:00 AM",
-                    "C": "next month Saturday 9:00 AM",
+                    "C": "the week after next Saturday 9:00 AM",
                     "D": "next week Saturday 9:00 AM"
                 },
                 "ground_truth": "D",
@@ -1039575,10 +1039575,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-15 Wednesday 09:00",
-                    "B": "2024-10-16 Thursday 09:00",
+                    "A": "2024-10-15 Tuesday 09:00",
+                    "B": "2024-10-16 Wednesday 08:00",
                     "C": "2024-10-16 Wednesday 09:00",
-                    "D": "2024-10-17 Wednesday 09:00"
+                    "D": "2024-10-17 Thursday 09:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-02 14:02' Wednesday"
@@ -1042407,7 +1042407,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event taking place in Portland, OR?",
-                "answer": "nextnext week Wednesday 9:00 AM",
+                "answer": "the week after next Wednesday 9:00 AM",
                 "target_step_id": [
                     [
                         33,
@@ -1042420,9 +1042420,9 @@
                 ],
                 "choices": {
                     "A": "next week Wednesday 10:00 AM",
-                    "B": "nextnext week Thursday 9:00 AM",
-                    "C": "nextnext week Wednesday 9:00 AM",
-                    "D": "next next week Wednesday 8:00 AM"
+                    "B": "the week after next Thursday 9:00 AM",
+                    "C": "the week after next Wednesday 9:00 AM",
+                    "D": "the week after next Wednesday 8:00 AM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 18:17' Tuesday"
@@ -1043368,7 +1043368,7 @@
                 ],
                 "choices": {
                     "A": "next week Wednesday 6:30 PM",
-                    "B": "this Wednesday 7:00 PM",
+                    "B": "this week Wednesday 7:00 PM",
                     "C": "next week Wednesday 7:00 PM",
                     "D": "next week Thursday 7:00 PM"
                 },
@@ -1046211,9 +1046211,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-11 Saturday 19:00",
+                    "A": "2024-10-11 Friday 19:00",
                     "B": "2024-10-12 Saturday 18:00",
-                    "C": "2024-10-12 Sunday 19:00",
+                    "C": "2024-10-13 Sunday 19:00",
                     "D": "2024-10-12 Saturday 19:00"
                 },
                 "ground_truth": "D",
@@ -1048095,7 +1048095,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event happening in Washington, DC?",
-                "answer": "nextnext week Thursday 2:00 PM",
+                "answer": "the week after next Thursday 2:00 PM",
                 "target_step_id": [
                     [
                         81,
@@ -1048108,9 +1048108,9 @@
                 ],
                 "choices": {
                     "A": "next week Thursday 3:00 PM",
-                    "B": "two weeks from now Thursday 2:00 PM",
-                    "C": "nextnext week Thursday 2:00 PM",
-                    "D": "nextnext week Wednesday 2:00 PM"
+                    "B": "the week after next Friday 2:00 PM",
+                    "C": "the week after next Thursday 2:00 PM",
+                    "D": "the week after next Wednesday 2:00 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 17:50' Friday"
@@ -1049990,7 +1049990,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does an activity that lasts eight weeks take?",
+                "question": "What time does an activity that lasts eight weeks start?",
                 "answer": "2024-10-08 Tuesday 19:00",
                 "target_step_id": [
                     [
@@ -1063275,7 +1063275,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Saturday 19:00",
+                    "A": "2024-10-18 Friday 19:00",
                     "B": "2024-10-19 Saturday 18:00",
                     "C": "2024-10-19 Saturday 19:00",
                     "D": "2024-10-20 Sunday 19:00"
@@ -1064224,9 +1064224,9 @@
                 ],
                 "choices": {
                     "A": "2024-10-20 Sunday 09:00",
-                    "B": "2024-10-21 Sunday 09:00",
+                    "B": "2024-10-21 Monday 09:00",
                     "C": "2024-10-20 Sunday 08:00",
-                    "D": "2024-10-20 Saturday 09:00"
+                    "D": "2024-10-19 Saturday 09:00"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-04 08:14' Friday"
@@ -1073691,7 +1073691,7 @@
             "QA": {
                 "qid": 0,
                 "question": "When does the activity that lasts eight weeks take place?",
-                "answer": "nextnext week Wednesday 7:00 PM",
+                "answer": "the week after next Wednesday 7:00 PM",
                 "target_step_id": [
                     [
                         85,
@@ -1073704,8 +1073704,8 @@
                 ],
                 "choices": {
                     "A": "next week Thursday 8:00 PM",
-                    "B": "nextnext week Wednesday 7:00 PM",
-                    "C": "next next week Wednesday 6:00 PM",
+                    "B": "the week after next Wednesday 7:00 PM",
+                    "C": "the week after next Wednesday 6:00 PM",
                     "D": "next week Wednesday 7:00 AM"
                 },
                 "ground_truth": "B",
@@ -1075587,7 +1075587,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the one-day activity scheduled for?",
-                "answer": "nextnext week Monday 9:00 AM",
+                "answer": "the week after next Monday 9:00 AM",
                 "target_step_id": [
                     [
                         26,
@@ -1075599,10 +1075599,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Monday 9:00 AM",
-                    "B": "nextnext week Monday 10:00 AM",
-                    "C": "next next week Tuesday 9:00 AM",
-                    "D": "nextnext week Monday 8:00 AM"
+                    "A": "the week after next Monday 9:00 AM",
+                    "B": "the week after next Monday 10:00 AM",
+                    "C": "the week after next Tuesday 9:00 AM",
+                    "D": "the week after next Monday 8:00 AM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-02 08:01' Wednesday"
@@ -1079385,7 +1079385,7 @@
                 ],
                 "choices": {
                     "A": "next week Friday 3:00 PM",
-                    "B": "next Friday 2:30 PM",
+                    "B": "next week Friday 2:30 PM",
                     "C": "this week Friday 2:00 PM",
                     "D": "next week Friday 2:00 PM"
                 },
@@ -1081283,7 +1081283,7 @@
                     "A": "2024-10-16 Wednesday 10:00",
                     "B": "2024-10-16 Wednesday 09:00",
                     "C": "2024-10-15 Tuesday 09:00",
-                    "D": "2024-11-16 Thursday 09:00"
+                    "D": "2024-11-16 Saturday 09:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-03 20:49' Thursday"
@@ -1084112,7 +1084112,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the event start in Miami, FL?",
-                "answer": "nextnext week Wednesday 7:00 PM",
+                "answer": "the week after next Wednesday 7:00 PM",
                 "target_step_id": [
                     [
                         98,
@@ -1084124,10 +1084124,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Thursday 8:00 PM",
+                    "A": "the week after next Thursday 8:00 PM",
                     "B": "this week Wednesday 7:00 PM",
                     "C": "next week Wednesday 6:00 PM",
-                    "D": "nextnext week Wednesday 7:00 PM"
+                    "D": "the week after next Wednesday 7:00 PM"
                 },
                 "ground_truth": "D",
                 "time": "'2024-10-05 18:50' Saturday"
@@ -1086968,9 +1086968,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-17 Friday 14:00",
-                    "B": "2024-10-18 Thursday 14:00",
-                    "C": "2024-10-19 Friday 14:00",
+                    "A": "2024-10-17 Thursday 14:00",
+                    "B": "2024-10-18 Friday 13:00",
+                    "C": "2024-10-19 Saturday 14:00",
                     "D": "2024-10-18 Friday 14:00"
                 },
                 "ground_truth": "D",
@@ -1089813,8 +1089813,8 @@
                 ],
                 "choices": {
                     "A": "2024-10-18 Friday 13:00",
-                    "B": "2024-10-18 Saturday 14:00",
-                    "C": "2024-10-19 Friday 14:00",
+                    "B": "2024-10-17 Thursday 14:00",
+                    "C": "2024-10-19 Saturday 14:00",
                     "D": "2024-10-18 Friday 14:00"
                 },
                 "ground_truth": "D",
@@ -1090453,7 +1090453,7 @@
                     {
                         "sid": 82,
                         "user_message": "I'm excited about the Woodworks Fair, which lasts for a whole four weeks!",
-                        "assistant_message": "That sounds fantastic! A whole month of celebrating woodwork will surely bring a lot of inspiration and creativity. Enjoy every moment!",
+                        "assistant_message": "That sounds fantastic! Four weeks of celebrating woodwork will surely bring a lot of inspiration and creativity. Enjoy every moment!",
                         "time": "'2024-10-04 17:26' Friday",
                         "place": "Orlando, FL",
                         "attr": "duration",
@@ -1090760,10 +1090760,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-10 Friday 14:00",
-                    "B": "2024-10-13 Friday 14:00",
+                    "A": "2024-10-10 Thursday 14:00",
+                    "B": "2024-10-13 Sunday 14:00",
                     "C": "2024-10-11 Friday 14:00",
-                    "D": "2024-10-12 Friday 14:00"
+                    "D": "2024-10-12 Saturday 14:00"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-04 17:28' Friday"
@@ -1091708,9 +1091708,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-21 Sunday 15:00",
+                    "A": "2024-10-21 Monday 15:00",
                     "B": "2024-10-20 Sunday 16:00",
-                    "C": "2024-10-20 Saturday 14:00",
+                    "C": "2024-10-19 Saturday 14:00",
                     "D": "2024-10-20 Sunday 14:00"
                 },
                 "ground_truth": "D",
@@ -1092644,7 +1092644,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time is the event that is expecting five hundred people?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         90,
@@ -1092656,9 +1092656,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "next next week Thursday 2:00 PM",
+                    "A": "the week after next Thursday 2:00 PM",
                     "B": "next week Wednesday 3:00 PM",
-                    "C": "nextnext week Wednesday 2:00 PM",
+                    "C": "the week after next Wednesday 2:00 PM",
                     "D": "this week Wednesday 2:15 PM"
                 },
                 "ground_truth": "C",
@@ -1094539,7 +1094539,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long does the activity that lasts for four weeks take?",
+                "question": "What time does the activity that lasts for four weeks start?",
                 "answer": "2024-10-08 Tuesday 09:00",
                 "target_step_id": [
                     [
@@ -1094552,10 +1094552,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-09 Tuesday 09:00",
+                    "A": "2024-10-09 Wednesday 09:00",
                     "B": "2024-10-08 Tuesday 09:00",
                     "C": "2024-10-07 Monday 09:00",
-                    "D": "2024-10-08 Wednesday 09:00"
+                    "D": "2024-10-08 Tuesday 08:00"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-02 08:47' Wednesday"
@@ -1098344,7 +1098344,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-18 Saturday 09:30",
+                    "A": "2024-10-18 Friday 09:30",
                     "B": "2024-10-19 Saturday 09:00",
                     "C": "2024-10-20 Sunday 08:00",
                     "D": "2024-10-19 Saturday 10:00"
@@ -1103071,7 +1103071,7 @@
             ],
             "QA": {
                 "qid": 0,
-                "question": "How long will the activity that lasts for six days take?",
+                "question": "What time will the activity that lasts for six days start?",
                 "answer": "next week Sunday 7:00 PM",
                 "target_step_id": [
                     [
@@ -1110656,7 +1110656,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the time for the event that involves three hundred people?",
-                "answer": "nextnext week Wednesday 7:00 PM",
+                "answer": "the week after next Wednesday 7:00 PM",
                 "target_step_id": [
                     [
                         54,
@@ -1110668,10 +1110668,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": "nextnext week Wednesday 7:00 PM",
+                    "A": "the week after next Wednesday 7:00 PM",
                     "B": "next week Tuesday 6:00 PM",
                     "C": "next week Wednesday 8:00 PM",
-                    "D": "nextnext week Thursday 7:30 PM"
+                    "D": "the week after next Thursday 7:30 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-03 07:54' Thursday"
@@ -1111604,7 +1111604,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What is the time allocated for an activity that lasts one day?",
-                "answer": "nextnext week Wednesday 2:00 PM",
+                "answer": "the week after next Wednesday 2:00 PM",
                 "target_step_id": [
                     [
                         96,
@@ -1111618,8 +1111618,8 @@
                 "choices": {
                     "A": "next week Tuesday 2:00 PM",
                     "B": "next week Thursday 3:00 PM",
-                    "C": "nextnext week Wednesday 2:00 PM",
-                    "D": "nextnext week Wednesday 3:00 PM"
+                    "C": "the week after next Wednesday 2:00 PM",
+                    "D": "the week after next Wednesday 3:00 PM"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-06 07:48' Sunday"
@@ -1114462,7 +1114462,7 @@
                 "choices": {
                     "A": "2024-10-09 Wednesday 14:00",
                     "B": "2024-10-08 Tuesday 14:00",
-                    "C": "2024-10-11 Saturday 14:00",
+                    "C": "2024-10-11 Friday 14:00",
                     "D": "2024-10-09 Wednesday 16:00"
                 },
                 "ground_truth": "A",
@@ -1116344,7 +1116344,7 @@
             "QA": {
                 "qid": 0,
                 "question": "What time does the five-day event start?",
-                "answer": " week Friday 7:00 PM",
+                "answer": "this week Friday 7:00 PM",
                 "target_step_id": [
                     [
                         108,
@@ -1116356,10 +1116356,10 @@
                     ]
                 ],
                 "choices": {
-                    "A": " week Friday 7:00 PM",
-                    "B": "week Friday 6:00 PM",
-                    "C": "week Friday 8:00 PM",
-                    "D": "week Saturday 7:00 PM"
+                    "A": "this week Friday 7:00 PM",
+                    "B": "this week Friday 6:00 PM",
+                    "C": "this week Friday 8:00 PM",
+                    "D": "this week Saturday 7:00 PM"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-07 15:01' Monday"
@@ -1119200,9 +1119200,9 @@
                     ]
                 ],
                 "choices": {
-                    "A": "2024-10-16 Friday 09:00",
+                    "A": "2024-10-16 Wednesday 09:00",
                     "B": "2024-10-18 Friday 09:00",
-                    "C": "2024-10-15 Friday 09:00",
+                    "C": "2024-10-15 Tuesday 09:00",
                     "D": "2024-10-19 Saturday 09:00"
                 },
                 "ground_truth": "B",

@@ -120305,7 +120305,7 @@
                     },
                     {
                         "mid": 1,
-                        "user": "I've been craving a dish that's full of bold flavors and a little bit of sweetness, something炒饭 would be perfect.",
+                        "user": "I've been craving a dish that's full of bold flavors and a little bit of sweetness, something like fried rice would be perfect.",
                         "assistant": "That sounds delicious! Fried rice dishes often offer a wonderful balance of ingredients that come together in a delightful medley.",
                         "time": "'2024-10-01 08:01' Tuesday",
                         "place": "Austin, TX"
@@ -164383,7 +164383,7 @@
                     "A": "Philosophy",
                     "B": "Comics & Graphic Novels",
                     "C": "Fiction",
-                    "D": "FICTION"
+                    "D": "Adultery"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:20' Tuesday"
@@ -194664,7 +194664,7 @@
                 ],
                 "choices": {
                     "A": "Dent, Arthur (Fictitious character)",
-                    "B": "Fiction",
+                    "B": "Adultery",
                     "C": "Fantasy",
                     "D": "FICTION"
                 },
@@ -203520,7 +203520,7 @@
                     "A": "Poetry",
                     "B": "Education",
                     "C": "Fiction",
-                    "D": "FICTION"
+                    "D": "Adultery"
                 },
                 "ground_truth": "B",
                 "time": "'2024-10-01 08:16' Tuesday"
@@ -208165,7 +208165,7 @@
                     "A": "Business & Economics",
                     "B": "Medical",
                     "C": "Fiction",
-                    "D": "FICTION"
+                    "D": "Adultery"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-01 08:13' Tuesday"
@@ -223402,7 +223402,7 @@
                     "A": "FICTION",
                     "B": "Adventure stories",
                     "C": "History",
-                    "D": "Fiction"
+                    "D": "Adultery"
                 },
                 "ground_truth": "A",
                 "time": "'2024-10-01 08:20' Tuesday"

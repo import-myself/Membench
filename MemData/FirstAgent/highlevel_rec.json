@@ -6953,7 +6953,32 @@
                 "qid": 0,
                 "question": "According to the movies I mentioned, what kind of movies might I prefer to watch?",
                 "answer": "Comedy",
-                "target_step_id": [],
+                "target_step_id": [
+                    [
+                        0,
+                        0
+                    ],
+                    [
+                        6,
+                        1
+                    ],
+                    [
+                        10,
+                        2
+                    ],
+                    [
+                        14,
+                        3
+                    ],
+                    [
+                        20,
+                        4
+                    ],
+                    [
+                        25,
+                        5
+                    ]
+                ],
                 "choices": {
                     "A": "Romance",
                     "B": "Comedy",
@@ -42406,7 +42431,32 @@
                 "qid": 0,
                 "question": "According to the movies I mentioned, what kind of movies might I prefer to watch?",
                 "answer": "Comedy",
-                "target_step_id": [],
+                "target_step_id": [
+                    [
+                        0,
+                        0
+                    ],
+                    [
+                        10,
+                        2
+                    ],
+                    [
+                        14,
+                        3
+                    ],
+                    [
+                        18,
+                        4
+                    ],
+                    [
+                        23,
+                        5
+                    ],
+                    [
+                        29,
+                        6
+                    ]
+                ],
                 "choices": {
                     "A": "War",
                     "B": "Drama",
@@ -80942,7 +80992,24 @@
                 "qid": 0,
                 "question": "According to the movies I mentioned, what kind of movies might I prefer to watch?",
                 "answer": "Drama",
-                "target_step_id": [],
+                "target_step_id": [
+                    [
+                        0,
+                        0
+                    ],
+                    [
+                        11,
+                        2
+                    ],
+                    [
+                        19,
+                        4
+                    ],
+                    [
+                        25,
+                        5
+                    ]
+                ],
                 "choices": {
                     "A": "Fantasy",
                     "B": "War",
@@ -113652,7 +113719,32 @@
                 "qid": 0,
                 "question": "According to the movies I mentioned, what kind of movies might I prefer to watch?",
                 "answer": "Thriller",
-                "target_step_id": [],
+                "target_step_id": [
+                    [
+                        0,
+                        0
+                    ],
+                    [
+                        4,
+                        1
+                    ],
+                    [
+                        16,
+                        4
+                    ],
+                    [
+                        22,
+                        5
+                    ],
+                    [
+                        28,
+                        6
+                    ],
+                    [
+                        32,
+                        7
+                    ]
+                ],
                 "choices": {
                     "A": "Horror",
                     "B": "Thriller",
@@ -297583,7 +297675,7 @@
                     "A": "Philosophy",
                     "B": "Fiction",
                     "C": "Psychology",
-                    "D": "FICTION"
+                    "D": "Adultery"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-07 08:08' Monday"
@@ -308352,7 +308444,7 @@
                 "choices": {
                     "A": "FICTION",
                     "B": "Health & Fitness",
-                    "C": "Fiction",
+                    "C": "Adultery",
                     "D": "Philosophy"
                 },
                 "ground_truth": "B",
@@ -333565,7 +333657,7 @@
                     ]
                 ],
                 "choices": {
-                    "A": "Fiction",
+                    "A": "Adultery",
                     "B": "Pets",
                     "C": "FICTION",
                     "D": "American fiction"
@@ -348320,7 +348412,7 @@
                     "A": "FICTION",
                     "B": "Adultery",
                     "C": "History",
-                    "D": "Fiction"
+                    "D": "Adventure stories"
                 },
                 "ground_truth": "C",
                 "time": "'2024-10-07 10:23' Monday"
