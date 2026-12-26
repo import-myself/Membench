@@ -8,11 +8,23 @@
 
 Data location:
 
-https://pan.baidu.com/s/1HqwY0nu5bltSAJ2TbnxcFQ?pwd=yzsj Extraction code: yzsj
+- Hugging Face Dataset: https://huggingface.co/datasets/PrestonTan/Membench
+- Baidu Netdisk: https://pan.baidu.com/s/1HqwY0nu5bltSAJ2TbnxcFQ?pwd=yzsj  Extraction code: yzsj
+- Google Drive: https://drive.google.com/file/d/112Zraj4pTPH4Idph6i1uMOLA_LPFdGr0/view?usp=sharing
 
-or
+Download from Hugging Face:
 
-https://drive.google.com/file/d/112Zraj4pTPH4Idph6i1uMOLA_LPFdGr0/view?usp=sharing
+```bash
+hf download PrestonTan/Membench --repo-type dataset --local-dir ./Membench
+```
+
+Or with Python:
+
+```python
+from huggingface_hub import snapshot_download
+
+snapshot_download(repo_id="PrestonTan/Membench", repo_type="dataset", local_dir="./Membench")
+```
 
 If you want to directly use the data sampled in the paper, you can find the 0-10k and 100k datasets in the **data2test** directory. These represent the lengths of the entire conversation. Note that if your test setup is to mimic the **memory flow**, you can use these directly. However, if you want to test the model's ability with **long contexts**, you should sample more examples.
 
