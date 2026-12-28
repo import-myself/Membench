@@ -4,13 +4,10 @@
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b.svg?logo=arxiv)](https://arxiv.org/abs/2506.21605)
 [![License](https://img.shields.io/badge/LICENSE-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Hugging Face Dataset](https://img.shields.io/badge/Dataset-Hugging%20Face-f9ab00.svg?logo=huggingface)](https://huggingface.co/datasets/PrestonTan/Membench)
+[![Baidu Netdisk](https://img.shields.io/badge/Dataset-Baidu%20Netdisk-2932e1.svg?logo=baidu&logoColor=white)](https://pan.baidu.com/s/1HY09db76v3-5kOICDjTOOQ?pwd=vap3)
 
-
-Data location:
-
-- Hugging Face Dataset: https://huggingface.co/datasets/PrestonTan/Membench
-- Baidu Netdisk: https://pan.baidu.com/s/1HqwY0nu5bltSAJ2TbnxcFQ?pwd=yzsj  Extraction code: yzsj
-- Google Drive: https://drive.google.com/file/d/112Zraj4pTPH4Idph6i1uMOLA_LPFdGr0/view?usp=sharing
+Baidu Netdisk extraction code: `vap3`
 
 Download from Hugging Face:
 
